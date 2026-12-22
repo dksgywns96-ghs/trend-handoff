@@ -590,6 +590,13 @@ def main():
     except Exception as e:
         add("warn", "㉜ 음악 영상", f"점검 실행 실패({type(e).__name__})")
 
+    # ㉝ 자동 작업 밀림 · ㉞ 주간 브리프 빠진 칸(12/22 · 사용자 지시 '잠자기 뒤 차례로 따라잡기' · catchup_health.py · 읽기만)
+    try:
+        import catchup_health as _ch
+        _ch.check(add, ideas, now)
+    except Exception as e:
+        add("warn", "㉝ 자동 작업 밀림", f"점검 실행 실패({type(e).__name__})")
+
     # ㉛ 다운로더 받기 실패(12/19 · 다운로더 📈 제안 · youtube_downloader/jobs.jsonl · 최근 24시간 · 읽기만)
     try:
         import dl_jobs as _dl

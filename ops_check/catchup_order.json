@@ -1,0 +1,18 @@
+{
+  "설명": "맥이 잠들었다 깨어나면 놓친 작업이 한꺼번에 불려요. 숫자가 작은 작업부터 시작해요(수집 → 설명 · 브리프 → 배포 → 뒷정리). 새 작업은 default(50)로 들어가요. 총괄 관리 · 2026-12-22 사용자 지시.",
+  "default": 50,
+  "order": {
+    "tracker-youtube": 10,
+    "tracker-tiktok": 10,
+    "tracker-instagram": 12,
+    "youtube-today": 20,
+    "music-taste": 22,
+    "youtube-monthly-explain": 25,
+    "trend-explain": 30,
+    "weekly-brief": 40,
+    "brief-hit": 45,
+    "dashboard-run": 60,
+    "platform-hints": 70,
+    "ytdlp-update": 80
+  }
+}

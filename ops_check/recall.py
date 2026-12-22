@@ -16,7 +16,9 @@ PLAIN = os.path.join(ROOT, "youtube_monthly", "plain")
 def month_cut(month):
     """그 달 '전체' 목록의 꼴찌 조회수(이보다 큰 영상은 들어 있어야 함)."""
     cut = None
-    for sub in ("data", "archive"):
+    # 12/22: 옛 로컬 사본(plain/data)이 꼴찌를 낮게 잡아 대조율이 70%로 잘못 나왔어요 → archive 가 있으면 archive 만 봐요
+    subs = ("archive",) if os.path.exists(os.path.join(PLAIN, "archive", f"{month}_ALL.json")) else ("data", "archive")
+    for sub in subs:
         f = os.path.join(PLAIN, sub, f"{month}_ALL.json")
         if os.path.exists(f):
             try:
@@ -31,7 +33,8 @@ def month_cut(month):
 
 def month_ids(month):
     ids, fmt = set(), {}
-    for sub in ("data", "archive"):
+    subs = ("archive",) if glob.glob(os.path.join(PLAIN, "archive", f"{month}_*.json")) else ("data", "archive")
+    for sub in subs:
         for f in glob.glob(os.path.join(PLAIN, sub, f"{month}_*.json")):
             try:
                 d = json.load(open(f, encoding="utf-8"))

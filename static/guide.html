@@ -468,20 +468,6 @@ a.gcard:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 [data-k="sounds"] .bph::after{display:none}   /* ♫ 는 로고와 겹쳐서 뺌 */
 .bph{overflow:hidden}
 
-/* 8) 🏠 X에서 먼저 뜬 것(2주 시험 · 12/10~12/21) · 브리프 아래 한 줄 · 플랫폼 색 없음(단색 X 글자 로고) */
-.xrow{display:grid;grid-auto-flow:column;grid-auto-columns:176px;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}   /* 한 줄 · 넘치면 옆으로 밀기 */
-.xrow .bc{scroll-snap-align:start}
-.xrow .bt{aspect-ratio:16/10;background:var(--hover)}
-.xrow .bph{padding:0;background:var(--hover);color:var(--ink)}
-.xrow .bph .xl{width:auto;height:56%;aspect-ratio:1}   /* 칸 짧은 변(높이)의 50% 이상 */
-.xrow .bb .t{-webkit-line-clamp:2}
-.xrow .bb .a b{color:var(--ink);font-variant-numeric:tabular-nums}
-.xrow .fmt{position:absolute;right:6px;top:6px;z-index:1;padding:1px 6px;border-radius:6px;background:rgba(0,0,0,.72);color:#fff;font-size:11px;font-weight:600}
-.xrow .bt.none .fmt,.xrow .bt.gone .fmt{display:none}
-.xhot{align-self:flex-start;margin-top:2px;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:600;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);white-space:nowrap}
-[data-k="ip"] .xhot{align-self:center}
-.xhot svg{width:10px;height:10px;vertical-align:-1px;margin-right:3px}
-@media (max-width:640px){.xrow{grid-auto-columns:64%;scroll-snap-type:x mandatory}}
 
 /* 6-2) 넓은 화면(1100 이상): 플랫폼 줄을 두 개씩 나란히 → 오른쪽 빈 곳 없앰 · 카드는 자리에 맞게 조금 줄어듦 */
 @media (min-width:1100px){
@@ -3188,13 +3174,6 @@ const splitSong = (t) => { let m; if ((m = t.split(" — ")).length === 2) retur
 const memeTag = (x) => { const o = String(x.o || "").trim(); const base = o && o.length <= 24 ? o : String(x.t || "").replace(/\s*\(.*\)\s*$/, ""); return base.startsWith("#") ? base : "#" + base.replace(/\s+/g, ""); };
 const memeKo = (x) => { const m = String(x.t || "").match(/\(([^)]+)\)\s*$/); return m ? m[1] : (x.o && x.o !== x.t ? x.t : ""); };
 const initials = (t) => { const w = String(t || "").replace(/[^\p{L}\p{N}\s]/gu, " ").trim().split(/\s+/).filter((x, i) => i === 0 || !/^(the|of|on|a|an|and|in)$/i.test(x)); return /[ㄱ-힣一-鿿]/.test(w[0] || "") ? (w[0] || "").slice(0, 2) : ((w[0] || "")[0] || "").toUpperCase() + ((w[1] || w[0] || "")[w[1] ? 0 : 1] || "").toUpperCase(); };
-// 🏠 X 2주 시험(12/10~12/21 · 총괄 · 사용자 승인 12/8): 단색 X 글자 로고(플랫폼 색 없음 · 메뉴엔 안 씀)
-const XLOGO = (cls) => `<svg class="${cls || ""}" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`;
-const xKey = (t) => String(t || "").toLowerCase().replace(/^#/, "").replace(/\s+/g, "");
-// 위 브리프 IP · 밈 카드와 이름이 같을 때만 'X에서도 화제 ♥N'
-const xHot = (k, x) => { const H = PD.xtrial && PD.xtrial.heat; if (!H || (k !== "ip" && k !== "memes")) return "";
-  const v = [x.t, x.o, k === "memes" ? memeTag(x) : ""].map(xKey).filter(Boolean).map((n) => H[n]).find((n) => n != null);
-  return v != null ? `<span class="xhot" title="X 시험 자료에 같은 이름이 있어요">${XLOGO()}X에서도 화제 ♥${esc(num(v))}</span>` : ""; };
 // 🏠 · TikTok ② '새로 퍼지는 밈'(12/16 사용자 승인 · PD.meme = 빌드 _meme_rising · 자료가 없으면 칸을 숨김)
 let MROPEN = false;
 document.addEventListener("click", (e) => { if (!e.target.closest("[data-mrmore]")) return; MROPEN = !MROPEN; redraw(); document.querySelector("[data-mrmore]")?.focus(); });
@@ -3216,19 +3195,6 @@ function memeRising() {
   const show = MROPEN ? L : L.filter((x) => x.conf !== "low" || x.uf).slice(0, 8);   // '지켜보는 중'(low)은 접어 둠
   return `<section class="gsec mrise"><h2>새로 퍼지는 밈 <span class="sub">${L.length}개</span>${info("우리가 모은 영상 글에서 요즘 여러 계정이 같이 쓰기 시작한 말 · 최근 7일 안 서로 다른 계정 5곳 이상 · 앞 4주보다 3배 이상 늘어난 말이 '퍼지는 중', 계정 2곳 · 영상 3개 이상이면 '막 보이기 시작함'(처음 보임) · 영상 형식 · 장르 이름은 뺐어요 · 그림을 누르면 영상 창")}</h2><div class="mrg">${show.map(card).join("")}</div>`
     + (L.length > show.length || MROPEN && L.length > 8 ? `<button type="button" class="mexp" style="display:block" data-mrmore aria-expanded="${MROPEN}">${MROPEN ? "접기" : `${L.length - show.length}개 더 보기`}</button>` : "") + `</section>`;
-}
-function xTrial() {
-  const X = PD.xtrial, L = (X && X.items) || [];
-  if (!L.length) return "";
-  const card = (x) => {
-    const loc = x.il ? "../" + x.il : "", web = okUrl(x.img), img = loc || web, at = loc && web ? ` data-alt="${esc(web)}"` : "";
-    const bt = `<div class="bt${img ? "" : " none"}"><span class="bph" aria-hidden="true">${XLOGO("xl")}</span>${img ? `<img src="${esc(img)}"${at} alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}${x.vid ? '<span class="fmt">영상</span>' : ""}</div>`;
-    const meta = [x.h ? "@" + esc(x.h) : "", x.d ? esc(md(x.d)) : ""].filter(Boolean).join(" · ");
-    const nums = [x.lk != null ? `♥ <b>${esc(num(x.lk))}</b>` : "", x.v != null ? `조회 <b>${esc(num(x.v))}</b>` : ""].filter(Boolean).join(" · ");
-    return `<a class="bc" href="${esc(x.u)}" target="_blank" rel="noopener noreferrer" title="X 원본 보기(새 탭)">${bt}<div class="bb"><div class="t">${esc(x.t || "(글 없음)")}</div>`
-      + `${meta ? `<div class="a">${meta}</div>` : ""}${nums ? `<div class="a">${nums}</div>` : ""}${x.why ? `<div class="r">왜: ${esc(x.why)}</div>` : ""}</div></a>`;
-  };
-  return `<section class="gsec xtrial"><h2>X에서 먼저 뜬 것 <span class="sub">시험 중 · ~12/21${X.date ? " · " + esc(md(X.date)) + " 읽음" : ""}</span>${info("2주 시험(12/10~12/21 · 월 · 목) · X 인기 글 중 우리 방향과 맞는 것(상 → 중) 최대 8개 · 누르면 X 원본(새 탭) · 12/22 에 계속할지 정해요")}</h2><div class="xrow">${L.slice(0, 8).map(card).join("")}</div></section>`;
 }
 // 진짜 로고(메뉴와 같은 그림) · 빌리·도우인 줄은 도우인 카드도 빌리빌리 로고(12/8 사용자 지시) · gradient id 는 lLogo 가 쓸 때마다 새로
 const bLogo = (p, u, cls) => lLogo(p).replace("<svg", cls ? `<svg class="${cls}"` : "<svg");
@@ -3278,9 +3244,9 @@ function briefCards(B) {
     const n = (ipN ? `<div class="n${x.vol ? " sm" : ""}" title="${esc(ipTr(x.nl) ? IP_HELP2 : IP_HELP)}">${ipTr(x.nl) ? "수집한 영상(인기 + 추적 계정) 중" : "수집한 인기 영상 중"} <b>${esc(num(x.n))}</b>건${x.ex && Number(x.ex.share) > 0 ? ` <small>(표본의 ${esc(String(Math.round(Number(x.ex.share) * 10) / 10))}%)</small>` : ""} <span class="ipi" aria-label="${esc(ipTr(x.nl) ? IP_HELP2 : IP_HELP)}">ⓘ</span></div>`
       : x.n != null && x.n !== "" ? `<div class="n"><b>${esc(typeof x.n === "number" ? num(x.n) : x.n)}</b>${esc(x.nl || "")}</div>` : "") + (dlt ? `<div class="ext">${dlt}</div>` : "") + (exl ? `<div class="ext">${esc(exl)}</div>` : "") + (x.why ? `<div class="r">${esc(x.why)}</div>` : "");
     let bb;
-    if (k === "memes") bb = `<div class="bb"><span class="tag">${esc(memeTag(x))}</span>${memeKo(x) ? `<div class="t">${sp}${esc(memeKo(x))}</div>` : st ? `<div class="t">${st}</div>` : ""}${n}${xHot(k, x)}</div>`;
+    if (k === "memes") bb = `<div class="bb"><span class="tag">${esc(memeTag(x))}</span>${memeKo(x) ? `<div class="t">${sp}${esc(memeKo(x))}</div>` : st ? `<div class="t">${st}</div>` : ""}${n}</div>`;
     else if (k === "sounds") bb = `<div class="bb"><div class="t">${sp}${esc(song[0])}</div>${song[1] ? `<div class="a">${esc(song[1])}</div>` : ""}${n}</div>`;
-    else bb = `<div class="bb"><div class="t">${sp}${esc(x.t || "")}</div>${x.o && x.o !== x.t ? `<div class="o">${esc(x.o)}</div>` : ""}${k === "ip" ? ipVol(x) : ""}${n}${xHot(k, x)}</div>`;
+    else bb = `<div class="bb"><div class="t">${sp}${esc(x.t || "")}</div>${x.o && x.o !== x.t ? `<div class="o">${esc(x.o)}</div>` : ""}${k === "ip" ? ipVol(x) : ""}${n}</div>`;
     const inner = `<span class="no">${i + 1}</span>${bt}${bb}`, go = cnvUrl(x.h) || u;
     const grp = !x.h && (!u || !CV_OK.test(u));   // 영상 · 게시물 주소가 아닌 카드(태그 · 음원 · 위키 · 공식 사이트 등)는 모두 묶음 미리보기(12/8 · 4칸 × 모든 플랫폼)
     if (grp) return `<a class="bc" href="${esc(u || "#")}"${u ? ' target="_blank" rel="noopener noreferrer"' : ""}${cvRegG(x, u, k, p, img)} title="미리보기">${inner}</a>`;
@@ -3623,7 +3589,7 @@ const PAGES = {
         ${TRB && TRB.latest?.updated ? `<div class="sub" title="매주 월요일 10:00 에 만들어져요">${esc(md(String(TRB.latest.updated)))} 판</div>` : ""}
         ${TRB && TRB.latest?.text ? `<div class="brieftxt">${esc(String(TRB.latest.text).slice(0, 1200))}${String(TRB.latest.text).length > 1200 ? "…" : ""}</div>` : TRB === false ? '<div class="sub">보기 사본을 못 불러왔어요.</div>' : TRB === null ? '<div class="sub">불러오는 중…</div>' : ""}
         <div style="margin-top:10px"><a class="btn" href="${esc(copyUrl("view=brief"))}">주간 브리프 모두 보기</a></div></div>`)
-      + memeRising() + xTrial()
+      + memeRising()
       + `<div class="gstat" id="gStat"></div>`
       + sec("플랫폼", "각 탭은 ① 이번 주 TOP → ② 지금 뜨는 것 → ③ 우리 취향 영상 순서예요", [
           card(`<span class="pic">${lLogo("youtube")}</span>YouTube`, "월별 Top 100 · 지금 뜨는 영상 · 쇼츠 · 음원 · 키워드", "../youtube/"),

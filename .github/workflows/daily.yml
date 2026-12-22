@@ -1,17 +1,13 @@
 name: daily-collect
 
 on:
+  # 12/22 사용자 승인 · 이중 운영: 맥 = 주(수집 + 평소 배포) · GitHub = 맥이 못 한 날만 하루 한 번 대신 배포하는 비상용.
+  #   예약은 13:30 KST 한 개뿐이고, 첫 일(gate 작업)이 '오늘 이미 배포됐나'를 보고 맥이 했으면 바로 끝나요(약 0.3분).
+  #   09:15 · 18:15 수집 · 10:30 예약 · data/market push 배포는 껐어요(맥이 해요 · 무료 시간을 가장 많이 먹던 것들).
+  #   수집(Apify · YouTube)은 GitHub 에서 안 해요(두 번 사지 않기 · 수동 실행에서 고를 때만).
+  #   지금(12/22) 무료 시간이 소진돼 막혀 있어요 · 켜는 순서는 README '맥으로 돌리기 · GitHub 로 돌아가기'.
   schedule:
-    - cron: "15 0 * * *"   # 매일 00:15 UTC = 09:15 KST
-    - cron: "15 9 * * *"   # 매일 09:15 UTC = 18:15 KST — 키워드 랭킹 빠진 목록 재시도만 (KR_COLLECT 가 on 일 때)
-    - cron: "30 1 * * *"   # 매일 01:30 UTC = 10:30 KST — 배포만(수집 · Apify · YouTube API 0) · 모든 탭 '오전 기준' 한 번 (2026-12-08 사용자 승인 · 월 09:50 예비는 이것이 대신)
-    - cron: "30 4 * * *"   # 매일 04:30 UTC = 13:30 KST — 배포만 · '오후 보충'(맥을 덮어 두어 오전 맥 자료가 늦은 날용)
-  # 맥 자료(주간 브리프 · 빌리 · 도우인 · Spytrend · 설명 등 data/market/ 아래)가 올라오면 1~2분 안에 화면에(2026-12-08 사용자 지시).
-  #   이 push 로 돌 때는 '배포만'(수집 · Apify · YouTube API 0). 봇(github-actions)의 커밋은 GitHub 규칙상 워크플로를 다시 부르지 않음.
-  #   여러 번 잇달아 올라오면 deploy-only 줄에서 기다리는 것 하나만 남아 한 번으로 합쳐져요.
-  push:
-    branches: [main]
-    paths: ["data/market/**"]
+    - cron: "30 4 * * *"   # 매일 04:30 UTC = 13:30 KST — 비상 '배포만'(맥이 오늘 배포했으면 건너뜀)
   workflow_dispatch:
     inputs:
       tiktok:
@@ -24,27 +20,50 @@ on:
         type: boolean
         default: false
       deploy_only:
-        description: "배포만(수집 · Apify · YouTube API 0 · 화면 코드만 바뀐 때 · 12/8)"
+        description: "배포만(수집 · Apify · YouTube API 0 · 12/8) - 12/22부터 기본 켜짐: 맥이 수집을 맡아서 GitHub 수집을 겹쳐 돌리면 Apify 를 두 번 삼"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
   actions: read   # '배포만' 실행이 다른 수집 실행이 끝나길 기다릴 때 목록을 봄
 
-# 수집 실행(매일 09:15 · 18:15 · 수동)과 '배포만' 실행(매일 10:30 · 13:30 · data/market push)은 줄을 나눠요.
+# 수집 실행(수동)과 '배포만' 실행(매일 13:30 비상 · 수동)은 줄을 나눠요.
 #   한 줄에 대기는 하나만 남아서, 같은 줄이면 '배포만'이 기다리던 수집 실행을 밀어내 취소할 수 있어서예요.
 #   대신 '배포만'은 빌드 전에 돌고 있는 수집 실행이 끝나길 기다린 뒤 최신 자료를 받아 빌드해요(옛 자료로 덮어쓰지 않게).
 concurrency:
-  group: ${{ (github.event_name == 'push' || github.event.schedule == '30 1 * * *' || github.event.schedule == '30 4 * * *' || inputs.deploy_only == true) && 'deploy-only' || 'daily-collect' }}
+  group: ${{ (github.event_name == 'schedule' || inputs.deploy_only == true) && 'deploy-only' || 'daily-collect' }}
   cancel-in-progress: false
 
 jobs:
+  # 비상 문지기: 예약 실행에서만 '오늘 이미 배포됐나'(emergency_check.py)를 봐요. 수동 실행은 늘 통과.
+  #   - 오늘 맥이 배포했으면 skip=true → 아래 큰 작업은 건너뜀(0.3분 안쪽)
+  #   - 저장소 자료가 사이트보다 옛것이면 이 작업이 실패(알림) → 옛 자료로 되돌리지 않음
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      skip: ${{ steps.chk.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            emergency_check.py
+            data/trends.db
+            data/deploy_check.json
+          sparse-checkout-cone-mode: false
+      - name: 오늘 이미 배포됐나
+        id: chk
+        if: github.event_name == 'schedule'
+        run: python3 emergency_check.py
+
   collect-build-deploy:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.result == 'success' && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      BUILD_ONLY: ${{ github.event_name == 'push' || github.event.schedule == '30 1 * * *' || github.event.schedule == '30 4 * * *' || inputs.deploy_only == true }}
+      BUILD_ONLY: ${{ github.event_name == 'schedule' || inputs.deploy_only == true }}
       BUILD_SLOT: ${{ github.event.schedule == '30 4 * * *' && 'alt' || '' }}   # 각 탭 머리 '오후 보충' 표시용
     steps:
       - uses: actions/checkout@v4
@@ -54,9 +73,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # 맥 자료 push 로 돈 때는 90초 모아 받기: 그 사이 올라온 push 들은 deploy-only 줄에서 대기 하나로 합쳐지고(나머지 취소),
-          # 이 실행이 그것까지 받아 한 번에 배포해요(2026-12-08 · Actions 시간 줄이기). 예약 '배포만'은 기다리지 않음.
-          if [ "${{ github.event_name }}" = "push" ]; then echo "맥 자료 push - 90초 모아 받기"; sleep 90; fi
           for i in $(seq 1 40); do
             N=$(gh run list --workflow daily.yml --json databaseId,status --jq "[.[] | select(.databaseId != ${{ github.run_id }} and (.status == \"in_progress\" or .status == \"queued\"))] | length" 2>/dev/null || echo 0)
             [ "$N" = "0" ] && break
@@ -69,13 +85,15 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: 쇼츠 다시 읽기만 (배포만 예약 회차 · 하루 한 번 · search.list 0 · 12/14 총괄)
-        if: env.BUILD_ONLY == 'true' && (github.event.schedule == '30 1 * * *' || github.event.schedule == '30 4 * * *')
-        continue-on-error: true
-        timeout-minutes: 3
+      # 안전장치(12/22): 저장소 비밀값의 SITE_PASSWORD · ACCESS_PATH 로 지금 사이트의 잠금 자료(gate.json)가 풀리는지 먼저 봐요.
+      #   다르면 배포하지 않아요(다른 비밀번호로 사이트를 덮어 모두 못 들어오게 되는 일 방지). 값은 출력하지 않아요.
+      - name: 비밀번호가 지금 사이트와 같은지 확인
         env:
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: python3 collect.py --reread || echo "::warning::쇼츠 다시 읽기 문제 - 기존 목록 유지"
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+        run: |
+          pip install --quiet cryptography==44.0.0
+          python3 emergency_check.py --password
 
       - name: YouTube 수집 (매일)
         if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'

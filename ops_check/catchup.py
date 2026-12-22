@@ -16,7 +16,71 @@ plist 에는 기존 StartCalendarInterval 을 그대로 두고 RunAtLoad=true ·
 import argparse, datetime as dt, fcntl, json, os, socket, subprocess, sys, time
 from pathlib import Path
 
-STATE = Path.home() / "Library" / "Application Support" / "ghs-catchup"
+STATE = Path(os.environ.get("GHS_CATCHUP_STATE") or (Path.home() / "Library" / "Application Support" / "ghs-catchup"))
+HERE = Path(__file__).resolve().parent
+
+
+# ── 잠자기 뒤 차례로 따라잡기 (12/22 · 사용자 지시 '깨어난 뒤 멈췄던 작업이 문제 없이 순차적으로') ──
+# 맥이 깨어나면 launchd 가 놓친 작업을 거의 같은 순간에 한꺼번에 불러요. 그래서
+#  ① 순서표(catchup_order.json · 작은 숫자 먼저: 수집 → 설명 · 브리프 → 배포 → 뒷정리)대로 시작하고
+#  ② 깨어난 직후 90초는 와이파이 · 이름풀이 · Tailscale 이 자리 잡길 기다리고(인터넷 · 이름풀이 둘 다 되어야 시작)
+#  ③ 줄 서 있는 작업은 대기 표(_queue/)에 이름을 적어 서로 보이게 해요(앞 순서 작업이 줄에 있으면 먼저 보내요).
+# 이 새 부분이 어디서 틀려도 작업은 그대로 시작해요(줄 서기가 일을 막지 않게 · 예외는 모두 삼킴).
+def job_order(name):
+    try:
+        t = json.loads((HERE / "catchup_order.json").read_text(encoding="utf-8"))
+        return int(t.get("order", {}).get(name, t.get("default", 50)))
+    except Exception:
+        return 50
+
+
+def wake_age():
+    """마지막으로 깨어난 뒤 지난 초(모르면 큰 수)."""
+    try:
+        out = subprocess.run(["/usr/sbin/sysctl", "-n", "kern.waketime"], capture_output=True, text=True, timeout=5).stdout
+        sec = int(out.split("sec =")[1].split(",")[0])
+        return max(0.0, time.time() - sec)
+    except Exception:
+        return 9999.0
+
+
+def dns_ok():
+    try:
+        socket.getaddrinfo("api.github.com", 443)
+        return True
+    except OSError:
+        return False
+
+
+def pid_alive(pid):
+    try:
+        os.kill(int(pid), 0)
+        return True
+    except Exception:
+        return False
+
+
+def lower_waiting(qdir, me, my_order):
+    """나보다 앞 순서이면서 아직 줄에 서 있는(살아 있는) 작업이 있나."""
+    try:
+        for f in qdir.glob("*.json"):
+            if f.stem == me:
+                continue
+            try:
+                q = json.loads(f.read_text())
+            except Exception:
+                continue
+            if not pid_alive(q.get("pid", 0)) or time.time() - q.get("ts", 0) > 1200:
+                try:
+                    f.unlink()
+                except OSError:
+                    pass
+                continue
+            if (q.get("order", 50), f.stem) < (my_order, me):
+                return True
+    except Exception:
+        return False
+    return False
 
 
 def latest_slot(now, slots, weekday):
@@ -98,22 +162,62 @@ def main():
     except OSError:
         pass
 
+    # 줄 서기(12/22): 깨어난 직후 한꺼번에 불린 작업들이 서로 보이도록, 인터넷을 기다리기 전에 먼저 대기 표에 이름을 적어요.
+    my_order = job_order(a.name)
+    qdir = STATE / "_queue"
+    qf = qdir / f"{a.name}.json"
+    queued = False
+    if not a.force:
+        try:
+            qdir.mkdir(exist_ok=True)
+            qf.write_text(json.dumps({"order": my_order, "pid": os.getpid(), "ts": time.time()}))
+            queued = True
+        except Exception:
+            pass
     for _ in range(10):
-        if net_ok():
+        if net_ok() and dns_ok():  # 인터넷 + 이름풀이 둘 다 되어야(깨어난 직후엔 연결만 되고 이름풀이가 늦는 일이 있어요)
             break
         time.sleep(30)
+    if not a.force:  # 깨어난 직후 90초는 와이파이 · Tailscale · 이름풀이가 자리 잡길 기다려요
+        try:
+            left = float(os.environ.get("GHS_CATCHUP_SETTLE", 90)) - wake_age()
+            if left > 0:
+                time.sleep(left)
+        except Exception:
+            pass
     late = (now - slot).total_seconds() / 60
-    log(f"실행 · 예정 {key}" + (f" · {late:.0f}분 늦게(따라잡기)" if late > 10 else "") + f" · 시도 {tries + 1}")
+    log(f"실행 · 예정 {key}" + (f" · {late:.0f}분 늦게(따라잡기)" if late > 10 else "") + f" · 시도 {tries + 1}" + (f" · 순서 {my_order}" if queued else ""))
     # 시작 줄 세우기(12/15 · 사용자 지시 '몰림 줄이기'): 여러 작업이 같은 순간에 시작해 연결 · 내려받기가 한꺼번에 몰리지 않게,
     # 전역 문(_start_gate.lock)을 잡은 작업만 시작하고 START_GAP 초 뒤에 문을 풀어 다음 작업이 시작해요(작업이 오래 돌아도 문은 그 뒤 풀림).
-    START_GAP = 45
+    # 12/22: 문을 잡아도 앞 순서(숫자가 작은) 작업이 아직 줄에 서 있으면 문을 돌려주고 기다려요(수집 → 설명 · 브리프 → 배포 순).
+    START_GAP = float(os.environ.get("GHS_CATCHUP_GAP", 45))
     gate = (STATE / "_start_gate.lock").open("w")
     got = False
-    for _ in range(0 if a.force else 450):  # 최대 약 15분 기다림(못 잡아도 실행은 해요 · 일을 놓치지 않게)
+    deadline = time.time() + 900
+    last_touch = time.time()
+    while not a.force and time.time() < deadline:  # 최대 약 15분 기다림(못 잡아도 실행은 해요 · 일을 놓치지 않게)
         try:
-            fcntl.flock(gate, fcntl.LOCK_EX | fcntl.LOCK_NB); got = True; break
+            fcntl.flock(gate, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError:
             time.sleep(2)
+            continue
+        if queued and lower_waiting(qdir, a.name, my_order):
+            fcntl.flock(gate, fcntl.LOCK_UN)
+            time.sleep(3)
+            if time.time() - last_touch > 30:
+                try:
+                    qf.write_text(json.dumps({"order": my_order, "pid": os.getpid(), "ts": time.time()}))
+                    last_touch = time.time()
+                except Exception:
+                    pass
+            continue
+        got = True
+        break
+    if queued:
+        try:
+            qf.unlink()
+        except OSError:
+            pass
     if got:
         import threading
         threading.Timer(START_GAP, lambda: fcntl.flock(gate, fcntl.LOCK_UN)).start()

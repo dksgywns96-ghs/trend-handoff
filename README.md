@@ -452,21 +452,31 @@ SITE_PASSWORD= ACCESS_PATH=local-test-path-0000000000 python3 build.py && python
 
 - YouTube 줄이 `vertical: true`(또는 월별 `short: true`)면 주소가 `watch?v=` 여도 쇼츠 주소로 맞춰 세로 표지 · 쇼츠 배지 · 세로 창으로 보여요(12/16).
 
-## 맥으로 돌리기 (임시 · 2026-12-17 · GitHub Actions 가 막힌 동안)
+## 맥 + GitHub 이중 운영 (2026-12-22 사용자 승인 · 맥 = 주 · GitHub = 비상 하루 한 번)
 
-Actions 무료 시간(또는 결제 문제)으로 워크플로가 시작하지 못해, 수집 · 배포를 GHS_mac 에서 돌려요(사용자 승인 12/17 · 비용 0).
+**맥이 수집 + 평소 배포**를 하고, **GitHub 는 맥이 그날 못 한 때만 13:30(KST)에 한 번 대신 배포**해요. GitHub Actions 는 12/17부터 무료 시간 소진(예산 $0 · 결제 실패 아님)으로 막혀 있고 **1/1에 풀려요**. 예산을 올리지 않아요(비용 0).
 
+### 맥 쪽 (주)
 - **무엇이 도나:** launchd `com.ghs.dashboard-run`(`ops_check/catchup.py` 로 감쌈) → `mac_run.py`. 시각 09:15(수집 + 배포) · 10:30 · 13:30(쇼츠 다시 읽기 + 배포) · 18:15(키워드 재시도 + 배포). 맥이 꺼져 있었으면 켜진 뒤 한 번 따라잡아요.
-- **어디서:** 자동화 전용 clone `~/Library/Application Support/ghs-dashboard-auto/repo`. `data/trends.db` 는 거기서만 써요. 오늘 무엇을 했는지는 같은 폴더의 `state.json`(Apify 를 두 번 사지 않음), 로그는 `~/Library/Logs/dashboard-run.log`.
+- **어디서:** 자동화 전용 clone `~/Library/Application Support/ghs-dashboard-auto/repo`. 오늘 무엇을 했는지는 같은 폴더의 `state.json`(Apify 를 두 번 사지 않음), 로그는 `~/Library/Logs/dashboard-run.log`.
+- **자료는 저장소에도 올라가요:** `mac_run.py` 의 `commit_push` 가 수집 직후 `data/trends.db` · `data/keyword_rank/*` · `data/market` 등(`DATA_FILES`)을 저장소 `main` 에 올려요. 그래서 GitHub 가 대신 배포해도 **맥이 만든 최신 자료**로 빌드돼요(옛 자료로 되돌리지 않음).
 - **배포 조건:** 루트 `.env` 의 `SITE_PASSWORD` 로 지금 배포된 `gate.json` 이 풀리고, 새 빌드가 암호화돼 있을 때만. 아니면 배포하지 않아요(틀린 값 · 평문 방지).
-- **맥 자료(`data/market/**`)** 는 push 즉시가 아니라 다음 회차에 화면에 나와요.
-- **GitHub 쪽 상태:** `daily-collect` 워크플로 꺼 둠 · 저장소 변수 `KR_COLLECT=off`.
+- **빌드마다 공개 표식:** `build.py` 가 사이트 루트에 `deploy_stamp.json`(`{at, by, runs_at}` · 비밀값 없음)을 둬요. `at` = 배포 시각(KST) · `by` = mac/github · `runs_at` = 그 빌드가 쓴 수집의 마지막 시각(`trends.db` 의 `max(finished_at)`).
 
-### GitHub 로 돌아가기 (하루 4번 배포 · 월 약 850분)
+### GitHub 쪽 (비상) — `.github/workflows/daily.yml`
+- **예약은 04:30 UTC(= 13:30 KST) 하나뿐.** 옛 09:15 · 18:15 수집 · 10:30 배포 예약과 `push(data/market/**)` 배포는 껐어요(무료 시간을 가장 많이 먹던 것). 수동 실행(`workflow_dispatch`)은 그대로이고 `배포만` 기본값이 켜짐으로 바뀌었어요(맥이 수집을 맡아서 GitHub 수집을 겹쳐 돌리면 Apify 를 두 번 삼).
+- **수집은 GitHub 에서 안 해요**(Apify · YouTube API 0 · 쇼츠 다시 읽기도 뺌 · `KR_COLLECT=off` 유지).
+- **첫 작업 `gate`(`emergency_check.py` · 약 0.3분):** ① 지금 사이트의 `deploy_stamp.json` 이 오늘(KST)이면 → 건너뜀(맥이 이미 배포). ② 표식이 없으면(처음 켠 날) 저장소의 `data/deploy_check.json` 의 `at`(맥이 배포 직후 올림)이 오늘이면 건너뜀. ③ 사이트의 `runs_at` 이 저장소 `trends.db` 보다 새로우면 → **배포하지 않고 실패 처리**(맥이 자료를 못 올린 날 옛 자료로 되돌리는 것을 막음 · GitHub 실패 알림). 이때는 맥에서 `commit_push` 를 확인해요.
+- **비밀번호 확인:** 큰 작업은 시작하자마자 저장소 비밀값(`SITE_PASSWORD` · `ACCESS_PATH`)으로 지금 사이트의 `gate.json` 을 풀어 봐요. 안 풀리면 배포하지 않아요(값은 로그에 안 나와요).
+- **되돌림 위험의 결론:** 배포 직전 최신성 비교는 위 ③ 이고, 정상일 때는 맥이 먼저 `trends.db` · `data/market` 을 저장소에 올리기 때문에 같은 자료예요. 맥이 수집은 했는데 push 에 실패한 날만 ③ 이 막아요.
 
-월요일에는 바꾸지 않아요(TikTok Apify 를 두 번 살 수 있음). 순서대로:
+### 1/1 이후 켜는 순서 (총괄에 알린 뒤 · 확인 뒤 켬)
+1. GitHub 결제 · 사용량 화면에서 **한도(무료 시간)가 리셋됐는지** 확인(예산은 $0 그대로 · 올리지 않음).
+2. 월요일이 아닌 날, 맥 자동화가 정상인 날에 `gh workflow enable daily.yml`. 저장소 변수 `KR_COLLECT` 는 `off` 그대로.
+3. **첫 비상 실행 시험:** 맥이 오늘 배포한 뒤라면 Actions → daily-collect → Run workflow(배포만)를 한 번 눌러 보거나 13:30 예약을 기다려요. 기대: `gate` 가 "오늘 이미 배포됨" 으로 끝나고 큰 작업은 건너뜀(총 약 0.3분). 이어서 맥 작업을 멈춘 날(예: `--no-deploy` 로만 돌린 날)에는 실제로 배포되고 `deploy_stamp.json` 의 `by` 가 `github` 로 바뀌는지 봐요.
+4. **맥 · GitHub 겹침 확인:** 13:30 에 맥 회차와 GitHub 가 거의 같이 도는지, `data: …` 커밋이 서로 거절 없이 올라가는지, 같은 자료로 두 번 배포돼도 사이트가 정상인지 한 주 지켜봐요. 문제가 있으면 `gh workflow disable daily.yml` 로 되돌려요.
+5. GitHub 로 완전히 돌아가야 할 때(맥이 오래 못 쓰일 때)는 별도로 총괄과 정해요(수집을 GitHub 로 옮기는 일은 `KR_COLLECT=on` + 예약 복원이 필요하고 Apify 중복 구매에 주의).
 
-1. 맥 작업 끄기: `launchctl bootout gui/$(id -u)/com.ghs.dashboard-run` 후 `mv ~/Library/LaunchAgents/com.ghs.dashboard-run.plist{,.disabled}`
-2. `.github/workflows/daily.yml` 에서 `push:` 트리거 블록(branches · paths 포함)을 지우고 push. 예약 4개(09:15 · 10:30 · 13:30 · 18:15)는 그대로 둬요. 18:15 회차에서도 맥 자료를 반영하려면 빌드 · 묶기 단계의 `steps.kr.outputs.changed` 조건을 함께 빼요.
-3. `gh workflow enable daily.yml && gh variable set KR_COLLECT -b on`
-4. 다음 예약 회차가 성공하는지, 사이트가 열리는지 확인.
+### 참고: 09:15 회차가 늦게 도는 까닭 (12/21 · 12/22)
+`dashboard-run.log` · `pmset` 기록상 12/22 는 09:54:04 에 맥이 깨어난 순간(덮개 열림 · `Wake … lid`)에 09:15 회차가 시작됐어요(12/21 도 09:51). 그 전에는 맥이 배터리로 **짧은 `DarkWake`(2~15초)만 반복**했고 매일 08:35 깨우기(`wakepoweron`)도 7초짜리라, 그동안 launchd 가 09:15 일을 시작하지 못했어요. 인터넷 흔들림 · 앞 작업 대기가 아니라 **맥 잠자기**예요. 13:30 은 12:55 깨우기 뒤 맥이 계속 깨어 있어 제시간에 돌았어요. 고치는 길(맥 깨우기 · 전원 설정)은 `ops_check/wake_setup.sh` 담당(총괄)에 알렸어요.
+

@@ -5,7 +5,7 @@
 - 대상: 화면에 나오는 영상 줄(브리프 카드 · 대시보드 순위 · 바깥 순위 · 이번 달 누적). 새 주소만 · 이미 설명한 주소는 다시 안 함.
 - 이미 모은 글자(제목 · 계정 · 숫자 · 어느 목록 몇 위)만 씀. YouTube API · Apify · 영상 페이지는 부르지 않음.
   claude 에는 웹 검색만 허락(모르는 밈 · 인물 풀이용) · 프롬프트에 영상 사이트는 열지 말라고 적음.
-- 하루 새로 최대 300개 · 30개씩 묶어 이 맥의 `claude -p`(추가 요금 없음) · 설명 작업(trend-explain) 끝에 돈다.
+- 하루 새로 최대 1000개(12/22 상향) · 30개씩 묶어 이 맥의 `claude -p`(추가 요금 없음) · 설명 작업(trend-explain) 끝에 돈다.
 - 우리 팀 영상(own · team 표시 · ghs 계정)은 뺀다.
 - 결과: data/market/video_explain.json — 형식은 루트 `자료형식_data_market.md`.
   키 = sha1(주소 ? 앞)[:16], 단 YouTube /watch 는 `…/watch?v=<id>` 까지.
@@ -32,7 +32,7 @@ OUT_REL = "data/market/video_explain.json"
 LOG = HERE / "history" / "video_explain.log"
 BATCH = 30
 PARALLEL = 2  # 12/15 3 → 2(몰림 줄이기)
-DAY_MAX = 300
+DAY_MAX = 1000  # 12/22 사용자 "상향" 승인 · 300→1000 · claude -p 라 추가 요금 0
 KEEP_DAYS = 30
 VIDEO_RE = re.compile(r"youtube\.com/(watch\?|shorts/)|youtu\.be/|tiktok\.com/@[^/]+/video/|instagram\.com/(p|reels?)/")
 TEAM_RE = re.compile(r"^@?ghs", re.I)

@@ -600,7 +600,7 @@ def meme_cands(today):
     c = {p: [] for p, _ in PLATS}
     for r in db_rows("youtube", ["keyword"], since):
         tops = r["ex"].get("top_videos") or []
-        if tops and tops[0].get("id"):
+        if tops and isinstance(tops[0], dict) and tops[0].get("id"):
             u = f"https://www.youtube.com/watch?v={tops[0]['id']}"
             c["youtube"].append({"word": r["title"], "rep": tops[0].get("title"), "url": u, "thumb": yt_thumb(u),
                                  "n": r["ex"].get("videos"), "label": "관련 영상 수"})
@@ -615,15 +615,18 @@ def meme_cands(today):
                             "thumb": covers.get(rep["external_id"]) if rep else None})
     sp = (latest("spytrend") or {}).get("hashtags") or {}
     for it in (sp.get("items") if isinstance(sp, dict) else sp) or []:
-        if it.get("name") and it["name"].lower() not in GENERIC:
+        if isinstance(it, dict) and it.get("name") and it["name"].lower() not in GENERIC:
             c["instagram"].append({"word": "#" + it["name"], "url": f"https://www.instagram.com/explore/tags/{it['name']}/",
                                    "n": it.get("posts"), "label": "게시물 수", "trend": it.get("trend_pct")})
     dy = latest("douyin") or {}
-    for it in ((dy.get("hot") or {}).get("items") or [])[:40]:
-        if not it.get("pinned") and it.get("url"):
+    hot = dy.get("hot") if isinstance(dy.get("hot"), dict) else {}
+    for it in (hot.get("items") or [])[:40]:
+        if isinstance(it, dict) and not it.get("pinned") and it.get("url"):
             c["china"].append({"word": it.get("title_ko") or it.get("title"), "orig": it.get("title"), "url": _dy_stable(it, dy),
                                "n": it.get("heat"), "label": "도우인 열기", "genre": it.get("genre")})
     for t in (latest("bilibili") or {}).get("tags_top") or []:
+        if not (isinstance(t, dict) and t.get("tag")):  # 12/21 밈 칸이 TypeError 로 빠진 자리 · 모양이 다른 줄은 건너뜀
+            continue
         c["china"].append({"word": "#" + t["tag"], "orig": t["tag"], "url": f"https://search.bilibili.com/all?keyword={t['tag']}",
                            "n": t.get("count"), "label": "빌리 상위 영상 수"})
     for p in c:
@@ -1465,6 +1468,54 @@ def refresh_sounds(log=print, force=False, git_push=False):
     return rels
 
 
+def net_ok():
+    import socket
+    for host in ("github.com", "api.anthropic.com"):
+        try:
+            socket.create_connection((host, 443), 6).close()
+            return True
+        except OSError:
+            continue
+    return False
+
+
+SEC_FN = {"sec_videos": "videos", "sec_ip": "ip", "sec_memes": "memes", "sec_sounds": "sounds", "sec_rivals": "rivals"}
+
+
+def repair(prev):
+    """같은 주 latest.json 에서 errors 에 적힌 칸만 다시 만들어 끼움. 성공한 칸 · 그림은 그대로, 실패해도 기존 칸은 안 지움."""
+    today = date.fromisoformat(prev["week"])
+    fns = {"videos": sec_videos, "ip": sec_ip, "memes": sec_memes, "sounds": sec_sounds, "rivals": sec_rivals}
+    left, fixed = [], []
+    for e in prev["errors"]:
+        key = SEC_FN.get(e.split(":")[0])
+        if not key:
+            left.append(e)
+            continue
+        errs = []
+        got = safe(fns[key], today, errs)
+        if errs or not got:
+            left.append(errs[0] if errs else e)
+            continue
+        for sec in prev["sections"]:
+            if sec["key"] == key:
+                sec["platforms"] = [{"platform": pl, "label": lab, "items": got[pl]} for pl, lab in PLATS if got.get(pl)]
+        fixed.append(key)
+    if left:
+        prev["errors"] = left
+    else:
+        prev.pop("errors", None)
+    if fixed:
+        fill_thumbs(prev["sections"])
+        write_brief(prev)
+        try:
+            print("공개 사본:", publish_public(prev, "빠진 칸 다시 채움 " + "·".join(fixed)))
+        except Exception as e:  # noqa: BLE001
+            print(f"공개 사본 실패: {type(e).__name__}")
+    print(f"빠진 칸 다시 채움: 채움 {fixed} · 아직 {left}")
+    return 3 if left else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true", help="만들어서 보여 주기만(파일 안 씀)")
@@ -1473,6 +1524,7 @@ def main():
     ap.add_argument("--force", action="store_true", help="--refresh-sounds 와 함께: 조건 없이 한 번(시험용)")
     ap.add_argument("--refresh-ip", action="store_true", help="이번 주 브리프의 ② IP 칸만 다시 만들어(카드 수 · 점유율 칸) 그림 채우고 공개 사본 push")
     ap.add_argument("--refresh-videos", action="store_true", help="이번 주 브리프의 ① 이주의 영상 칸만 다시 만들어(줄당 10개) 그림 채우고 공개 사본 push")
+    ap.add_argument("--repair", action="store_true", help="이번 주 브리프에서 실패(errors)한 칸만 다시 채움 · 성공한 칸은 그대로 · 아직 빠진 칸이 있으면 종료 코드 3")
     ap.add_argument("--fill-thumbs", action="store_true", help="이번 주 브리프의 그림만 다시 찾아 고치고 공개 사본 push(분석은 다시 안 함)")
     args = ap.parse_args()
     if args.refresh_ip:
@@ -1527,7 +1579,19 @@ def main():
         print(r or "④ 새로 고침 할 것 없음")
         return 0
     today = date.today()
+    monday = today - timedelta(days=today.weekday())
+    prev = jload(OUT / "latest.json")
+    if not args.dry and prev and prev.get("version") == 2 and prev.get("errors") and \
+            date.fromisoformat(prev["week"]) >= monday:
+        refresh_repo()  # 같은 주에 빠진 칸이 있으면 새로 만들지 않고 빠진 칸만 채움(catchup 재시도 · 12/22)
+        return repair(prev)
+    if args.repair:
+        print("이번 주 브리프에 빠진 칸 없음")
+        return 0
     if not args.dry:
+        if not net_ok():
+            print("인터넷이 안 돼서 시작 못 함 · 나중에 다시")
+            return 4
         refresh_repo()
     errs = []
     fns = {"videos": sec_videos, "ip": sec_ip, "memes": (lambda t: {}) if args.no_memes else sec_memes,
@@ -1563,7 +1627,7 @@ def main():
     except OSError:
         pass
     print(f"주간 브리프 완료: weekly_brief/{today.isoformat()}.json · 카드 {n}장" + (f" · 건너뛴 칸 {errs}" if errs else ""))
-    return 0
+    return 3 if errs else 0  # 칸이 빠졌으면 0 이 아니게 끝냄 → catchup 이 15분 뒤 다시(빠진 칸만 · 최대 3번 · 12/22)
 
 
 if __name__ == "__main__":

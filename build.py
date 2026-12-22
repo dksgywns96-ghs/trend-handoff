@@ -432,6 +432,24 @@ def write_json(path, obj, gz=False):
     path.with_suffix(".enc").write_text(base64.b64encode(blob).decode(), encoding="utf-8")
 
 
+def write_deploy_stamp(by):
+    """루트 deploy_stamp.json — 이 사이트가 언제 · 어떤 수집 자료로 만들어졌나(비밀값 없음 · 평문).
+    GitHub 비상 배포(emergency_check.py)가 '오늘 이미 배포됐나' · '저장소가 사이트보다 옛 자료인가'를 보는 표식이에요.
+    runs_at = trends.db 의 가장 최근 수집 끝난 시각(맥 자동화가 수집 뒤 저장소에 올림)."""
+    runs_at = None
+    try:
+        conn = db.connect(readonly=True)
+        try:
+            runs_at = conn.execute("SELECT max(finished_at) FROM runs").fetchone()[0]
+        finally:
+            conn.close()
+    except Exception:
+        pass
+    now = datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds")
+    OUT.joinpath("deploy_stamp.json").write_text(
+        json.dumps({"at": now, "by": by, "runs_at": runs_at}, ensure_ascii=False), encoding="utf-8")
+
+
 def write_root(access):
     """루트(/) 화면. SITE_PASSWORD 가 있으면 공통 잠금 화면(static/gate.html) + gate.json(비공개 경로를 암호화한 덩어리).
     gate.json 은 데이터와 같은 방식(AES-256-GCM · PBKDF2-SHA256 600000회)이지만 salt 는 따로 만든다.
@@ -2468,6 +2486,7 @@ def main():
 
     setup_encryption(base)
     write_root(access)
+    write_deploy_stamp("github" if os.environ.get("GITHUB_ACTIONS") else "mac")
     conn = with_keyword_rank(db.connect(readonly=True))
     m = meta(conn)
     write_json(base / "data" / "meta.json", m)
