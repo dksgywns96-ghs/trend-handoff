@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """유튜브 다운로더 (이 컴퓨터 전용). 표준 라이브러리 서버 + yt-dlp 호출."""
-import hashlib, hmac, ipaddress, json, os, re, secrets, shutil, socket, subprocess, sys, threading, time, uuid
+import hashlib, hmac, ipaddress, json, os, re, secrets, shutil, signal, socket, subprocess, sys, threading, time, uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs, unquote, quote, urljoin
 import urllib.request, urllib.error
@@ -347,6 +347,10 @@ _YT_SEQ = [0]
 YT_WAIT_MAX = 1800  # 차례 기다림 상한(초)
 
 
+class JobCancelled(Exception):
+    """사용자가 받기를 취소했어요(내부용 · 화면에는 따로 안 보여요)."""
+
+
 def yt_run(cmd, url, who, kind, job=None, **kw):
     """유튜브 요청은 차례표로 한 줄 세운 뒤 문지기(yt_gate.run)로 보내요. 유튜브가 아니면 바로 실행."""
     if not yt_gate.is_youtube(url):
@@ -359,6 +363,8 @@ def yt_run(cmd, url, who, kind, job=None, **kw):
         deadline = time.time() + YT_WAIT_MAX
         with YT_LINE:
             while YT_QUEUE[0] != ticket:
+                if job is not None and job.get("cancel"):
+                    raise JobCancelled()
                 if job is not None:
                     job["stage"] = "대기 중 (%d번째)" % (YT_QUEUE.index(ticket) + 1)
                 if time.time() > deadline:
@@ -438,12 +444,14 @@ def run_info(url):
     return info_summary(json.loads(r.stdout))
 
 
-def build_args(url, quality, info_json=None):
+def build_args(url, quality, info_json=None, tmpdir=None):
     out = os.path.join(DL_DIR, "%(title).80s [%(id)s].%(ext)s")
     a = [YTDLP, "--use-extractors", ALLOWED_EXTRACTORS, "--no-playlist", "--newline", "--no-warnings", "--no-mtime",
          "--max-filesize", "2G", "--match-filter", "!is_live",
          "--progress-template", "download:PROG|%(progress._percent_str)s|%(progress._speed_str)s|%(progress._eta_str)s",
          "--print", "after_move:FILE|%(filepath)s", "-o", out]
+    if tmpdir:  # 만드는 중 임시 파일(.part 등)은 이 작업 전용 폴더에만 둬요 → 취소하면 이 폴더째 지움
+        a += ["-P", "temp:" + tmpdir]
     if (urlparse(url).hostname or "").lower() in BILI_HOSTS:
         a += ["--http-chunk-size", "10M"]  # 빌리빌리 영상 조각 크기를 키워야 403/567 이 줄어요(시험 확인 2026-12-08)
     if quality == "mp3":
@@ -533,36 +541,178 @@ def _tail_log(path, job, lines, stop):
         time.sleep(0.4)
 
 
-def download_once(job, url, quality, info_json, log_path):
-    args = build_args(url, quality, info_json)
+def _job_pids(log_path):
+    """이 받기 로그 파일을 열고 있는 프로세스 번호(우리가 만든 yt-dlp · 그 자식). 맥 기본 도구 lsof 사용."""
+    try:
+        r = subprocess.run(["/usr/sbin/lsof", "-t", log_path], capture_output=True, text=True, timeout=10)
+        return [int(x) for x in r.stdout.split() if x.isdigit()]
+    except Exception:
+        return []
+
+
+def _stop_job_procs(log_path):
+    """취소: 이 작업이 시작한 yt-dlp 묶음(새 프로세스 묶음 맨 앞 번호 = 자기 번호)만 멈춰요.
+    자식(ffmpeg 등)은 같은 묶음이라 함께 멈춰요. 다른 프로세스는 건드리지 않아요."""
+    me = os.getpid()
+    for pid in _job_pids(log_path):
+        if pid == me:
+            continue
+        try:
+            if os.getpgid(pid) == pid:  # 우리가 start_new_session 으로 따로 만든 묶음의 맨 앞만
+                os.killpg(pid, signal.SIGTERM)
+        except OSError:
+            pass  # 이미 끝났으면 그냥 넘어가요
+
+
+def _cancel_watch(job, log_path, stop):
+    """취소 표시가 서면 이 작업의 yt-dlp 를 멈춰요. 문지기 대기 중에 시작해도 시작하는 순간 멈춰요."""
+    while not stop.is_set():
+        if job.get("cancel"):
+            _stop_job_procs(log_path)
+        stop.wait(0.5)
+
+
+def download_once(job, url, quality, info_json, log_path, tmpdir):
+    if job.get("cancel"):
+        raise JobCancelled()
+    args = build_args(url, quality, info_json, tmpdir)
     lines = []
     with open(log_path, "wb") as out:
         stop = threading.Event()
         t = threading.Thread(target=_tail_log, args=(log_path, job, lines, stop), daemon=True)
         t.start()
+        w = threading.Thread(target=_cancel_watch, args=(job, log_path, stop), daemon=True)
+        w.start()
         try:
             r = yt_run(args, url=url, who="다운로더", kind="download", job=job, timeout=3 * 3600,
-                       capture_output=False, stdout=out, stderr=subprocess.PIPE, text=True)
+                       capture_output=False, stdout=out, stderr=subprocess.PIPE, text=True,
+                       start_new_session=True)  # 취소 때 이 작업만 멈추려고 따로 묶음(새 프로세스 그룹)으로 실행
         finally:
             stop.set()
             t.join(15)
+            w.join(15)
     if getattr(r, "gate_blocked", False):
         raise yt_gate.Cooldown(yt_gate.status()["cooldown_until"])
     return r, lines
 
 
+FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
+FFPROBE = shutil.which("ffprobe") or "/opt/homebrew/bin/ffprobe"
+CONVERT_MAX_SEC = 3 * 3600  # 변환 상한(넘으면 멈추고 받은 그대로 둠)
+
+
+def _probe_codec(path, stream):
+    """첫 번째 영상(v) 또는 소리(a) 줄의 코드 이름. 못 읽으면 빈 문자열."""
+    try:
+        r = subprocess.run([FFPROBE, "-v", "error", "-select_streams", stream + ":0",
+                            "-show_entries", "stream=codec_name", "-of", "csv=p=0", path],
+                           capture_output=True, text=True, timeout=60)
+        return r.stdout.strip().splitlines()[0].strip() if r.returncode == 0 and r.stdout.strip() else ""
+    except Exception:
+        return ""
+
+
+def _end_convert(p):
+    """변환 프로세스 묶음을 멈춰요: 먼저 정상 종료 신호, 3초 안에 안 끝나면 강제 종료. 이 변환(p)만 대상."""
+    try:
+        os.killpg(p.pid, signal.SIGTERM)
+    except OSError:
+        pass
+    t0 = time.time()
+    while p.poll() is None and time.time() - t0 < 3:
+        time.sleep(0.2)
+    if p.poll() is None:
+        try:
+            os.killpg(p.pid, signal.SIGKILL)
+        except OSError:
+            pass
+    p.wait()
+
+
+def to_h264(job, path, tmpdir):
+    """받은 mp4 의 영상이 h264 가 아니면(VP9 · AV1 · HEVC) h264 + aac 로 바꿔 같은 자리에 둬요.
+    h264 면 그대로. 변환이 실패하면 받은 파일을 그대로 두고 알림만 남겨요. 취소하면 JobCancelled.
+    반환: 알림 문구 또는 None."""
+    if not path.lower().endswith(".mp4"):
+        return None
+    vc = _probe_codec(path, "v")
+    if not vc or vc == "h264":
+        return None
+    ac = _probe_codec(path, "a")
+    out = os.path.join(tmpdir, "h264.mp4")  # 변환 결과는 이 작업 폴더에 먼저 만들고, 다 되면 원래 자리로 옮겨요
+    args = [FFMPEG, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-i", path,
+            "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p"]
+    args += ["-c:a", "copy"] if ac == "aac" else ["-c:a", "aac", "-b:a", "192k"]
+    args += ["-movflags", "+faststart", out]
+    job["stage"] = "변환 중 (영상 형식 맞추는 중)…"
+    with open(os.path.join(tmpdir, "ffmpeg.log"), "wb") as errf:
+        p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=errf,
+                             start_new_session=True)  # 취소 때 이 변환만 멈추려고 따로 묶음으로 실행
+        deadline = time.time() + CONVERT_MAX_SEC
+        while True:
+            try:
+                p.wait(timeout=0.5)
+                break
+            except subprocess.TimeoutExpired:
+                if job.get("cancel") or time.time() > deadline:
+                    _end_convert(p)
+                    if job.get("cancel"):
+                        raise JobCancelled()
+                    break
+    if job.get("cancel"):
+        raise JobCancelled()
+    job["stage"] = ""
+    if p.returncode != 0 or not os.path.isfile(out) or os.path.getsize(out) == 0:
+        return "영상 형식을 바꾸지 못해서 받은 그대로 저장했어요."
+    os.replace(out, path)  # 같은 폴더 안에서 바꿔 끼움(원래 파일은 이때 사라짐 · 새 변환본만 남음)
+    return None
+
+
+def _trash_job_file(job):
+    """취소한 받기의 파일(받은 원본 · 변환 중 취소한 원본)을 휴지통으로 옮겨 목록에서 빼요.
+    영구 삭제가 아니라서 휴지통 되돌리기 · 7일 정리 규칙을 그대로 따라요(총괄 지시 12/22)."""
+    fp = job.get("file")
+    if not fp or not safe_path(fp) or not os.path.isfile(fp):
+        return
+    if os.path.dirname(os.path.realpath(fp)) != os.path.realpath(DL_DIR):  # downloads/ 바로 안의 파일만
+        return
+    name = os.path.basename(fp)
+    with _RENAME_LOCK:
+        os.makedirs(TRASH_DIR, mode=0o700, exist_ok=True)
+        tname = _trash_name(name)
+        dst = os.path.join(TRASH_DIR, tname)
+        if not safe_path(dst):
+            return
+        try:
+            os.rename(fp, dst)
+        except OSError:
+            return
+        ti = _load_trash()
+        ti[tname] = {"name": name, "orig": None, "t": int(time.time())}
+        _save_trash(ti)
+
+
 def worker(jid, url, quality):
     job = JOBS[jid]
     lp = os.path.join(INFO_DIR, jid + ".log")
+    tmp = os.path.join(INFO_DIR, jid + ".tmp")  # 이 작업 전용 임시 폴더(취소 · 끝난 뒤 통째로 지움)
     try:
         os.makedirs(INFO_DIR, mode=0o700, exist_ok=True)
+        os.makedirs(tmp, mode=0o700, exist_ok=True)
         info = info_cache_fresh(url)
-        r, lines = download_once(job, url, quality, info, lp)
+        r, lines = download_once(job, url, quality, info, lp, tmp)
+        if job.get("cancel"):
+            return  # 취소됐으면 화면 줄은 이미 뺐어요. 실패 기록 · 다시 받기 없음
         if r.returncode != 0 and info:  # 저장된 조회 결과로 실패하면 한 번만 다시 조회
             job["stage"] = ""
-            r, lines = download_once(job, url, quality, None, lp)
+            r, lines = download_once(job, url, quality, None, lp, tmp)
+            if job.get("cancel"):
+                return
         fp = job.get("file")
         if r.returncode == 0 and fp and safe_path(fp) and os.path.isfile(fp):
+            note = to_h264(job, fp, tmp)  # 영상 형식이 h264 가 아니면 바꿔 저장(인스타 VP9 → 파인더 미리보기 안 되는 문제)
+            if note:
+                job["notice"] = note
             name = os.path.basename(fp)
             custom = job.get("custom")
             if custom:  # 사용자가 정한 이름으로 바꿈(이름 바꾸기와 같은 규칙). 못 바꾸면 원래 이름 그대로 두고 알림
@@ -578,6 +728,8 @@ def worker(jid, url, quality):
         else:
             fail_job(job, (r.stderr or "") + "\n" + "\n".join(lines))
             log_job(url, False, job.get("reason") or "그 밖의 이유")
+    except JobCancelled:
+        pass  # 사용자가 취소 · 화면 줄은 이미 뺐어요
     except yt_gate.Cooldown as e:
         job.update(state="error", error=str(e), reason="쉬는 중")
         log_job(url, False, "쉬는 중")
@@ -585,6 +737,8 @@ def worker(jid, url, quality):
         job.update(state="error", error=str(e), reason="대기 초과")
         log_job(url, False, "대기 초과")
     except Exception as e:
+        if job.get("cancel"):
+            return  # 취소 중에 난 오류는 알리지 않음
         fail_job(job, str(e))
         log_job(url, False, job.get("reason") or "그 밖의 이유")
     finally:
@@ -592,8 +746,22 @@ def worker(jid, url, quality):
             os.remove(lp)
         except OSError:
             pass
+        if job.get("cancel"):
+            _trash_job_file(job)  # 취소한 항목은 받지 않은 것으로: 받아 둔 파일도 휴지통으로(되돌리기 가능)
+        shutil.rmtree(tmp, ignore_errors=True)  # 만들다 만 임시 파일 정리(취소 · 실패 · 완료 모두). 이 작업 폴더만 지움
         with ACTIVE_LOCK:
             ACTIVE["n"] -= 1
+
+
+def cancel_job(jid):
+    """진행 중 받기 취소(2026-12-22 총괄 일감). 이 서버가 가진 작업 번호만 찾고, 목록에서 빼고 멈춤 표시를 세워요.
+    실제 프로세스 정지 · 임시 파일 정리는 그 작업의 워커 · 감시 스레드가 해요. 완료된 것은 여기서 지우지 않아요(지우기 사용)."""
+    job = JOBS.get(jid)
+    if not job or job.get("state") != "running":
+        return 404, "취소할 작업이 없어요. 이미 끝났거나 없는 작업이에요."
+    job["cancel"] = True
+    JOBS.pop(jid, None)
+    return 200, None
 
 
 def safe_path(path):
@@ -1009,6 +1177,9 @@ class H(BaseHTTPRequestHandler):
         if self.path == "/api/rename":
             code, msg, newname = do_rename(str(data.get("old", "")), str(data.get("name", "")))
             return self._json({"error": msg} if msg else {"name": newname}, code)
+        if self.path == "/api/cancel":  # 진행 중 받기 취소(id 는 이 서버가 만든 작업 번호만 찾음 · 경로로 쓰지 않음)
+            code, msg = cancel_job(str(data.get("id", "")))
+            return self._json({"error": msg} if msg else {"ok": True}, code)
         url = str(data.get("url", "")).strip()
         try:
             if (urlparse(url).hostname or "").lower() in YT_HOSTS:

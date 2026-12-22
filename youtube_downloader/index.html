@@ -135,10 +135,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--accent);ou
 #dl,#dlName{min-width:0}
 .tools{display:inline-flex;gap:4px;align-items:center;margin-left:6px;vertical-align:middle}
 .tools .ed-btn{margin-right:0}
-/* 지우기 확인(그 줄 안에서 한 줄) · 되돌리기 줄 */
-.del-ask{grid-column:1/-1;display:flex;gap:8px;align-items:center;min-width:0}
-.del-ask .q{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
-.del-ask .btn{height:30px;padding:0 10px;font-size:13px;flex:0 0 auto}
+/* 되돌리기 줄(지우기 직후 8초) */
 #undoBar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
 #undoBar .btn{height:30px;padding:0 10px;font-size:13px}
 @media(max-width:640px){.cols{grid-template-columns:minmax(0,1fr) 150px 56px}.tools .ed-btn{min-width:28px;padding:0 4px}}
@@ -341,30 +338,18 @@ async function files(){
   }
 }
 
-// 지우기: 🗑 를 누르면 그 줄 전체에서 한 번 더 물어요(휴대폰에서도 한 줄). 지우면 줄이 바로 사라지고 잠깐 되돌리기 링크를 보여요.
-function askDelete(row,f){
-  if(row.querySelector('.del-ask'))return;
-  const kids=[...row.children];
-  kids.forEach(k=>k.classList.add('hide'));
-  const box=el('div','del-ask');
-  const q=el('span','q','\u201c'+f.name+'\u201d 을 지울까요?');
-  const yes=el('button','btn primary','지우기');yes.type='button';
-  const no=el('button','btn','취소');no.type='button';
-  no.onclick=()=>{box.remove();kids.forEach(k=>k.classList.remove('hide'))};
-  yes.onclick=async()=>{
-    yes.disabled=true;
-    try{
-      const r2=await fetch('/api/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name})});
-      const d2=await r2.json().catch(()=>({}));
-      if(!r2.ok)throw new Error(d2.error||'지우지 못했어요.');
-      row.remove();
-      showUndo(f.name,d2.trash);
-      files();
-    }catch(e){showErr(e.message);yes.disabled=false}
-  };
-  box.append(q,no,yes);
-  row.append(box);
-  yes.focus();
+// 지우기: 🗑 를 누르면 바로 지워요(확인 없음 · 사용자 지시 12/22). 줄이 바로 사라지고, 위의 노란 줄에서 되돌리기를 8초 동안 보여요.
+async function askDelete(row,f){
+  if(row.dataset.busy)return; // 두 번 눌러도 한 번만
+  row.dataset.busy='1';
+  try{
+    const r2=await fetch('/api/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name})});
+    const d2=await r2.json().catch(()=>({}));
+    if(!r2.ok)throw new Error(d2.error||'지우지 못했어요.');
+    row.remove();
+    showUndo(f.name,d2.trash);
+    files();
+  }catch(e){delete row.dataset.busy;showErr(e.message)}
 }
 let undoTimer=0;
 function showUndo(name,tname){
@@ -460,6 +445,9 @@ function paintJob(row,id,j){
     const bar=el('div','bar'),bi=el('i');bar.append(bi);
     bi.style.width=(j.percent||0)+'%';
     c2.append(el('div','sub',(j.stage||((j.percent||0).toFixed(1)+'%'))+[j.speed&&' · '+j.speed,j.eta&&' · 남은 '+j.eta].filter(Boolean).join('')),bar);
+    const stop=el('button','btn','취소');stop.type='button';stop.title='받는 것을 멈추고 목록에서 뺄게요';
+    stop.onclick=()=>askCancel(row,id);
+    c3.append(stop);
   }else if(j.state==='done'){
     const bar=el('div','bar'),bi=el('i');bar.append(bi);bi.style.width='100%';
     c2.append(el('div','sub','완료'),bar);
@@ -479,6 +467,18 @@ function jobRowFor(id){
   if(!row){row=el('div','row cols');row.dataset.id=id;$('jobs').append(row)}
   return row;
 }
+// 받는 중 취소: 누르면 바로 멈추고 줄을 빼요(확인 없음 · 사용자 지시 12/22). 취소한 받기는 다시 받으면 돼요.
+async function askCancel(row,id){
+  if(row.dataset.busy)return;
+  row.dataset.busy='1';
+  try{
+    const r=await fetch('/api/cancel',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(d.error||'멈추지 못했어요.');
+    WATCHING.delete(id);
+    row.remove();
+  }catch(e){delete row.dataset.busy;showErr(e.message)}
+}
 function watchJob(id,first){
   const row=jobRowFor(id);
   if(first)paintJob(row,id,first);
@@ -490,8 +490,10 @@ function watchJob(id,first){
     if(busy)return; // 앞의 확인이 안 끝났으면 건너뜀(겹침 방지)
     busy=true;
     try{
-      const j=await(await fetch('/api/status?id='+id)).json();
-      paintJob(row,id,j);
+      const r=await fetch('/api/status?id='+id);
+      if(r.status===404){clearInterval(iv);WATCHING.delete(id);row.remove();return} // 취소되어 목록에서 빠진 작업
+      const j=await r.json();
+      if(!row.dataset.busy)paintJob(row,id,j); // 취소 요청을 보내는 중에는 줄을 다시 그리지 않음
       if(j.state!=='running'){clearInterval(iv);WATCHING.delete(id);if(j.state==='done')files()}
     }catch(e){}
     finally{busy=false}
