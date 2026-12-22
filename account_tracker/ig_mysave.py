@@ -23,7 +23,7 @@ KST = timezone(timedelta(hours=9))
 MAX_FILE = 2_000_000
 CHECK_PER_RUN = 15
 QUEUE_PER_DAY = 10   # 개인 계정 → 읽기 목록 하루 상한(없는 이름 · 지운 계정도 '개인'으로 보일 수 있어서)
-NEVER = {"joonii._.0520", "clojet2", "daram_gh", "ghs.contents2026"}  # 사용자 · 부계정 · 우리 팀 계정은 읽기 목록 · 후보에 넣지 않음
+NEVER = {"MY_MAIN_ACCOUNT_1", "MY_MAIN_ACCOUNT_2", "daram_gh", "ghs.contents2026"}  # 사용자 · 부계정 · 우리 팀 계정은 읽기 목록 · 후보에 넣지 않음 (MY_MAIN_ACCOUNT_* 는 새 환경에서 사용자 본인 계정 이름으로 바꿔요)
 
 
 def _clean(v, n):

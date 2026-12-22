@@ -339,7 +339,7 @@ def queue_read(platform, url, personal=False):
         return True, READ_MSG.get(platform, "다음 비서 읽기부터 들어가요") + " · API 는 쓰지 않아요."
 
 
-IG_NEVER = {"joonii._.0520", "clojet2", "daram_gh", "ghs.contents2026"}  # 사용자 · 부계정 · 우리 팀(ig_mysave.NEVER 와 같음)
+IG_NEVER = {"MY_MAIN_ACCOUNT_1", "MY_MAIN_ACCOUNT_2", "daram_gh", "ghs.contents2026"}  # 사용자 · 부계정 · 우리 팀(ig_mysave.NEVER 와 같음)
 try:
     import ig_mysave as _ms
     IG_NEVER |= set(_ms.NEVER)
