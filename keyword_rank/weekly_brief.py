@@ -48,8 +48,8 @@ TRACKER = ROOT / "account_tracker" / "data" / "tracker.db"
 CLAUDE = "/opt/homebrew/bin/claude"
 MODEL = "sonnet"
 PLATS = [("youtube", "▶ YouTube"), ("tiktok", "♪ TikTok"), ("instagram", "◎ Instagram"), ("china", "◆ 빌리·도우인")]
-SECTIONS = [("videos", "① 이주의 영상"), ("ip", "② 이주의 IP"), ("memes", "③ 이주의 밈"),
-            ("sounds", "④ 이주의 음원"), ("rivals", "⑤ 경쟁 채널의 뜨는 영상")]
+SECTIONS = [("videos", "① 이주의 영상"), ("ip", "② 이주의 IP"), ("memes", "이주의 밈(꺼 둠)"),
+            ("sounds", "③ 이주의 음원"), ("rivals", "④ 경쟁 채널의 뜨는 영상")]
 MEMES_ON = False  # ③ 밈 칸은 사용자 지시(12/22 '제거')로 꺼 둠 · 밈은 meme_rising.py(🏠 · TikTok '새로 퍼지는 밈')가 맡음 · 켜려면 True
 TEAM = re.compile(r"^@?ghs", re.I)  # 우리 팀 계정(@GHS707x · @ghs_korea 등) · 바깥 영상 후보에서 뺌
 FIELD = re.compile(r"roblox|robux|anime|animation|animated|cartoon|minecraft|brookhaven|blox|애니|만화|로블록스|"
