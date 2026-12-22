@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME = "㉗ 막힌 읽기"
-SOURCES = ("bilibili", "douyin", "ytcharts", "instagram_personal", "my_lists", "x", "tracker_blocked", "feed_recs")
+SOURCES = ("bilibili", "douyin", "ytcharts", "instagram_personal", "my_lists", "tracker_blocked", "feed_recs")
 
 
 def scan(today=None):
@@ -24,7 +24,7 @@ def scan(today=None):
             continue
         f = files[-1]
         day = datetime.date.fromisoformat(f.stem[-10:])
-        if (today - day).days > (8 if src in ("my_lists", "x") else 2):
+        if (today - day).days > (8 if src in ("my_lists",) else 2):
             continue
         try:
             d = json.loads(f.read_text(encoding="utf-8"))
@@ -38,7 +38,7 @@ def scan(today=None):
                     txt = v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
                     found.append(f"{f.name} {k}: {txt[:140]}")
         prev = [p.stat().st_size for p in files[-8:-1]]
-        if len(prev) >= 3 and src not in ("my_lists", "x", "tracker_blocked") and f.stat().st_size < 0.15 * statistics.median(prev):
+        if len(prev) >= 3 and src not in ("my_lists", "tracker_blocked") and f.stat().st_size < 0.15 * statistics.median(prev):
             found.append(f"{f.name} 평소보다 아주 작음({f.stat().st_size // 1024}KB / 평소 {int(statistics.median(prev)) // 1024}KB)")
     return found
 

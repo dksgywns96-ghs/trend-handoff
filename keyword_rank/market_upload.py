@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 EXT = HERE.parent / "market_ext"
 REPO = Path.home() / "trend-explain-repo"
 LOG = HERE / "history" / "market_upload.log"
-PREFIXES = ("spytrend", "bilibili", "douyin", "hypeauditor", "x", "tt_reread", "tt_refresh", "ig_reread", "ytcharts", "today_youtube", "music", "letsplayindex")  # 이것만 올림(ytcharts = 비서 2 유튜브 차트 5개국 Shorts 노래 · 노래 주간 + 한국 소식 카드 · 12/8 · x = X 시험 · tt_refresh = 계정 추적이 TikTok 영상 숫자를 매일 다시 읽은 것(공개 숫자 · 12/15) · tt_reread = 계정 추적이 바깥 TikTok 위 20 을 지금 값으로 다시 읽은 것 · 팀 자료 아님 · 12/8)
+PREFIXES = ("spytrend", "bilibili", "douyin", "hypeauditor", "tt_reread", "tt_refresh", "ig_reread", "ytcharts", "today_youtube", "music", "letsplayindex")  # 이것만 올림(ytcharts = 비서 2 유튜브 차트 5개국 Shorts 노래 · 노래 주간 + 한국 소식 카드 · 12/8 · tt_refresh = 계정 추적이 TikTok 영상 숫자를 매일 다시 읽은 것(공개 숫자 · 12/15) · tt_reread = 계정 추적이 바깥 TikTok 위 20 을 지금 값으로 다시 읽은 것 · 팀 자료 아님 · 12/8)
 X_RE = re.compile(r"x_\d{4}-\d\d-\d\d\.json")  # x_검색어_* 는 맥 전용이라 올리지 않음
 QUIET = 300  # 5분 묶기
 MAX_WAIT = 1800
@@ -54,7 +54,7 @@ def _x_has_items(f):
 
 def sources():
     return sorted(f for p in PREFIXES for f in EXT.glob(f"{p}_*.json")
-                  if f.is_file() and (p != "x" or (X_RE.fullmatch(f.name) and _x_has_items(f)))
+                  if f.is_file()
                   and (p != "music" or MUSIC_RE.fullmatch(f.name))
                   and (p not in ("bilibili", "douyin") or DATED_RE.fullmatch(f.name)))  # bilibili_weekly_archive 같은 날짜 없는 파일은 그대로 올리지 않음(전체 기간은 bilibili_alltime.py 가 따로)  # music = 비서 음원 차트 읽기(music_<출처>_날짜 · 12/8 밤)
 
@@ -313,7 +313,7 @@ def stage(log=log, repo=REPO):
             except Exception:  # noqa: BLE001
                 pass
             continue
-        if src.name.startswith(("x_", "ytcharts_", "music_")):  # X 시험 · 유튜브 차트: 표지만 받아 둠(covers/ 같은 키 규칙)
+        if src.name.startswith(("ytcharts_", "music_")):  # X 시험 · 유튜브 차트: 표지만 받아 둠(covers/ 같은 키 규칙)
             try:
                 obj = add_covers(obj, repo, log=log)
                 body = (json.dumps(obj, ensure_ascii=False, indent=1) + "\n").encode()
@@ -542,11 +542,6 @@ def main():
         explain_summary.run(repo=REPO)
     except Exception as e:  # noqa: BLE001
         log(f"한 줄 요약 건너뜀: {type(e).__name__}")
-    try:  # X 시험 검색어(오늘 · 내일이 시험 날이고 없으면 · 맥 전용 market_ext/x_검색어_*.json)
-        import x_queries
-        x_queries.due(log=log)
-    except Exception as e:  # noqa: BLE001
-        log(f"X 검색어 건너뜀: {type(e).__name__}")
     try:  # 비서가 브리프 대표 영상(market_ext/brief_rep_*.json)을 새로 읽어 두었으면 이번 주 브리프 그림 · rep 다시 채움
         rp = sorted(EXT.glob("brief_rep_*.json"))
         mark = HERE / "history" / "brief_rep.done"

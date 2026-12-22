@@ -1140,48 +1140,6 @@ def _mock_rep(items, key):
             x["il"], x["img"] = None, None  # 그림 없는 카드(ph) → rep 그림으로 채워지는지 확인
 
 
-def _xtrial():
-    """🏠 'X에서 먼저 뜬 것'(2주 시험 · 12/10~12/21 · 사용자 승인 12/8 · 형식 market_ext/x_읽는법.md 3절).
-    가장 최근 data/market/x_YYYY-MM-DD.json 에서 fit 상 → 중 · 좋아요 많은 순 최대 8개. 새 탭 없이 🏠 브리프 아래 한 줄.
-    heat = IP · 밈 이름(소문자 · # 뺌) → 가장 큰 ♥ (위 브리프 같은 이름 카드에 'X에서도 화제' 표시용 · 모든 fit)."""
-    files = sorted(MARKET.glob("x_[0-9][0-9][0-9][0-9]-*.json"))
-    if not files:
-        return None
-    for f in reversed(files):  # 막힌 날 파일(items 없음 · 깨짐)은 건너뛰고 앞 회차 유지(12/17)
-        try:
-            d = json.loads(f.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        if isinstance(d, dict) and d.get("items"):
-            break
-    else:
-        return None
-    xurl = lambda u: u.split("?")[0] if isinstance(u, str) and re.fullmatch(r"https://(x|twitter)\.com/\w{1,30}/status/\d{5,25}", u.split("?")[0]) else None
-    pbs = lambda u: u if isinstance(u, str) and u.startswith("https://pbs.twimg.com/") else None
-
-    def local(p):  # cover_local: data/market 기준 상대 경로 · 파일이 있을 때만(빌드가 같은 자리로 복사)
-        if not isinstance(p, str):
-            return None
-        p = p if p.startswith("data/market/") else "data/market/" + p.lstrip("/")
-        return p if ".." not in p and re.fullmatch(r"data/market/(covers|thumbs|brief_thumbs|x_covers)/[\w./\-]+\.(jpg|jpeg|png|webp)", p) and (db.ROOT / p).is_file() else None
-    n = lambda v: v if isinstance(v, (int, float)) and v >= 0 else None
-    items, heat = [], {}
-    for x in d.get("items") or []:
-        if not isinstance(x, dict) or not (u := xurl(x.get("url"))):
-            continue
-        ip = str(x.get("ip") or "").strip()
-        if ip and n(x.get("likes")) is not None:
-            k = ip.lower().lstrip("#").replace(" ", "")
-            heat[k] = max(heat.get(k, 0), x["likes"])
-        if x.get("fit") in ("상", "중"):
-            items.append({"u": u, "t": str(x.get("text_ko") or "")[:120], "h": re.sub(r"[^\w]", "", str(x.get("handle") or ""))[:30],
-                          "lk": n(x.get("likes")), "v": n(x.get("views")), "d": str(x.get("posted") or "")[:10], "why": str(x.get("why") or "")[:120],
-                          "ip": ip[:40], "fit": x["fit"], "il": local(x.get("cover_local")), "img": pbs(x.get("cover")),
-                          "vid": x.get("media") == "video"})
-    items.sort(key=lambda x: (x["fit"] != "상", -(x["lk"] or 0)))
-    return {"date": d.get("date"), "items": items[:8], "heat": heat} if items or heat else None
-
-
 def _meme_rising():
     """🏠 · TikTok ② '새로 퍼지는 밈'(12/16 사용자 승인 · 키워드 세션 data/market/meme_rising.json):
     [{term, variants, tier rising|new, meaning, first_seen, accounts_7d, videos_7d, examples:[{platform,url,title,views,thumb}]}] ({"items":[…]} 도 받음).
@@ -2188,7 +2146,6 @@ def platform_bundle(conn):
                     v["img"] = im
     B["cnwho"] = _cn_who()  # 🏠 학습 칸 빌리 · 도우인 채널 이름(12/8)
     B["srcst"] = _srcst()  # 바깥 출처마다 '언제 기준'(키워드 세션 sources_status.json · 조회수 신뢰도 ③ · 12/8)
-    B["xtrial"] = _xtrial()  # 🏠 X 2주 시험 한 줄(12/10~12/21)
     B["meme"] = _meme_rising()  # 🏠 · TikTok ② 새로 퍼지는 밈(12/16)
     B["ytc"] = _ytcharts()  # YouTube ② Shorts 노래 · 🏠 유튜브 차트 소식(12/8 · 사용자 승인 · 키워드 세션 ytcharts_날짜.json)
     fill_age_x()  # 뜨는 속도 v2: 같은 나이 칸 가운데값 대비 배수(🔥 n배)
