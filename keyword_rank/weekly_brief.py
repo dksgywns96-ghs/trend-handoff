@@ -50,6 +50,7 @@ MODEL = "sonnet"
 PLATS = [("youtube", "▶ YouTube"), ("tiktok", "♪ TikTok"), ("instagram", "◎ Instagram"), ("china", "◆ 빌리·도우인")]
 SECTIONS = [("videos", "① 이주의 영상"), ("ip", "② 이주의 IP"), ("memes", "③ 이주의 밈"),
             ("sounds", "④ 이주의 음원"), ("rivals", "⑤ 경쟁 채널의 뜨는 영상")]
+MEMES_ON = False  # ③ 밈 칸은 사용자 지시(12/22 '제거')로 꺼 둠 · 밈은 meme_rising.py(🏠 · TikTok '새로 퍼지는 밈')가 맡음 · 켜려면 True
 TEAM = re.compile(r"^@?ghs", re.I)  # 우리 팀 계정(@GHS707x · @ghs_korea 등) · 바깥 영상 후보에서 뺌
 FIELD = re.compile(r"roblox|robux|anime|animation|animated|cartoon|minecraft|brookhaven|blox|애니|만화|로블록스|"
                    r"마인크래프트|アニメ|ロブロックス|マイクラ|罗布乐思|动画|动漫|二次元|我的世界", re.I)
@@ -1489,6 +1490,8 @@ def repair(prev):
     left, fixed = [], []
     for e in prev["errors"]:
         key = SEC_FN.get(e.split(":")[0])
+        if key == "memes" and not MEMES_ON:
+            continue  # 꺼 둔 칸의 옛 실패 기록은 버림
         if not key:
             left.append(e)
             continue
@@ -1599,6 +1602,8 @@ def main():
     doc = {"version": 2, "week": today.isoformat(), "generated": datetime.now().strftime("%Y-%m-%d %H:%M"),
            "sources": {"tiktok_sound": sound_date("tiktok"), "youtube_sound": sound_date("youtube")}, "sections": []}
     for key, title in SECTIONS:
+        if key == "memes" and not MEMES_ON:
+            continue  # 꺼 둔 칸 · errors 에 안 넣음
         got = safe(fns[key], today, errs)
         doc["sections"].append({"key": key, "title": title, "platforms": [
             {"platform": p, "label": lab, "items": got[p]} for p, lab in PLATS if got.get(p)]})
