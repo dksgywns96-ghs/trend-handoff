@@ -629,25 +629,53 @@ def _end_convert(p):
     p.wait()
 
 
-def to_h264(job, path, tmpdir):
-    """받은 mp4 의 영상이 h264 가 아니면(VP9 · AV1 · HEVC) h264 + aac 로 바꿔 같은 자리에 둬요.
-    h264 면 그대로. 변환이 실패하면 받은 파일을 그대로 두고 알림만 남겨요. 취소하면 JobCancelled.
-    반환: 알림 문구 또는 None."""
-    if not path.lower().endswith(".mp4"):
-        return None
-    vc = _probe_codec(path, "v")
-    if not vc or vc == "h264":
-        return None
-    ac = _probe_codec(path, "a")
-    out = os.path.join(tmpdir, "h264.mp4")  # 변환 결과는 이 작업 폴더에 먼저 만들고, 다 되면 원래 자리로 옮겨요
+CONVERT_SEM = threading.BoundedSemaphore(2)  # 변환은 동시에 2개까지(여러 개를 받아도 줄 서서 느려지지 않게 · 총괄 지시 12/22)
+# 1순위: 맥 하드웨어 인코더, 품질 기준(-q:v 60). 측정(1분 1080×1920): 6.5초 · 40MB(원본 2.3배) · SSIM 0.987
+VT_ARGS = ["-c:v", "h264_videotoolbox", "-allow_sw", "0", "-q:v", "60"]
+# 2순위(하드웨어가 안 될 때): libx264 veryfast · crf 23. 측정: 8.9초 · 38MB · SSIM 0.987
+SW_ARGS = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23"]
+
+
+def _probe_duration(path):
+    try:
+        r = subprocess.run([FFPROBE, "-v", "error", "-show_entries", "format=duration",
+                            "-of", "csv=p=0", path], capture_output=True, text=True, timeout=60)
+        return float(r.stdout.strip().splitlines()[0])
+    except Exception:
+        return 0.0
+
+
+def _read_progress(stream, job, dur, t0):
+    """ffmpeg 의 -progress 줄을 읽어 진행 % 와 남은 시간을 화면 줄에 적어요."""
+    for line in stream:
+        line = line.strip()
+        if not line.startswith("out_time_us="):
+            continue
+        try:
+            sec = int(line.split("=", 1)[1]) / 1e6
+        except ValueError:
+            continue
+        if dur <= 0 or sec <= 0:
+            continue
+        pct = min(99.0, sec / dur * 100)
+        el = time.time() - t0
+        rate = sec / el if el > 0 else 0
+        left = (dur - sec) / rate if rate > 0 else 0
+        job["percent"] = round(pct, 1)
+        job["stage"] = "변환 중 · %d%%%s" % (pct, (" · 남은 약 %d초" % max(1, round(left))) if left else "")
+
+
+def _convert_once(job, enc_args, path, out, tmpdir, dur):
+    """ffmpeg 한 번 돌리기. 취소되면 JobCancelled, 아니면 종료 코드 돌려줌."""
     args = [FFMPEG, "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-i", path,
-            "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p"]
-    args += ["-c:a", "copy"] if ac == "aac" else ["-c:a", "aac", "-b:a", "192k"]
-    args += ["-movflags", "+faststart", out]
-    job["stage"] = "변환 중 (영상 형식 맞추는 중)…"
-    with open(os.path.join(tmpdir, "ffmpeg.log"), "wb") as errf:
-        p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=errf,
-                             start_new_session=True)  # 취소 때 이 변환만 멈추려고 따로 묶음으로 실행
+            "-map", "0:v:0", "-map", "0:a:0?", "-threads", "0", "-pix_fmt", "yuv420p"] + enc_args + [
+            "-movflags", "+faststart", "-progress", "pipe:1", out]
+    t0 = time.time()
+    with open(os.path.join(tmpdir, "ffmpeg.log"), "ab") as errf:
+        p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=errf,
+                             text=True, start_new_session=True)  # 취소 때 이 변환만 멈추려고 따로 묶음으로 실행
+        rd = threading.Thread(target=_read_progress, args=(p.stdout, job, dur, t0), daemon=True)
+        rd.start()
         deadline = time.time() + CONVERT_MAX_SEC
         while True:
             try:
@@ -656,15 +684,44 @@ def to_h264(job, path, tmpdir):
             except subprocess.TimeoutExpired:
                 if job.get("cancel") or time.time() > deadline:
                     _end_convert(p)
-                    if job.get("cancel"):
-                        raise JobCancelled()
                     break
+        rd.join(5)
     if job.get("cancel"):
         raise JobCancelled()
+    return p.returncode
+
+
+def to_h264(job, path, tmpdir):
+    """받은 mp4 의 영상이 h264 가 아니면(VP9 · AV1 · HEVC) h264 + aac 로 바꿔 같은 자리에 둬요.
+    h264 면 그대로. 실패하면 받은 파일을 그대로 두고 알림만 남겨요. 취소하면 JobCancelled.
+    반환: 알림 문구 또는 None."""
+    if not path.lower().endswith(".mp4"):
+        return None
+    vc = _probe_codec(path, "v")
+    if not vc or vc == "h264":
+        return None
+    ac = _probe_codec(path, "a")
+    dur = _probe_duration(path)
+    out = os.path.join(tmpdir, "h264.mp4")  # 변환 결과는 이 작업 폴더에 먼저 만들고, 다 되면 원래 자리로 옮겨요
+    audio = ["-c:a", "copy"] if ac == "aac" else ["-c:a", "aac", "-b:a", "192k"]
+    job["stage"] = "변환 차례를 기다리는 중…"
+    while not CONVERT_SEM.acquire(timeout=0.5):  # 동시 변환 2개가 차 있으면 기다림(취소하면 바로 나감)
+        if job.get("cancel"):
+            raise JobCancelled()
+    try:
+        job["percent"] = 0
+        job["stage"] = "변환 중 · 0%"
+        rc = _convert_once(job, VT_ARGS + audio, path, out, tmpdir, dur)
+        if rc != 0:  # 하드웨어가 안 되면 소프트웨어로 한 번 더
+            if os.path.exists(out):
+                os.remove(out)
+            rc = _convert_once(job, SW_ARGS + audio, path, out, tmpdir, dur)
+    finally:
+        CONVERT_SEM.release()
     job["stage"] = ""
-    if p.returncode != 0 or not os.path.isfile(out) or os.path.getsize(out) == 0:
+    if rc != 0 or not os.path.isfile(out) or os.path.getsize(out) == 0:
         return "영상 형식을 바꾸지 못해서 받은 그대로 저장했어요."
-    os.replace(out, path)  # 같은 폴더 안에서 바꿔 끼움(원래 파일은 이때 사라짐 · 새 변환본만 남음)
+    os.replace(out, path)  # 같은 폴더 안에서 바꿔 끼움
     return None
 
 
