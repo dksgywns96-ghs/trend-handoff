@@ -1,0 +1,8699 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T18:22:35+09:00",
+ "rule": "읽은 시각 차이 3시간 안 = 같은 때 · 같은 때 차이 20% 넘으면 flag · 먼저 읽은 값이 5% 넘게 크면 reversed · null/0 은 견주지 않음",
+ "summary": {
+  "instagram": {
+   "videos": 2,
+   "same_time": 0,
+   "flag": 0,
+   "reversed": 1,
+   "median_diff_pct": 16.9,
+   "same_time_median_diff_pct": null
+  },
+  "tiktok": {
+   "videos": 5,
+   "same_time": 4,
+   "flag": 1,
+   "reversed": 0,
+   "median_diff_pct": 0.0,
+   "same_time_median_diff_pct": 0.0
+  },
+  "youtube": {
+   "videos": 124,
+   "same_time": 82,
+   "flag": 0,
+   "reversed": 1,
+   "median_diff_pct": 3.0,
+   "same_time_median_diff_pct": 0.0
+  }
+ },
+ "items": [
+  {
+   "platform": "tiktok",
+   "id": "7715653287764102431",
+   "url": "https://www.tiktok.com/@ishowspeed/video/7715653287764102431",
+   "title": "#ishowspeed @Balun ",
+   "reads": [
+    {
+     "src": "vosscore_monthly",
+     "views": 76600000,
+     "read_at": "2026-12-09T10:39+09:00"
+    },
+    {
+     "src": "buzzlytics",
+     "views": 58000000,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "buzzlytics",
+     "gap_h": 0.0,
+     "diff_pct": 24.3,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 24.3,
+   "same_time_max_diff_pct": 24.3,
+   "flag": true,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "O8PWTBEbNoE",
+   "url": "https://youtube.com/watch?v=O8PWTBEbNoE",
+   "title": "Let's Learn Food Colors!🍎🍌 #learn #kids #shorts",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 81037630,
+     "read_at": "2026-12-07T18:18+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 41065478,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "tracker",
+     "gap_h": 40.3,
+     "diff_pct": 49.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": true
+    }
+   ],
+   "max_diff_pct": 49.3,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": true
+  },
+  {
+   "platform": "instagram",
+   "id": "DgZrgM_ghjh",
+   "url": "https://www.instagram.com/reel/DgZrgM_ghjh",
+   "title": "Malam yang panjang🤧",
+   "reads": [
+    {
+     "src": "spytrend",
+     "views": 146222375,
+     "read_at": "2026-12-05T07:14+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 100789626,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "spytrend",
+     "gap_h": 99.4,
+     "diff_pct": 31.1,
+     "same_time": false,
+     "older": "spytrend",
+     "reversed": true
+    }
+   ],
+   "max_diff_pct": 31.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": true
+  },
+  {
+   "platform": "youtube",
+   "id": "ajM656h40L4",
+   "url": "https://www.youtube.com/watch?v=ajM656h40L4",
+   "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Hits 2027 🎄 Holiday Music Pl",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 119,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 304226,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 100.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 100.0,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "mhqmZsCiAEA",
+   "url": "https://www.youtube.com/watch?v=mhqmZsCiAEA",
+   "title": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 603352,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 12027082,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 95.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 95.0,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "XXZx-Qpyja4",
+   "url": "https://www.youtube.com/watch?v=XXZx-Qpyja4",
+   "title": "The Guy She Was Interested In Wasn't a Guy at All | Main Trailer | Crunchyroll",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 888231,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 2137837,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 58.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 58.5,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "KKVBjDtiABc",
+   "url": "https://www.youtube.com/shorts/KKVBjDtiABc",
+   "title": "Time to Learn School Supplies!✂️ #learn #kids #shorts",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 14583657,
+     "read_at": "2026-12-07T18:18+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 31217798,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 34200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 34200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 34200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 8.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 47.9,
+     "diff_pct": 57.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 8.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 47.9,
+     "diff_pct": 57.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 8.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 47.9,
+     "diff_pct": 57.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.2,
+     "diff_pct": 53.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 57.4,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "Lu5v7zdIg7w",
+   "url": "https://www.youtube.com/watch?v=Lu5v7zdIg7w",
+   "title": "AVENGERS DOOMSDAY Tobey Maguire vs X-Men & 15 Minutes New Footage!",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 656666,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 1241359,
+     "read_at": "2026-12-08T16:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 21.8,
+     "diff_pct": 47.1,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 47.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "nfucXY6xSm4",
+   "url": "https://www.youtube.com/watch?v=nfucXY6xSm4",
+   "title": "YAY RAT BOAT GAME",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 1356193,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 2484673,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 45.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 45.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "ULq_c8vdXSs",
+   "url": "https://www.youtube.com/watch?v=ULq_c8vdXSs",
+   "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 2838656,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 4329223,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 34.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 34.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "UkQBAVIJV5s",
+   "url": "https://www.youtube.com/watch?v=UkQBAVIJV5s",
+   "title": "このロブロックスの世界では..",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 343997,
+     "read_at": "2026-12-08T16:46+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 494476,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 17.8,
+     "diff_pct": 30.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 30.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "m8300FYWcbU",
+   "url": "https://www.youtube.com/watch?v=m8300FYWcbU",
+   "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music Playlist 🎅🏼 Christmas",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 771545,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 1084595,
+     "read_at": "2026-12-08T16:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 21.8,
+     "diff_pct": 28.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 28.9,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "ecIVtmiJRAE",
+   "url": "https://www.youtube.com/shorts/ecIVtmiJRAE",
+   "title": "Pegou os sapatos trocados 🥾❌!!! Com Maria Clara MC Divertida e o BEBÊ JP",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 20311007,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 28400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 28400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 28.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 28.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 28.5,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "vmmPsOASqa8",
+   "url": "https://www.youtube.com/shorts/vmmPsOASqa8",
+   "title": "I just survived 😭🤣 credit: @cortis_bighit",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 10701142,
+     "read_at": "2026-12-07T18:55+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 14952170,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.6,
+     "diff_pct": 28.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 28.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "TAGL8r0Ywic",
+   "url": "https://www.youtube.com/watch?v=TAGL8r0Ywic",
+   "title": "Vought Rising – Official Trailer | Prime Video",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 8016313,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 10707419,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 25.1,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 25.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "MEnf4R_qdPM",
+   "url": "https://www.youtube.com/shorts/MEnf4R_qdPM",
+   "title": "A Dangerous Crosswalk | Safety for Kids, Episode 6",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 20031641,
+     "read_at": "2026-12-07T18:55+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 21991068,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 25500000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 25500000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 25500000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 13.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 21.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 13.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 21.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 13.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 21.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 5.8,
+     "diff_pct": 8.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 21.4,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "rRcSULCJcAI",
+   "url": "https://www.youtube.com/watch?v=rRcSULCJcAI",
+   "title": "I Explored Beyond the Minecraft Nether",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 8890443,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 11089249,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 19.8,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 19.8,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "bGkJOK5NKUo",
+   "url": "https://www.youtube.com/shorts/bGkJOK5NKUo",
+   "title": "Her First Daddy-Daughter Date. So Ulvar Sang A Duet With Her 🤍 #komheim #valkyrj",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 13092491,
+     "read_at": "2026-12-07T18:54+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 15640255,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 16300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 16300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 16300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 16300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 16300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 16300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 19.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 19.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 19.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 19.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 19.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 19.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.6,
+     "diff_pct": 16.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 19.7,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "sbdSFuVV-vA",
+   "url": "https://www.youtube.com/shorts/sbdSFuVV-vA",
+   "title": "Matteo’s 2-month celebration with Mommy and both sets of twins 🍁🧸🥧🧡",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 12642669,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 15600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 15600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 15600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 19.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 19.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 19.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 19.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "q7fn-0QZ2OQ",
+   "url": "https://www.youtube.com/watch?v=q7fn-0QZ2OQ",
+   "title": "Sobrevivi na Civilização do Morph no Minecraft!",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 640857,
+     "read_at": "2026-12-08T16:46+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 784298,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 17.8,
+     "diff_pct": 18.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 18.3,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "WRb8AY0wd0Y",
+   "url": "https://www.youtube.com/shorts/WRb8AY0wd0Y",
+   "title": "Rescuing Wild Bees, Harvesting Golden Honey & Making Beeswax Candles 🍯🕯️ | Ghibl",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 9098530,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 11100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 11100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 18.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 18.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 18.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 18.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "34zsuyQn_W0",
+   "url": "https://www.youtube.com/shorts/34zsuyQn_W0",
+   "title": "Angry Birds in Real Life",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 6855554,
+     "read_at": "2026-12-08T14:29+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 7784355,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "buzzlytics",
+     "views": 6800000,
+     "read_at": "2026-12-09T10:39+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 8200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 8200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 8200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "buzzlytics",
+     "b": "chartslist_br",
+     "gap_h": 7.6,
+     "diff_pct": 17.1,
+     "same_time": false,
+     "older": "buzzlytics",
+     "reversed": false
+    },
+    {
+     "a": "buzzlytics",
+     "b": "chartslist_gb",
+     "gap_h": 7.6,
+     "diff_pct": 17.1,
+     "same_time": false,
+     "older": "buzzlytics",
+     "reversed": false
+    },
+    {
+     "a": "buzzlytics",
+     "b": "chartslist_jp",
+     "gap_h": 7.6,
+     "diff_pct": 17.1,
+     "same_time": false,
+     "older": "buzzlytics",
+     "reversed": false
+    },
+    {
+     "a": "buzzlytics",
+     "b": "dashboard",
+     "gap_h": 0.1,
+     "diff_pct": 12.6,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "buzzlytics",
+     "b": "tracker",
+     "gap_h": 20.2,
+     "diff_pct": 0.8,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 27.8,
+     "diff_pct": 16.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 27.8,
+     "diff_pct": 16.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 27.8,
+     "diff_pct": 16.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 20.1,
+     "diff_pct": 11.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 17.1,
+   "same_time_max_diff_pct": 12.6,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "PD8qy6xf5Zg",
+   "url": "https://www.youtube.com/shorts/PD8qy6xf5Zg",
+   "title": "Why did they paint a plane’s tires in midair?",
+   "reads": [
+    {
+     "src": "chartslist_us",
+     "views": 12000000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 14400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 24.0,
+     "diff_pct": 16.7,
+     "same_time": false,
+     "older": "chartslist_us",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 16.7,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "uwmfCKiLjyo",
+   "url": "https://www.youtube.com/shorts/uwmfCKiLjyo",
+   "title": "강아지 큰일날 뻔🥲 #강아지 #강아지계단 #애견영상 #코기 #웰시코기 #포메라니안  #포메 #닥스훈트",
+   "reads": [
+    {
+     "src": "chartslist_kr",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 10184848,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 15.6,
+     "same_time": false,
+     "older": "chartslist_kr",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 15.6,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "HVB491EItlg",
+   "url": "https://www.youtube.com/shorts/HVB491EItlg",
+   "title": "수상소감 도중 깜짝 프로포즈한 음문석 배우",
+   "reads": [
+    {
+     "src": "chartslist_kr",
+     "views": 7200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 8530658,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 15.6,
+     "same_time": false,
+     "older": "chartslist_kr",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 15.6,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "qUcz39ml9F0",
+   "url": "https://www.youtube.com/shorts/qUcz39ml9F0",
+   "title": "엄마 아빠가 게임 속에 갇혔어!😱 #shorts",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 10115823,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 11900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 15.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 15.0,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "P1LwrH8W998",
+   "url": "https://www.youtube.com/shorts/P1LwrH8W998",
+   "title": "This is actually genius 💚DIY EASY Christmas Gift Box Idea #diy #christmas #giftb",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 26026388,
+     "read_at": "2026-12-07T18:55+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 29661924,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 30000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 30000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 30000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 30000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 30000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 30000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 13.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 13.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 13.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 13.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 13.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 13.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.6,
+     "diff_pct": 12.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 13.2,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "94f6wQqRuN8",
+   "url": "https://www.youtube.com/shorts/94f6wQqRuN8",
+   "title": "Kids Learn Why We Don’t Share Toothbrushes 🪥🌈",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 12622308,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 14500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 14500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 14500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 14500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 12.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 12.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 12.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 12.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 12.9,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "vkl3uKXorVU",
+   "url": "https://www.youtube.com/shorts/vkl3uKXorVU",
+   "title": "Turn a Coca-Cola Can into a Tiny DIY Stove – Homemade Mini Burner",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 9884971,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 11300000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 11300000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 11300000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11300000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 12.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 12.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 12.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 12.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 12.5,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "jU6zHRM_RHA",
+   "url": "https://www.youtube.com/shorts/jU6zHRM_RHA",
+   "title": "#shorts  슈퍼방귀가족 그만해요! | 잔소리 그만! | 슈퍼 방귀 가족동요 ★ | 어린이 인기동요 ★ 티디키즈",
+   "reads": [
+    {
+     "src": "chartslist_kr",
+     "views": 7100000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 8088964,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 12.2,
+     "same_time": false,
+     "older": "chartslist_kr",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 12.2,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "7j65qGNCnZs",
+   "url": "https://www.youtube.com/shorts/7j65qGNCnZs",
+   "title": "Quer um presente desse de natal? 🎅 🎄",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 9508933,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 10800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 12.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 12.0,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "UnIFtiW52Ls",
+   "url": "https://www.youtube.com/shorts/UnIFtiW52Ls",
+   "title": "Twin Sisters Came In Viking Helmets. So Ylva Shared Her Mic 🤍 #komheim #valkyrja",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 6391204,
+     "read_at": "2026-12-07T18:54+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 7076538,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 7200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 7200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 11.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 11.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 11.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.6,
+     "diff_pct": 9.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 11.2,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "XfKANGcZTtw",
+   "url": "https://www.youtube.com/watch?v=XfKANGcZTtw",
+   "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 1534177,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 1722568,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 10.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 10.9,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "2Z4zImrreL8",
+   "url": "https://www.youtube.com/shorts/2Z4zImrreL8",
+   "title": "A Boss Rides. A Leader Pulls. 💎 #motivation #discipline #animation",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 12989771,
+     "read_at": "2026-12-07T19:09+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 14540724,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.4,
+     "diff_pct": 10.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 10.7,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "oH6nJGGxs1U",
+   "url": "https://www.youtube.com/shorts/oH6nJGGxs1U",
+   "title": "엄마가 식사 기도하는 사이 아들의 기막힌 꼼수 ㅋㅋㅋ",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 7307445,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 8100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 9.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 9.8,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "rP-85RNpoi0",
+   "url": "https://www.youtube.com/shorts/rP-85RNpoi0",
+   "title": "첫 휴가 나온 이등병을 기다리는 사단장 아버지",
+   "reads": [
+    {
+     "src": "chartslist_kr",
+     "views": 6700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 7403347,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 9.5,
+     "same_time": false,
+     "older": "chartslist_kr",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 9.5,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "EFUxH8A5lZw",
+   "url": "https://www.youtube.com/shorts/EFUxH8A5lZw",
+   "title": "Now Protein Is A Problem!!?",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 7183943,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 7900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 7900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 9.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 9.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 9.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 9.1,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "BZeIsMPihT0",
+   "url": "https://www.youtube.com/shorts/BZeIsMPihT0",
+   "title": "3D Printed Christmas Advent Calendar with Mini Gifts #shorts #3dprinting #christ",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 9396286,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 10300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 10300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 8.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 41.5,
+     "diff_pct": 8.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 8.8,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "KToQ-cqaHNA",
+   "url": "https://www.youtube.com/shorts/KToQ-cqaHNA",
+   "title": "엄마 까투리 | Shorts | 까투리 버스가 집을 탐험해요! #엄마까투리 #katuri",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 24871057,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 27200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 27200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 8.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 8.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 8.6,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "jvnKh_znwuE",
+   "url": "https://www.youtube.com/watch?v=jvnKh_znwuE",
+   "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (20",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 9482781,
+     "read_at": "2026-12-07T18:25+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 10342308,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 40.1,
+     "diff_pct": 8.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 8.3,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "KEg2FgmLctg",
+   "url": "https://www.youtube.com/shorts/KEg2FgmLctg",
+   "title": "Nakli Doodh kaise banta hai | How SYNTHETIC Fake Milk is MADE | Urea + Detergent",
+   "reads": [
+    {
+     "src": "chartslist_global",
+     "views": 16500000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 17976653,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 8.2,
+     "same_time": false,
+     "older": "chartslist_global",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 8.2,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "A2ubcW7H16w",
+   "url": "https://youtube.com/watch?v=A2ubcW7H16w",
+   "title": "She wasn't happy when dad stole her sled #funny #winter #dadgoals",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 48647249,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 45123236,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "dashboard",
+     "gap_h": 0.1,
+     "diff_pct": 7.2,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 7.2,
+   "same_time_max_diff_pct": 7.2,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "JrCaOu8Gs6o",
+   "url": "https://www.youtube.com/shorts/JrCaOu8Gs6o",
+   "title": "He Built a Magnetic Hoverboard!",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 16222574,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 17400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 17400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 17400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 6.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 6.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 6.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 6.8,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "0gpcEGiuT-M",
+   "url": "https://www.youtube.com/shorts/0gpcEGiuT-M",
+   "title": "Pembalap F1 ini Menyamar di Balapan Amatir",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 13600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 13600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 13600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 13600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 13600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 14573594,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "chartslist_br",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "chartslist_gb",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "chartslist_jp",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "chartslist_kr",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "chartslist_us",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 6.7,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "iibt6IGUsHI",
+   "url": "https://www.youtube.com/shorts/iibt6IGUsHI",
+   "title": "Let's Make a Bus Driver Puppet from a Rubber Glove! 🧤🚍✨",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 8681462,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 9300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 9300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 9300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 9300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 6.7,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 6.7,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "v7rVV71hZ0I",
+   "url": "https://www.youtube.com/shorts/v7rVV71hZ0I",
+   "title": "How I Make a Mechanical Prosthetic Finger Out of Coins!",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 14298531,
+     "read_at": "2026-12-07T18:18+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 14610919,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 15200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 15200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 15200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 15200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 23.9,
+     "diff_pct": 5.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 23.9,
+     "diff_pct": 5.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 23.9,
+     "diff_pct": 5.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 23.9,
+     "diff_pct": 5.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 6.4,
+     "diff_pct": 2.1,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.9,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "IVu01s--ZgM",
+   "url": "https://www.youtube.com/shorts/IVu01s--ZgM",
+   "title": "Date night chocolate 🍫💔 #shorts",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 26185724,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 27700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 27700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 5.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 5.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.5,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "iUmHyeNfcXo",
+   "url": "https://youtube.com/watch?v=iUmHyeNfcXo",
+   "title": "Avengers: Doomsday | In Theaters December 18",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 6034680,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "vosscore_weekly",
+     "views": 5707746,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_weekly",
+     "b": "dashboard",
+     "gap_h": 0.1,
+     "diff_pct": 5.4,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.4,
+   "same_time_max_diff_pct": 5.4,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "njqfdJh7R5A",
+   "url": "https://www.youtube.com/shorts/njqfdJh7R5A",
+   "title": "Why He Bent A Pipeline Into 1,000 Loops",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 16182788,
+     "read_at": "2026-12-07T23:12+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 17041208,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 17100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 17100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 17100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 17100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 43.0,
+     "diff_pct": 5.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 43.0,
+     "diff_pct": 5.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 43.0,
+     "diff_pct": 5.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 43.0,
+     "diff_pct": 5.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 35.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.4,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "sYVM5YwBU7Y",
+   "url": "https://www.youtube.com/shorts/sYVM5YwBU7Y",
+   "title": "Carol of the Bells, Insane performance at Atlantis Nantes 🤯",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 13452579,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 14200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 14200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 14200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 14200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 14200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 5.3,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.3,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "XGIuoVvEbOw",
+   "url": "https://www.youtube.com/watch?v=XGIuoVvEbOw",
+   "title": "Sobrevivi Escondido da Base da Minha Namorada no Minecraft!",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 611446,
+     "read_at": "2026-12-08T16:46+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 644990,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 17.8,
+     "diff_pct": 5.2,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.2,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "JTuMGOeWN94",
+   "url": "https://www.youtube.com/shorts/JTuMGOeWN94",
+   "title": "How did a pilot's illegal maneuver save this 747 from a fatal crash?",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 22329690,
+     "read_at": "2026-12-07T18:55+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 23353309,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 23500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 23500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 23500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 23500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 23500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 23500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 47.3,
+     "diff_pct": 5.0,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.6,
+     "diff_pct": 4.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 5.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "huNEJoddPUM",
+   "url": "https://www.youtube.com/shorts/huNEJoddPUM",
+   "title": "DIY Easy Christmas Card Idea 🎄Cute and Unique Gift Card ✨#diy #christmas #gift #",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 10841529,
+     "read_at": "2026-12-07T18:55+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 11400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 11400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 11400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.9,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 4.9,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "QCuiigxzF3Y",
+   "url": "https://www.youtube.com/shorts/QCuiigxzF3Y",
+   "title": "Surprising my wife with dinner in bed..😘🤤",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 7612660,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 8000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 8000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 8000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 8000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 4.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 4.8,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "bIzT-ND7oeE",
+   "url": "https://www.youtube.com/shorts/bIzT-ND7oeE",
+   "title": "Bro was genuinely cooking her😭 #relatable",
+   "reads": [
+    {
+     "src": "chartslist_global",
+     "views": 16400000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 17158582,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 4.4,
+     "same_time": false,
+     "older": "chartslist_global",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 4.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "M27pvsPijiM",
+   "url": "https://www.youtube.com/shorts/M27pvsPijiM",
+   "title": "She Dressed As Ylva. Then Her Dad Lifted Her Over The Fence 🤍 #komheim #valkyrja",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 20003880,
+     "read_at": "2026-12-07T18:54+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 20270602,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 20900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 20900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 20900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 20900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 20900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 20900000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 4.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 5.8,
+     "diff_pct": 1.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 4.3,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "oKhoUx_J-KQ",
+   "url": "https://youtube.com/watch?v=oKhoUx_J-KQ",
+   "title": "Motivation vs Discipline vs Obsession vs Madness: Who Escapes First? #shorts",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 27289359,
+     "read_at": "2026-12-07T23:12+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 28281020,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 27098997,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "dashboard",
+     "gap_h": 0.1,
+     "diff_pct": 4.2,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "vosscore_monthly",
+     "b": "tracker",
+     "gap_h": 35.4,
+     "diff_pct": 0.7,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 35.3,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 4.2,
+   "same_time_max_diff_pct": 4.2,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "K5p0gTiuxLw",
+   "url": "https://www.youtube.com/shorts/K5p0gTiuxLw",
+   "title": "He Made 6,050 Chips From One Sack of Potatoes!",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 8846946,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 9200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 9200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 9200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 9200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.8,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "rleSMa8gR88",
+   "url": "https://www.youtube.com/shorts/rleSMa8gR88",
+   "title": "Bone Marrow vs Oven",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 19981018,
+     "read_at": "2026-12-07T23:04+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 20095785,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 20700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 20700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 20700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 20700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 20700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 20700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "tracker",
+     "gap_h": 19.2,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "tracker",
+     "gap_h": 19.2,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 19.2,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "tracker",
+     "gap_h": 19.2,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "tracker",
+     "gap_h": 19.2,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 19.2,
+     "diff_pct": 3.5,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 1.7,
+     "diff_pct": 0.6,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.5,
+   "same_time_max_diff_pct": 0.6,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "lhKYkBj2kg4",
+   "url": "https://www.youtube.com/shorts/lhKYkBj2kg4",
+   "title": "This Was Too Smooth 😮‍💨",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 14411803,
+     "read_at": "2026-12-07T18:18+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 14922246,
+     "read_at": "2026-12-08T00:44+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 6.4,
+     "diff_pct": 3.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "_HtPTgdfi_4",
+   "url": "https://www.youtube.com/shorts/_HtPTgdfi_4",
+   "title": "Their COUCH Went Through a DRIVE-THRU… Then a CAR WASH! 😂",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 15270866,
+     "read_at": "2026-12-07T18:55+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 15487567,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 15800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 15800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 3.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 2.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "tracker",
+     "gap_h": 23.3,
+     "diff_pct": 3.3,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    },
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 5.8,
+     "diff_pct": 1.4,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.3,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "NZ9yTj661kQ",
+   "url": "https://www.youtube.com/shorts/NZ9yTj661kQ",
+   "title": "일본 예능에서 4글자로 웃겨버리는 한국인  #아일릿 #윤아 #이로하",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 9879343,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 10200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "EAAVqmc5gLo",
+   "url": "https://www.youtube.com/shorts/EAAVqmc5gLo",
+   "title": "the perfect gift for httyd lovers 🐉🤍 #httyd #car #pet",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 20276274,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 20900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 20900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "U0FelRBLmJ0",
+   "url": "https://www.youtube.com/shorts/U0FelRBLmJ0",
+   "title": "파쿠르 보러 왔다가, 어느새 코인을 세고 있죠?",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 21057642,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 21700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 21700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 3.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 3.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "Rv0onv-VQKs",
+   "url": "https://www.youtube.com/shorts/Rv0onv-VQKs",
+   "title": "外国人が京都のかんざしに感激！これ一本でいいの！？ #海外の反応 #外国人の反応 #日本称賛",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 6994362,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.9,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.9,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "instagram",
+   "id": "Dfp2916y8mk",
+   "url": "https://www.instagram.com/reel/Dfp2916y8mk",
+   "title": "giving vampurr 🐈‍⬛🧛⁣\n⁣\n#InTheMoment⁣\n⁣\nVideo by @gordygrayson",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 196177991,
+     "read_at": "2026-12-07T22:18+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 190731662,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "tracker",
+     "gap_h": 36.3,
+     "diff_pct": 2.8,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.8,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "veODl37XcmY",
+   "url": "https://www.youtube.com/shorts/veODl37XcmY",
+   "title": "The Loud Friend 🥀",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 16619717,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 17100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.8,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "1NwOOawYZHY",
+   "url": "https://www.youtube.com/shorts/1NwOOawYZHY",
+   "title": "김장훈이 호텔에서 숙박비 1억 쓰는 이유",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 9935515,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 10200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.6,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "BZPZNeIaaWk",
+   "url": "https://www.youtube.com/shorts/BZPZNeIaaWk",
+   "title": "How Many Squishmallows Does it Take to Stop a Bullet?",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 12486659,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 12800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 12800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 12800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 12800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 12800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.4,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.4,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.4,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.4,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.4,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.4,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "LtRGwYwazDc",
+   "url": "https://www.youtube.com/shorts/LtRGwYwazDc",
+   "title": "Getting this shot was quite the ordeal! 😭 #bts #insta360 #insta360x5",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 20005594,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 20500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.4,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.4,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "AxFCxLuRB7U",
+   "url": "https://www.youtube.com/shorts/AxFCxLuRB7U",
+   "title": "DIY Fire Starter That Survives Water and Wind #survival#skills #camping",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 11056244,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 11300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 11300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 11300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 11300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_kr",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.2,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "WrOzWuUHlYo",
+   "url": "https://www.youtube.com/shorts/WrOzWuUHlYo",
+   "title": "Future Takis",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 15362406,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 15700000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 15700000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 15700000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 2.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.2,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "wO9C3V5BmCE",
+   "url": "https://www.youtube.com/watch?v=wO9C3V5BmCE",
+   "title": "We Built a SECRET BASE Inside a TOILET in Minecraft!",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 696755,
+     "read_at": "2026-12-08T16:15+09:00"
+    },
+    {
+     "src": "tracker",
+     "views": 711604,
+     "read_at": "2026-12-08T16:46+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 0.5,
+     "diff_pct": 2.1,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.1,
+   "same_time_max_diff_pct": 2.1,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "A4qK6yw-6-o",
+   "url": "https://www.youtube.com/shorts/A4qK6yw-6-o",
+   "title": "The dog overtook the car 🐕 #roblox #memes #robloxmemes",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 16818168,
+     "read_at": "2026-12-07T19:09+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 17184831,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 39.4,
+     "diff_pct": 2.1,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 2.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "c5PP5OU7a14",
+   "url": "https://www.youtube.com/shorts/c5PP5OU7a14",
+   "title": "Không ngờ tới phải không? 😂❤️ | Please Subscribe Thank You #trending #babywarrio",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 23164072,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 23600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 1.8,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "QYKYPUD-b5I",
+   "url": "https://youtube.com/watch?v=QYKYPUD-b5I",
+   "title": "Two Big Dogs vs. One Tiny Puppy on the Beach 🏆 #k9 #puppy #dogs",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 30607094,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 30105367,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_monthly",
+     "b": "dashboard",
+     "gap_h": 0.1,
+     "diff_pct": 1.6,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 1.6,
+   "same_time_max_diff_pct": 1.6,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "QHvExT0dcmg",
+   "url": "https://www.youtube.com/shorts/QHvExT0dcmg",
+   "title": "O Papai Também Queria Ganhar Uma Flor! 😂",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 10937859,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 11100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.5,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 1.5,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "0kFoGccalwI",
+   "url": "https://www.youtube.com/shorts/0kFoGccalwI",
+   "title": "猛獣の表情を変えた、たったひとつの声 #トラ #動物",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 12753781,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 12900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 1.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "SBM5jKHowoc",
+   "url": "https://www.youtube.com/shorts/SBM5jKHowoc",
+   "title": "ILLITの[It's Me]音楽なしで 30秒チャレンジ",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 7513390,
+     "read_at": "2026-12-08T00:44+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 17.5,
+     "diff_pct": 1.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 1.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "ABK87epD4KQ",
+   "url": "https://www.youtube.com/shorts/ABK87epD4KQ",
+   "title": "This Console Table Plays Music When You Open the Drawer 🎶🪵",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 25638702,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 25900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 25900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 1.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 1.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "86rVRfNyKKw",
+   "url": "https://www.youtube.com/shorts/86rVRfNyKKw",
+   "title": "【武道・武術】YASUの高速手業！？YASU父にもやってもらった！！#aikido  ＃karate #martial #武道 #空手＃筋トレ",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 11207490,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 11300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.8,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.8,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "tiktok",
+   "id": "7714392424071630094",
+   "url": "https://www.tiktok.com/@khaby.lame/video/7714392424071630094",
+   "title": "The future looks bright",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 88500000,
+     "read_at": "2026-12-08T08:42+09:00"
+    },
+    {
+     "src": "buzzlytics",
+     "views": 89000000,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "buzzlytics",
+     "b": "tracker",
+     "gap_h": 25.9,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "tracker",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.6,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "OW7NvuN17x4",
+   "url": "https://www.youtube.com/shorts/OW7NvuN17x4",
+   "title": "理解力が強すぎるお父さんについて#おもしろ#お笑い#ロバート秋山#芸人#モノマネ#コント",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 7654557,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7700000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.6,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.6,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "y8L7iyKhS7A",
+   "url": "https://www.youtube.com/watch?v=y8L7iyKhS7A",
+   "title": "Minecraft, But Our BODIES Get REALISTIC!",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 1188398,
+     "read_at": "2026-12-08T16:15+09:00"
+    },
+    {
+     "src": "tracker",
+     "views": 1192726,
+     "read_at": "2026-12-08T16:46+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 0.5,
+     "diff_pct": 0.4,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.4,
+   "same_time_max_diff_pct": 0.4,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "K1hX54cdhA8",
+   "url": "https://www.youtube.com/shorts/K1hX54cdhA8",
+   "title": "Can Arnold Schwarzenegger Guess the Weight?",
+   "reads": [
+    {
+     "src": "tracker",
+     "views": 72821988,
+     "read_at": "2026-12-07T22:59+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 73005435,
+     "read_at": "2026-12-08T00:44+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 1.8,
+     "diff_pct": 0.3,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.3,
+   "same_time_max_diff_pct": 0.3,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "WBMVuwuYoO0",
+   "url": "https://www.youtube.com/shorts/WBMVuwuYoO0",
+   "title": "Balões estouram, fantasias entram em cena! 🎈🍎 Diversão com frutas e legumes para",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 19938457,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 19900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 19900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.2,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "OJt4JxzbkZU",
+   "url": "https://www.youtube.com/shorts/OJt4JxzbkZU",
+   "title": "Nitin Nabin Welcomes Women’s Reservation, Says A Long-Awaited Dream Has Come Tru",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 13130231,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 13100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 13100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 13100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.2,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.2,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "Vt-iCfowxfI",
+   "url": "https://www.youtube.com/watch?v=Vt-iCfowxfI",
+   "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 2851377,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "tracker",
+     "views": 2857535,
+     "read_at": "2026-12-09T10:48+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "dashboard",
+     "b": "tracker",
+     "gap_h": 0.3,
+     "diff_pct": 0.2,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.2,
+   "same_time_max_diff_pct": 0.2,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "j3s4B5mFnyU",
+   "url": "https://www.youtube.com/shorts/j3s4B5mFnyU",
+   "title": "Ajudar a Flor a Beber Água | Infantis Divertidas e Educativas Para os Pequenos",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 42443163,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_br",
+     "views": 42500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 42500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.1,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "vRbYPSjL44I",
+   "url": "https://www.youtube.com/shorts/vRbYPSjL44I",
+   "title": "Grandpa can finally sit while the grandkids play 🏀🥹",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 23368383,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 23400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.1,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.1,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "FWvBAG73-gs",
+   "url": "https://www.youtube.com/shorts/FWvBAG73-gs",
+   "title": "He thought he was safe… until the paint roller came out 💀#funny #shorts #comedy",
+   "reads": [
+    {
+     "src": "chartslist_global",
+     "views": 17600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 17600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "dashboard",
+     "views": 17583999,
+     "read_at": "2026-12-09T10:32+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 0.1,
+     "same_time": false,
+     "older": "chartslist_global",
+     "reversed": false
+    },
+    {
+     "a": "chartslist_us",
+     "b": "dashboard",
+     "gap_h": 16.3,
+     "diff_pct": 0.1,
+     "same_time": false,
+     "older": "chartslist_us",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.1,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "tiktok",
+   "id": "7716815110840323342",
+   "url": "https://www.tiktok.com/@user.1298745/video/7716815110840323342",
+   "title": "#fypシ゚viral #blowthisup #xyzbca #viral #forupage ",
+   "reads": [
+    {
+     "src": "vosscore_weekly",
+     "views": 48400000,
+     "read_at": "2026-12-09T10:39+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 48400000,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_weekly",
+     "b": "vosscore_monthly",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "tiktok",
+   "id": "7716682371386379553",
+   "url": "https://www.tiktok.com/@ouss_fanm/video/7716682371386379553",
+   "title": "#fighting #2v2 ",
+   "reads": [
+    {
+     "src": "vosscore_weekly",
+     "views": 26100000,
+     "read_at": "2026-12-09T10:39+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 26100000,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_weekly",
+     "b": "vosscore_monthly",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "tiktok",
+   "id": "7716624797169405214",
+   "url": "https://www.tiktok.com/@user353484520/video/7716624797169405214",
+   "title": "fight video #fight #fightvideo #funny #fyp #viral ",
+   "reads": [
+    {
+     "src": "vosscore_weekly",
+     "views": 28200000,
+     "read_at": "2026-12-09T10:39+09:00"
+    },
+    {
+     "src": "vosscore_monthly",
+     "views": 28200000,
+     "read_at": "2026-12-09T10:39+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "vosscore_weekly",
+     "b": "vosscore_monthly",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "aUyF8QRlQEg",
+   "url": "https://www.youtube.com/shorts/aUyF8QRlQEg",
+   "title": "3 Mom Hacks Every Mom Needs to Know! 😍 #momlife #memories #diy #parenting #short",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 9800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 9800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "wY7fqOC4qRw",
+   "url": "https://www.youtube.com/shorts/wY7fqOC4qRw",
+   "title": "How a Well Hides You From a Whole Army #shorts",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 9600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 9600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "71rtVOcGD4U",
+   "url": "https://www.youtube.com/shorts/71rtVOcGD4U",
+   "title": "I Turned Cotton Into a Mini Mango Tree 🥭🌳#MiniatureTree #homedecor #sidduanimati",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 7700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 7700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7700000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "0iSRVdhIdFU",
+   "url": "https://www.youtube.com/shorts/0iSRVdhIdFU",
+   "title": "Why Helicopter Gunners Sat on Their Helmets",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "sAPU4pqGCEs",
+   "url": "https://www.youtube.com/shorts/sAPU4pqGCEs",
+   "title": "Garlic Butter Hasselback Potatoes",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "5cv-nJUO92M",
+   "url": "https://www.youtube.com/shorts/5cv-nJUO92M",
+   "title": "The Judges Had NEVER Heard Anything Like This!",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 6200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 6200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6200000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "8a5vIjnGLFk",
+   "url": "https://www.youtube.com/shorts/8a5vIjnGLFk",
+   "title": "Armamos el arbolito de navidad",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 6400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 6400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "6MHcc6rsyvY",
+   "url": "https://www.youtube.com/shorts/6MHcc6rsyvY",
+   "title": "How does she bend like that? #shorts",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 5600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 5600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 5600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "2NqHuF2TQc4",
+   "url": "https://www.youtube.com/shorts/2NqHuF2TQc4",
+   "title": "I had no idea, I just drew 😅 #tattoo #henna #hennatattoo #art #drawing #backtatt",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 5600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 5600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 5600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "PBNaDVsJzbI",
+   "url": "https://www.youtube.com/shorts/PBNaDVsJzbI",
+   "title": "Hornbill Gets A Custom 3D-Printed Casque 😮",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 11800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 11800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "W7zyyaB673A",
+   "url": "https://www.youtube.com/shorts/W7zyyaB673A",
+   "title": "Ok, No Hot Toys Again.. #asmr #satisfying #inart",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 8400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 8400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 8400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "Y38_ysMS3rQ",
+   "url": "https://www.youtube.com/shorts/Y38_ysMS3rQ",
+   "title": "Forging the Ultimate Lord of the Rings Warrior Helmet!",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 7800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 7800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "k2gg7yeMxRk",
+   "url": "https://www.youtube.com/shorts/k2gg7yeMxRk",
+   "title": "Last Meals of the Titanic",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 7100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_gb",
+     "views": 7100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 7100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_gb",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "iO9ay4Py_yI",
+   "url": "https://www.youtube.com/shorts/iO9ay4Py_yI",
+   "title": "grandpa drank all the juice 🧃🍊 let's make some more!",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "D2DBQju4uuQ",
+   "url": "https://www.youtube.com/shorts/D2DBQju4uuQ",
+   "title": "Why Every Bullet in the P90 Points Sideways",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 6200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 6200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "2-9NgAHZVNg",
+   "url": "https://www.youtube.com/shorts/2-9NgAHZVNg",
+   "title": "Why Fighter Jets Can't Pop a Balloon",
+   "reads": [
+    {
+     "src": "chartslist_br",
+     "views": 5100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 5100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_br",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "vh4lG9qOzmQ",
+   "url": "https://www.youtube.com/shorts/vh4lG9qOzmQ",
+   "title": "Malampuzha: 2,000 Feet Upar Phansa. Army Ne Kaise Nikala?",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 11900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "efbjziMuUi8",
+   "url": "https://www.youtube.com/shorts/efbjziMuUi8",
+   "title": "NEVER touch your corn snake when its eyes go blue",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 9500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9500000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "9w0wyT3S59w",
+   "url": "https://www.youtube.com/shorts/9w0wyT3S59w",
+   "title": "Cut a tortilla and make this delicious lazy burger! 😍",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 10700000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 10700000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "A7du8AlF2ws",
+   "url": "https://www.youtube.com/shorts/A7du8AlF2ws",
+   "title": "How to replace a slab door. #construction #diy #carpentry #remodeling #homeimpro",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 10300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 10300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "7-WGW0PtvaQ",
+   "url": "https://www.youtube.com/shorts/7-WGW0PtvaQ",
+   "title": "Student surprises teacher big time! (Part 1)",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "XOJ-wRqgg0Q",
+   "url": "https://www.youtube.com/shorts/XOJ-wRqgg0Q",
+   "title": "How a Sofa Becomes a Secret Hideout 🛋️",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "b60N8KOe444",
+   "url": "https://www.youtube.com/shorts/b60N8KOe444",
+   "title": "I turned an overgrown Backyard into a 40-foot container home#build#construccion#",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 8600000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "44Phxey-t20",
+   "url": "https://www.youtube.com/shorts/44Phxey-t20",
+   "title": "Playing Piano While It Gets Taken Apart (@JordanRudessKeys)",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 9900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9900000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "azFb5Ll2e5U",
+   "url": "https://www.youtube.com/shorts/azFb5Ll2e5U",
+   "title": "Making authentic potato noodles with hand-washed starch sun-dried for two days 🥔",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 11400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 11400000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "j9lW63fvkeM",
+   "url": "https://www.youtube.com/shorts/j9lW63fvkeM",
+   "title": "Roller Coaster Through 3 Surprise Rooms #rollercoaster #themepark",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 16100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 16100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 16100000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_global",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    },
+    {
+     "a": "chartslist_global",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "FVroXYRjrqQ",
+   "url": "https://www.youtube.com/shorts/FVroXYRjrqQ",
+   "title": "I made MANLY Lego hair",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 10200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 10200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "WIJwPqxBnCc",
+   "url": "https://www.youtube.com/shorts/WIJwPqxBnCc",
+   "title": "How Handshakes Transfer Bacteria 😨",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 9800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "TQPDSKH5YGM",
+   "url": "https://www.youtube.com/shorts/TQPDSKH5YGM",
+   "title": "Never give pizza to your Human",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 9000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_us",
+     "views": 9000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_us",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "zmQ88EdHdQw",
+   "url": "https://www.youtube.com/shorts/zmQ88EdHdQw",
+   "title": "How To Make A Cardboard Jerboa 🤔",
+   "reads": [
+    {
+     "src": "chartslist_gb",
+     "views": 7600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_jp",
+     "views": 7600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_gb",
+     "b": "chartslist_jp",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "_nXqPPC2yXs",
+   "url": "https://www.youtube.com/shorts/_nXqPPC2yXs",
+   "title": "Never you trust anyone that have hurt you in the past",
+   "reads": [
+    {
+     "src": "dashboard",
+     "views": 39314498,
+     "read_at": "2026-12-09T10:32+09:00"
+    },
+    {
+     "src": "chartslist_global",
+     "views": 39300000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_global",
+     "b": "dashboard",
+     "gap_h": 7.7,
+     "diff_pct": 0.0,
+     "same_time": false,
+     "older": "dashboard",
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": null,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "p0nt9q_J5CY",
+   "url": "https://www.youtube.com/shorts/p0nt9q_J5CY",
+   "title": "Ayrton Senna's Insane Overtaking Move at Suzuka #f1 #racing #motorsport #formula",
+   "reads": [
+    {
+     "src": "chartslist_jp",
+     "views": 6800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6800000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "mck2Dvnd8zw",
+   "url": "https://www.youtube.com/shorts/mck2Dvnd8zw",
+   "title": "Why You Can't Sleep at Night 😴",
+   "reads": [
+    {
+     "src": "chartslist_jp",
+     "views": 4800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 4800000,
+     "read_at": "2026-12-08T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "8qGjU5OswbI",
+   "url": "https://www.youtube.com/shorts/8qGjU5OswbI",
+   "title": "A is for Apple 🍎 | Letter A Song | Learn ABC Alphabet for Kids | Boogie Birds",
+   "reads": [
+    {
+     "src": "chartslist_jp",
+     "views": 6000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 6000000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "P_UxxE24A7k",
+   "url": "https://www.youtube.com/shorts/P_UxxE24A7k",
+   "title": "I Made an Invincible Pipette",
+   "reads": [
+    {
+     "src": "chartslist_jp",
+     "views": 5600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 5600000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "_CK6XuEJ1BE",
+   "url": "https://www.youtube.com/shorts/_CK6XuEJ1BE",
+   "title": "He Cut the Branch, So Mom Built a DIY Backyard Orchard  #diy",
+   "reads": [
+    {
+     "src": "chartslist_jp",
+     "views": 5200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 5200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  },
+  {
+   "platform": "youtube",
+   "id": "oMnP5Z_cZyk",
+   "url": "https://www.youtube.com/shorts/oMnP5Z_cZyk",
+   "title": "he's changing clothes without even TOUCHING them!",
+   "reads": [
+    {
+     "src": "chartslist_jp",
+     "views": 5200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    },
+    {
+     "src": "chartslist_kr",
+     "views": 5200000,
+     "read_at": "2026-12-09T18:15+09:00"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "chartslist_jp",
+     "b": "chartslist_kr",
+     "gap_h": 0.0,
+     "diff_pct": 0.0,
+     "same_time": true,
+     "older": null,
+     "reversed": false
+    }
+   ],
+   "max_diff_pct": 0.0,
+   "same_time_max_diff_pct": 0.0,
+   "flag": false,
+   "reversed": false
+  }
+ ]
+}

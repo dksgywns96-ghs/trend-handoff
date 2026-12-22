@@ -1,0 +1,611 @@
+[
+ {
+  "name": "GTA 6 / GTA",
+  "cat": "게임",
+  "keys": [
+   "gta6",
+   "gtavi",
+   "grandtheftauto",
+   "=gta",
+   "グラセフ"
+  ]
+ },
+ {
+  "name": "Marvel Rivals",
+  "cat": "게임",
+  "keys": [
+   "marvelrivals"
+  ]
+ },
+ {
+  "name": "Fortnite",
+  "cat": "게임",
+  "keys": [
+   "fortnite",
+   "フォートナイト"
+  ]
+ },
+ {
+  "name": "Roblox",
+  "cat": "게임",
+  "keys": [
+   "roblox",
+   "ロブロックス",
+   "роблокс",
+   "로블록스"
+  ]
+ },
+ {
+  "name": "Minecraft",
+  "cat": "게임",
+  "keys": [
+   "minecraft",
+   "マイクラ",
+   "마인크래프트"
+  ]
+ },
+ {
+  "name": "Brawl Stars",
+  "cat": "게임",
+  "keys": [
+   "brawlstars",
+   "ブロスタ",
+   "브롤스타즈"
+  ]
+ },
+ {
+  "name": "VALORANT",
+  "cat": "게임",
+  "keys": [
+   "valorant",
+   "発ロ",
+   "발로란트"
+  ]
+ },
+ {
+  "name": "League of Legends: Wild Rift",
+  "cat": "게임",
+  "keys": [
+   "wildrift"
+  ]
+ },
+ {
+  "name": "Honor of Kings",
+  "cat": "게임",
+  "keys": [
+   "=hok",
+   "honorofkings"
+  ]
+ },
+ {
+  "name": "Azur Lane",
+  "cat": "게임",
+  "keys": [
+   "azurlane"
+  ]
+ },
+ {
+  "name": "Blue Archive",
+  "cat": "게임",
+  "keys": [
+   "bluearchive"
+  ]
+ },
+ {
+  "name": "NIKKE",
+  "cat": "게임",
+  "keys": [
+   "nikke"
+  ]
+ },
+ {
+  "name": "Arknights",
+  "cat": "게임",
+  "keys": [
+   "arknights"
+  ]
+ },
+ {
+  "name": "Delta Force",
+  "cat": "게임",
+  "keys": [
+   "deltaforce"
+  ]
+ },
+ {
+  "name": "PUBG",
+  "cat": "게임",
+  "keys": [
+   "pubg"
+  ]
+ },
+ {
+  "name": "Phantom Blade Zero",
+  "cat": "게임",
+  "keys": [
+   "phantombladezero"
+  ]
+ },
+ {
+  "name": "Arena of Valor (RoV)",
+  "cat": "게임",
+  "keys": [
+   "=rov",
+   "garenarov"
+  ]
+ },
+ {
+  "name": "eFootball",
+  "cat": "게임",
+  "keys": [
+   "efootball",
+   "イーフットボール"
+  ]
+ },
+ {
+  "name": "Sky: Children of the Light",
+  "cat": "게임",
+  "keys": [
+   "skychildrenofthelight"
+  ]
+ },
+ {
+  "name": "Dragon Quest",
+  "cat": "게임",
+  "keys": [
+   "ドラクエ",
+   "dragonquest"
+  ]
+ },
+ {
+  "name": "Monster Hunter",
+  "cat": "게임",
+  "keys": [
+   "monsterhunter",
+   "モンハン"
+  ]
+ },
+ {
+  "name": "The Legend of Zelda",
+  "cat": "게임",
+  "keys": [
+   "zelda",
+   "時のオカリナ",
+   "ゼルダ"
+  ]
+ },
+ {
+  "name": "Petit Planet",
+  "cat": "게임",
+  "keys": [
+   "プチプラネット",
+   "petitplanet"
+  ]
+ },
+ {
+  "name": "Aikatsu!",
+  "cat": "애니·만화",
+  "keys": [
+   "アイカツ",
+   "aikatsu"
+  ]
+ },
+ {
+  "name": "Pokémon",
+  "cat": "애니·만화",
+  "keys": [
+   "pokemon",
+   "pokémon",
+   "ポケモン",
+   "포켓몬"
+  ]
+ },
+ {
+  "name": "SPY×FAMILY",
+  "cat": "애니·만화",
+  "keys": [
+   "spyxfamily",
+   "spyfamily",
+   "anyaforger"
+  ]
+ },
+ {
+  "name": "약사의 혼잣말",
+  "cat": "애니·만화",
+  "keys": [
+   "apothecarydiaries",
+   "薬屋のひとりごと"
+  ]
+ },
+ {
+  "name": "주술회전",
+  "cat": "애니·만화",
+  "keys": [
+   "jujutsu",
+   "=itadori",
+   "呪術廻戦",
+   "ファンパレ"
+  ]
+ },
+ {
+  "name": "귀멸의 칼날",
+  "cat": "애니·만화",
+  "keys": [
+   "demonslayer",
+   "=zenitsu",
+   "鬼滅"
+  ]
+ },
+ {
+  "name": "나루토",
+  "cat": "애니·만화",
+  "keys": [
+   "naruto"
+  ]
+ },
+ {
+  "name": "원피스",
+  "cat": "애니·만화",
+  "keys": [
+   "onepiece",
+   "ワンピース"
+  ]
+ },
+ {
+  "name": "하이큐!!",
+  "cat": "애니·만화",
+  "keys": [
+   "haikyu",
+   "=kageyama",
+   "ハイキュー"
+  ]
+ },
+ {
+  "name": "블루 록",
+  "cat": "애니·만화",
+  "keys": [
+   "bluelock",
+   "=bachira",
+   "ブルーロック"
+  ]
+ },
+ {
+  "name": "나 혼자만 레벨업",
+  "cat": "애니·만화",
+  "keys": [
+   "sololeveling",
+   "sungjinwoo"
+  ]
+ },
+ {
+  "name": "헌터×헌터",
+  "cat": "애니·만화",
+  "keys": [
+   "hunterxhunter",
+   "=gon"
+  ]
+ },
+ {
+  "name": "도쿄 리벤저스",
+  "cat": "애니·만화",
+  "keys": [
+   "tokyorevengers",
+   "=mikey"
+  ]
+ },
+ {
+  "name": "Spider-Man",
+  "cat": "영화·드라마",
+  "keys": [
+   "spiderman"
+  ]
+ },
+ {
+  "name": "Godzilla",
+  "cat": "영화·드라마",
+  "keys": [
+   "godzilla",
+   "ゴジラ"
+  ]
+ },
+ {
+  "name": "The Hunger Games",
+  "cat": "영화·드라마",
+  "keys": [
+   "hungergames",
+   "sunriseonthereaping"
+  ]
+ },
+ {
+  "name": "Wicked",
+  "cat": "영화·드라마",
+  "keys": [
+   "=wicked",
+   "wickedforgood"
+  ]
+ },
+ {
+  "name": "Zootopia",
+  "cat": "영화·드라마",
+  "keys": [
+   "zootopia",
+   "주토피아",
+   "ズートピア"
+  ]
+ },
+ {
+  "name": "Stranger Things",
+  "cat": "영화·드라마",
+  "keys": [
+   "strangerthings"
+  ]
+ },
+ {
+  "name": "KPop Demon Hunters",
+  "cat": "영화·드라마",
+  "keys": [
+   "kpopdemonhunters",
+   "케이팝데몬헌터스"
+  ]
+ },
+ {
+  "name": "Harry Potter",
+  "cat": "영화·드라마",
+  "keys": [
+   "harrypotter"
+  ]
+ },
+ {
+  "name": "Star Wars",
+  "cat": "영화·드라마",
+  "keys": [
+   "starwars"
+  ]
+ },
+ {
+  "name": "Toy Story",
+  "cat": "영화·드라마",
+  "keys": [
+   "toystory"
+  ]
+ },
+ {
+  "name": "Chiikawa",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "chiikawa",
+   "ちいかわ",
+   "치이카와"
+  ]
+ },
+ {
+  "name": "Sanrio",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "sanrio",
+   "サンリオ",
+   "산리오"
+  ]
+ },
+ {
+  "name": "Labubu",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "labubu",
+   "라부부"
+  ]
+ },
+ {
+  "name": "Jellycat",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "jellycat"
+  ]
+ },
+ {
+  "name": "LEGO",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "=lego"
+  ]
+ },
+ {
+  "name": "Elf on the Shelf",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "elfontheshelf"
+  ]
+ },
+ {
+  "name": "aespa",
+  "cat": "음악",
+  "keys": [
+   "aespa",
+   "에스파"
+  ]
+ },
+ {
+  "name": "BIGBANG",
+  "cat": "음악",
+  "keys": [
+   "bigbang",
+   "빅뱅"
+  ]
+ },
+ {
+  "name": "MAMA",
+  "cat": "방송·스포츠",
+  "keys": [
+   "mama2026"
+  ]
+ },
+ {
+  "name": "WWE",
+  "cat": "방송·스포츠",
+  "keys": [
+   "=wwe",
+   "bronsonreed"
+  ]
+ },
+ {
+  "name": "紅白歌合戦",
+  "cat": "방송·스포츠",
+  "keys": [
+   "紅白"
+  ]
+ },
+ {
+  "name": "Garena Free Fire",
+  "cat": "게임",
+  "keys": [
+   "garenafreefire",
+   "freefire",
+   "프리파이어",
+   "フリーファイア"
+  ]
+ },
+ {
+  "name": "Mobile Legends: Bang Bang",
+  "cat": "게임",
+  "keys": [
+   "mobilelegends",
+   "=mlbb",
+   "모바일레전드",
+   "モバイルレジェンド"
+  ]
+ },
+ {
+  "name": "Genshin Impact",
+  "cat": "게임",
+  "keys": [
+   "genshinimpact",
+   "genshin",
+   "원신",
+   "原神"
+  ]
+ },
+ {
+  "name": "League of Legends",
+  "cat": "게임",
+  "keys": [
+   "leagueoflegends",
+   "리그오브레전드",
+   "リーグ・オブ・レジェンド"
+  ]
+ },
+ {
+  "name": "Honkai: Star Rail",
+  "cat": "게임",
+  "keys": [
+   "honkaistarrail",
+   "=hsr",
+   "붕괴스타레일",
+   "崩壊スターレイル"
+  ]
+ },
+ {
+  "name": "Overwatch 2",
+  "cat": "게임",
+  "keys": [
+   "overwatch",
+   "오버워치",
+   "オーバーウォッチ"
+  ]
+ },
+ {
+  "name": "Wuthering Waves",
+  "cat": "게임",
+  "keys": [
+   "wutheringwaves",
+   "鳴潮"
+  ]
+ },
+ {
+  "name": "Zenless Zone Zero",
+  "cat": "게임",
+  "keys": [
+   "zenlesszonezero",
+   "젠레스존제로",
+   "ゼンレスゾーンゼロ"
+  ]
+ },
+ {
+  "name": "Red Dead Redemption 2",
+  "cat": "게임",
+  "keys": [
+   "reddeadredemption",
+   "레드데드리뎀션",
+   "レッド・デッド"
+  ]
+ },
+ {
+  "name": "Undertale",
+  "cat": "게임",
+  "keys": [
+   "undertale",
+   "언더테일",
+   "アンダーテール"
+  ]
+ },
+ {
+  "name": "BeamNG.drive",
+  "cat": "게임",
+  "keys": [
+   "beamng"
+  ]
+ },
+ {
+  "name": "Team Fortress 2",
+  "cat": "게임",
+  "keys": [
+   "teamfortress",
+   "=tf2",
+   "팀포트리스"
+  ]
+ },
+ {
+  "name": "Dying Light",
+  "cat": "게임",
+  "keys": [
+   "dyinglight",
+   "다잉라이트",
+   "ダイイングライト"
+  ]
+ },
+ {
+  "name": "The Elder Scrolls Online",
+  "cat": "게임",
+  "keys": [
+   "elderscrollsonline",
+   "=eso"
+  ]
+ },
+ {
+  "name": "Five Nights at Freddy's",
+  "cat": "게임",
+  "keys": [
+   "fivenightsatfreddy",
+   "=fnaf",
+   "파이브나이츠앳프레디",
+   "ファイブ・ナイツ"
+  ]
+ },
+ {
+  "name": "Fallout",
+  "cat": "게임",
+  "keys": [
+   "fallout",
+   "폴아웃",
+   "フォールアウト"
+  ]
+ },
+ {
+  "name": "Garfield",
+  "cat": "캐릭터·완구",
+  "keys": [
+   "=garfield",
+   "가필드",
+   "ガーフィールド"
+  ]
+ }
+]

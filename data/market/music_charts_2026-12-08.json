@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-08",
+ "kind": "music_charts",
+ "name": "비서 음원 차트 모음(제3자 · market_ext/music_charts_날짜)",
+ "trust": "제3자",
+ "platform": "instagram",
+ "read_at": "2026-12-08T18:45+09:00",
+ "by": "총괄 비서 2",
+ "note": "총괄 지시(사용자 지시 12/8 저녁 · 비용 0) · Instagram 릴스 인기 음원. 내장 브라우저 공개 글만 · 로그인 없음 · 페이지마다 소리 끔 · 재생 안 함. 나라 표시는 없음(세 곳 모두 영어권 글 · metricool 은 스페인 회사라 스페인 노래가 많음). 게시 날짜가 14일 넘으면 stale:true.",
+ "charts": [
+  {
+   "chart": "ig_reels",
+   "platform": "instagram",
+   "source": "metricool",
+   "source_name": "Metricool · 이번 주 Instagram 인기 노래",
+   "url": "https://metricool.com/trending-instagram-songs/",
+   "published": "2026-12-02",
+   "stale": false,
+   "country": null,
+   "period": "weekly",
+   "read_at": "2026-12-08T18:40+09:00",
+   "rows": [
+    {
+     "rank": 1,
+     "title": "Y Viva España",
+     "artist": "Manolo Escobar",
+     "note": "신나는 스페인 리듬 · 여행 · 음식 · 축제 릴스",
+     "url": "https://www.instagram.com/reels/audio/520829748342892/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 2,
+     "title": "Un Beso y Una Flor",
+     "artist": "Nino Bravo",
+     "note": "높은 목소리 · 여행 추억 · 풍경 · 축하 장면",
+     "url": "https://www.instagram.com/reels/audio/1379025708865920/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 3,
+     "title": "La Nieve (Original song from the film La Bola Negra)",
+     "artist": "Guitarricadelafuente",
+     "note": "영화 La Bola Negra 노래 · 겨울 · 눈 풍경",
+     "url": "https://www.instagram.com/reels/audio/1305400711527566/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 4,
+     "title": "Labour",
+     "artist": "Paris Paloma",
+     "note": "강한 보컬 + 부드러운 흐름 · 힘 있는 메시지 릴스",
+     "url": "https://www.instagram.com/reels/audio/3762108120781128/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 5,
+     "title": "My Moon My Man",
+     "artist": "Speetha",
+     "note": "꿈같은 사랑 노래 · 결혼 · 약혼 · 커플 영상",
+     "url": "https://www.instagram.com/reels/audio/1488376216502989/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 6,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "note": "연말 · 신나지만 씁쓸한 가사 · 크리스마스 릴스",
+     "url": "https://www.instagram.com/reels/audio/357391828186054/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 7,
+     "title": "Christmas Vibes",
+     "artist": "AndrisMusic",
+     "note": "밝은 연말 소리 · 꾸미기 · 선물 포장 · 모임",
+     "url": "https://www.instagram.com/reels/audio/1052720441147811/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 8,
+     "title": "Luxury",
+     "artist": "Cheema Y, Gur Sidhu",
+     "note": "펀자브 노래 · 패션 · 생활 · 여행",
+     "url": "https://www.instagram.com/reels/audio/1168739308927379/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 9,
+     "title": "Callaita",
+     "artist": "Bad Bunny",
+     "note": "레게톤 · 바닷가 · 여행 · 밤 생활",
+     "url": "https://www.instagram.com/reels/audio/327696557906636/",
+     "at": "2026-12-08T18:40+09:00"
+    },
+    {
+     "rank": 10,
+     "title": "Bella Ciao",
+     "artist": "Freya Catherine",
+     "note": "힘 있는 분위기 · 극적인 장면 · 강한 편집",
+     "url": "https://www.instagram.com/reels/audio/3822370584575269/",
+     "at": "2026-12-08T18:40+09:00"
+    }
+   ]
+  },
+  {
+   "chart": "ig_reels",
+   "platform": "instagram",
+   "source": "socialpilot",
+   "source_name": "SocialPilot · 이번 주 릴스 인기 오디오(12/2~12/10)",
+   "url": "https://www.socialpilot.co/blog/instagram-reels-trends",
+   "published": "2026-12-01",
+   "updated": "2026-12-02",
+   "stale": false,
+   "country": null,
+   "period": "weekly",
+   "range": "December 2 – 10, 2026",
+   "read_at": "2026-12-08T18:43+09:00",
+   "rows": [
+    {
+     "rank": 1,
+     "title": "Deck The Halls (Jazz)",
+     "artist": "Global Genius",
+     "note": "정점 · 재즈 · 연말 · 브랜드 연말 행사 · 경품",
+     "stage": "Peak",
+     "reels": 971000,
+     "reels_text": "971K Reels",
+     "url": "https://www.instagram.com/reels/audio/228749304435329/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 2,
+     "title": "white xmas",
+     "artist": "Sabrina Carpenter",
+     "note": "정점 · 연말 세일 · 경품 소리",
+     "stage": "Peak",
+     "reels": 145000,
+     "reels_text": "145K Reels",
+     "url": "https://www.instagram.com/reels/audio/721741863307134/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 3,
+     "title": "Vogue (Single Version)",
+     "artist": "Madonna",
+     "note": "오르는 중 · 'Strike a pose' · 미용실 · 자신감 릴스 · 11월부터 오름",
+     "stage": "Rising",
+     "reels": 113000,
+     "reels_text": "113K Reels",
+     "url": "https://www.instagram.com/reels/audio/658302541207417/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 4,
+     "title": "Who You Share it with",
+     "artist": "Layup",
+     "note": "정점 · 한 해 감사 · 연말 돌아보기",
+     "stage": "Peak",
+     "reels": 1100000,
+     "reels_text": "1.1M Reels",
+     "url": "https://www.instagram.com/reels/audio/995577334805048/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 5,
+     "title": "Three Hand Jack",
+     "artist": "Brian Withycombe",
+     "note": "오르는 중 · 가볍고 아늑한 생활 팁 · 10/31부터 오름",
+     "stage": "Rising",
+     "reels": 188000,
+     "reels_text": "188K Reels",
+     "url": "https://www.instagram.com/reels/audio/517103395702100/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 6,
+     "title": "DROP IT LIKE IT'S HOT x STAYIN' ALIVE (ALTÉGO MIX)",
+     "artist": "altego_music",
+     "note": "정점 · 자신감 · 한 문장 메시지 확대",
+     "stage": "Peak",
+     "reels": 736000,
+     "reels_text": "736K Reels",
+     "url": "https://www.instagram.com/reels/audio/35471216759159857/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 7,
+     "title": "These Words",
+     "artist": "Natasha Bedingfield, Badger",
+     "note": "정점 · 2000년대 영국 팝 리믹스 · 기분 좋은 돌아보기",
+     "stage": "Peak",
+     "reels": 323000,
+     "reels_text": "323K Reels",
+     "url": "https://www.instagram.com/reels/audio/443303061467449/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 8,
+     "title": "Easy",
+     "artist": "Commodores",
+     "note": "정점 · 느긋한 과정 영상(도자기 · 머리 손질)",
+     "stage": "Peak",
+     "reels": 142000,
+     "reels_text": "142K Reels",
+     "url": "https://www.instagram.com/reels/audio/894283254089544/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 9,
+     "title": "Yellow",
+     "artist": "Coldplay",
+     "note": "오르는 중 · '안녕 12월' · 반짝이는 순간",
+     "stage": "Rising",
+     "reels": 65000,
+     "reels_text": "65K Reels",
+     "url": "https://www.instagram.com/reels/audio/1165523102698340/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 10,
+     "title": "You Make My Dreams (Come True)",
+     "artist": "Daryl Hall & John Oates",
+     "note": "정점 · 즐거운 동네 소식 · 음식 가게",
+     "stage": "Peak",
+     "reels": 984000,
+     "reels_text": "984K Reels",
+     "url": "https://www.instagram.com/reels/audio/456609875082993/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 11,
+     "title": "oh yeah?",
+     "artist": "Steve Lacy",
+     "note": "정점 · 연말 '작은 모험(side quest)'",
+     "stage": "Peak",
+     "reels": 339000,
+     "reels_text": "339K Reels",
+     "url": "https://www.instagram.com/reels/audio/712456295295826/",
+     "at": "2026-12-08T18:43+09:00"
+    },
+    {
+     "rank": 12,
+     "title": "Ring Ring Ring",
+     "artist": "Tyler, The Creator",
+     "note": "오르는 중 · 옷 · 머리 공개 · 11월부터 오름",
+     "stage": "Rising",
+     "reels": 69000,
+     "reels_text": "69K Reels",
+     "url": "https://www.instagram.com/reels/audio/1082463207412576/",
+     "at": "2026-12-08T18:43+09:00"
+    }
+   ]
+  },
+  {
+   "chart": "ig_reels",
+   "platform": "instagram",
+   "source": "later",
+   "source_name": "Later · 이번 주 릴스 트렌드(12월 판)",
+   "url": "https://later.com/blog/instagram-reels-trends/",
+   "published": "2026-12-04",
+   "stale": false,
+   "country": null,
+   "period": "weekly",
+   "read_at": "2026-12-08T18:42+09:00",
+   "rows": [
+    {
+     "rank": 1,
+     "title": "Original audio",
+     "artist": null,
+     "note": "트렌드 'GTA6 의 여자 버전' — 손꼽아 기다리는 것들을 짧은 장면 + 글자로 (예시 게시물 주소)",
+     "url": "https://www.instagram.com/p/DgO5xOpJY-6/",
+     "at": "2026-12-08T18:42+09:00"
+    },
+    {
+     "rank": 2,
+     "title": "Time",
+     "artist": "Pink Floyd",
+     "note": "트렌드 'The sun is the same' — 어린 시절 사진 ↔ 지금 사진",
+     "url": "https://www.instagram.com/reels/audio/486665065097971/",
+     "at": "2026-12-08T18:42+09:00"
+    },
+    {
+     "rank": 3,
+     "title": "Original audio",
+     "artist": null,
+     "note": "트렌드 '크리스마스 선물 목록' — 갖고 싶은 것 힌트 주기",
+     "url": "https://www.instagram.com/reels/audio/25707406555517981/",
+     "at": "2026-12-08T18:42+09:00"
+    }
+   ]
+  }
+ ]
+}

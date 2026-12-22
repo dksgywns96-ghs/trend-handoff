@@ -1,0 +1,119 @@
+{
+ "2026-12-14": {
+  "ip_recall": 43.3,
+  "music_recall": 24.0,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 2.0,
+  "views_check_n": {
+   "instagram": 3,
+   "tiktok": 6,
+   "youtube": 156
+  },
+  "vph_now_pct_avg": 44.3,
+  "cover_360_pct": 65.4
+ },
+ "2026-12-15": {
+  "ip_recall": 53.3,
+  "music_recall": 21.1,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 2.0,
+  "views_check_n": {
+   "instagram": 2,
+   "tiktok": 45,
+   "youtube": 164
+  },
+  "vph_now_pct_avg": 46.1,
+  "cover_360_pct": 68.3
+ },
+ "2026-12-16": {
+  "ip_recall": 53.3,
+  "music_recall": 21.9,
+  "tag_recall_tiktok": 2.0,
+  "tag_recall_ig": 4.0,
+  "views_check_n": {
+   "instagram": 13,
+   "tiktok": 54,
+   "youtube": 159
+  },
+  "vph_now_pct_avg": 48.9,
+  "cover_360_pct": 70.5
+ },
+ "2026-12-17": {
+  "ip_recall": 50.0,
+  "music_recall": 22.2,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 4.0,
+  "views_check_n": {
+   "instagram": 31,
+   "tiktok": 67,
+   "youtube": 159
+  },
+  "vph_now_pct_avg": 49.5,
+  "cover_360_pct": 73.1
+ },
+ "2026-12-18": {
+  "ip_recall": 50.0,
+  "music_recall": 22.5,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 4.0,
+  "views_check_n": {
+   "instagram": 28,
+   "tiktok": 69,
+   "youtube": 184
+  },
+  "vph_now_pct_avg": 49.5,
+  "cover_360_pct": 74.4
+ },
+ "2026-12-19": {
+  "ip_recall": 50.0,
+  "music_recall": 23.8,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 6.0,
+  "views_check_n": {
+   "instagram": 20,
+   "tiktok": 63,
+   "youtube": 178
+  },
+  "vph_now_pct_avg": 49.9,
+  "cover_360_pct": 75.9
+ },
+ "2026-12-20": {
+  "ip_recall": 50.0,
+  "music_recall": 26.3,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 4.0,
+  "views_check_n": {
+   "instagram": 45,
+   "tiktok": 84,
+   "youtube": 181
+  },
+  "vph_now_pct_avg": 51.0,
+  "cover_360_pct": 77.8
+ },
+ "2026-12-21": {
+  "ip_recall": 43.3,
+  "music_recall": 23.5,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 4.0,
+  "views_check_n": {
+   "instagram": 36,
+   "tiktok": 107,
+   "youtube": 177
+  },
+  "vph_now_pct_avg": 51.1,
+  "cover_360_pct": 79.5
+ },
+ "2026-12-22": {
+  "ip_recall": 40.0,
+  "music_recall": 23.1,
+  "tag_recall_tiktok": 0.0,
+  "tag_recall_ig": 4.0,
+  "views_check_n": {
+   "instagram": 9,
+   "tiktok": 100,
+   "youtube": 183
+  },
+  "vph_now_pct_avg": 50.1,
+  "cover_360_pct": 80.7
+ }
+}

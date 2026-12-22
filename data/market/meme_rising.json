@@ -1,0 +1,53 @@
+[
+ {
+  "term": "good luck",
+  "variants": [
+   "good luck"
+  ],
+  "tier": "back",
+  "kind": "meme",
+  "meaning": "'구독하면 7년간 행운' 문구를 단 춤 영상. 확실하지 않음",
+  "confidence": "medium",
+  "evidence": {
+   "accounts_7d": 8,
+   "videos_7d": 55,
+   "growth": 31.4,
+   "platforms": {
+    "youtube": 55
+   },
+   "first_seen": "2024-07-02",
+   "last_seen": "2026-12-20",
+   "in_external": true
+  },
+  "first_seen": "2024-07-02",
+  "accounts_7d": 8,
+  "videos_7d": 55,
+  "videos": 106,
+  "examples": [
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/Fk1PmZwTJ_c",
+    "title": "SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts",
+    "views": 28000779,
+    "thumb": "https://i.ytimg.com/vi/Fk1PmZwTJ_c/mqdefault.jpg",
+    "thumb_local": "data/market/meme_thumbs/d422e3016cbdf64d.jpg"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/maaduYfJizk",
+    "title": "SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts",
+    "views": 21939901,
+    "thumb": "https://i.ytimg.com/vi/maaduYfJizk/mqdefault.jpg",
+    "thumb_local": "data/market/meme_thumbs/e72ef81a887be5b9.jpg"
+   },
+   {
+    "platform": "youtube",
+    "url": "https://www.youtube.com/shorts/8YN2L9lUFyE",
+    "title": "SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 - #dance #funny #couple #shorts",
+    "views": 21600000,
+    "thumb": "https://i.ytimg.com/vi/8YN2L9lUFyE/mqdefault.jpg",
+    "thumb_local": "data/market/meme_thumbs/1628843b8b319f9b.jpg"
+   }
+  ]
+ }
+]

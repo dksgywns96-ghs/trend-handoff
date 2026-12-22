@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-17",
+ "made_at": "2026-12-16T00:12:01",
+ "note": "키워드 세션 x_queries.py · q 를 그대로 검색(방향 닻 포함) · 위에서부터 쓰기 · 한 회차 최대 15번 검색 · 읽는 법 market_ext/x_읽는법.md",
+ "counts": {
+  "brief": 59,
+  "keyword": 8,
+  "ip": 45,
+  "china": 10,
+  "tracker": 37,
+  "core": 3
+ },
+ "queries": [
+  {
+   "rank": 1,
+   "q": "【GTA6】절대 눈을 마주치면 안 되는 남자 (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "【GTA6】절대 눈을 마주치면 안 되는 남자",
+   "from": "brief",
+   "min_faves": 300,
+   "why": "이번 주 브리프 밈",
+   "used_before": false,
+   "url": "https://x.com/search?q=%E3%80%90GTA6%E3%80%91%EC%A0%88%EB%8C%80%20%EB%88%88%EC%9D%84%20%EB%A7%88%EC%A3%BC%EC%B9%98%EB%A9%B4%20%EC%95%88%20%EB%90%98%EB%8A%94%20%EB%82%A8%EC%9E%90%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 2,
+   "q": "#leagueoflegends (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "#leagueoflegends",
+   "from": "keyword",
+   "min_faves": 300,
+   "why": "키워드 랭킹 상위 태그 · 우리 분야",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23leagueoflegends%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 3,
+   "q": "#typicalgamer (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "#typicalgamer",
+   "from": "ip",
+   "min_faves": 1000,
+   "why": "유행 IP(US · JP)",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23typicalgamer%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 4,
+   "q": "Genshin Impact (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "Genshin Impact",
+   "from": "china",
+   "min_faves": 1000,
+   "why": "빌리 · 도우인 AI 설명 24번",
+   "used_before": false,
+   "url": "https://x.com/search?q=Genshin%20Impact%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 5,
+   "q": "#robloxmemes (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "#robloxmemes",
+   "from": "tracker",
+   "min_faves": 300,
+   "why": "우리 취향(계정 추적 taste_profile)",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23robloxmemes%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 6,
+   "q": "roblox story filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "roblox story",
+   "from": "core",
+   "min_faves": 1000,
+   "why": "기본 축",
+   "used_before": false,
+   "url": "https://x.com/search?q=roblox%20story%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 7,
+   "q": "Brawl Stars (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "Brawl Stars",
+   "from": "brief",
+   "min_faves": 1000,
+   "why": "이번 주 브리프 영상 주제",
+   "used_before": false,
+   "url": "https://x.com/search?q=Brawl%20Stars%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 8,
+   "q": "#zenitsu (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "#zenitsu",
+   "from": "keyword",
+   "min_faves": 300,
+   "why": "키워드 랭킹 상위 태그 · 우리 분야",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23zenitsu%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 9,
+   "q": "#ゲーム好き (アニメ OR ロブロックス OR マイクラ OR ミーム OR 手描き) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "#ゲーム好き",
+   "from": "ip",
+   "min_faves": 1000,
+   "why": "유행 IP(US · JP)",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23%E3%82%B2%E3%83%BC%E3%83%A0%E5%A5%BD%E3%81%8D%20%28%E3%82%A2%E3%83%8B%E3%83%A1%20OR%20%E3%83%AD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9%20OR%20%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9%20OR%20%E3%83%9F%E3%83%BC%E3%83%A0%20OR%20%E6%89%8B%E6%8F%8F%E3%81%8D%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 10,
+   "q": "Zenless Zone Zero (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "Zenless Zone Zero",
+   "from": "china",
+   "min_faves": 1000,
+   "why": "빌리 · 도우인 AI 설명 21번",
+   "used_before": false,
+   "url": "https://x.com/search?q=Zenless%20Zone%20Zero%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 11,
+   "q": "#minecraftanimation (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "#minecraftanimation",
+   "from": "tracker",
+   "min_faves": 300,
+   "why": "우리 취향(계정 추적 taste_profile)",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23minecraftanimation%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 12,
+   "q": "roblox meme filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "roblox meme",
+   "from": "core",
+   "min_faves": 1000,
+   "why": "기본 축",
+   "used_before": false,
+   "url": "https://x.com/search?q=roblox%20meme%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 13,
+   "q": "Roblox (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "Roblox",
+   "from": "brief",
+   "min_faves": 1000,
+   "why": "이번 주 브리프 영상 주제",
+   "used_before": false,
+   "url": "https://x.com/search?q=Roblox%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 14,
+   "q": "#championsleague (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "#championsleague",
+   "from": "keyword",
+   "min_faves": 300,
+   "why": "키워드 랭킹 상위 태그 · 우리 분야",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23championsleague%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 15,
+   "q": "#アドベントカレンダー (アニメ OR ロブロックス OR マイクラ OR ミーム OR 手描き) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "#アドベントカレンダー",
+   "from": "ip",
+   "min_faves": 1000,
+   "why": "유행 IP(US · JP)",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%88%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%20%28%E3%82%A2%E3%83%8B%E3%83%A1%20OR%20%E3%83%AD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9%20OR%20%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9%20OR%20%E3%83%9F%E3%83%BC%E3%83%A0%20OR%20%E6%89%8B%E6%8F%8F%E3%81%8D%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 16,
+   "q": "Honkai: Star Rail (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:1000",
+   "term": "Honkai: Star Rail",
+   "from": "china",
+   "min_faves": 1000,
+   "why": "빌리 · 도우인 AI 설명 10번",
+   "used_before": false,
+   "url": "https://x.com/search?q=Honkai%3A%20Star%20Rail%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A1000&f=top"
+  },
+  {
+   "rank": 17,
+   "q": "#robloxedit (animation OR animated OR roblox OR minecraft OR meme OR fanart OR animatic OR gameplay) filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "#robloxedit",
+   "from": "tracker",
+   "min_faves": 300,
+   "why": "우리 취향(계정 추적 taste_profile)",
+   "used_before": false,
+   "url": "https://x.com/search?q=%23robloxedit%20%28animation%20OR%20animated%20OR%20roblox%20OR%20minecraft%20OR%20meme%20OR%20fanart%20OR%20animatic%20OR%20gameplay%29%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  },
+  {
+   "rank": 18,
+   "q": "ロブロックス アニメ filter:media -filter:replies since:2026-12-10 min_faves:300",
+   "term": "ロブロックス アニメ",
+   "from": "core",
+   "min_faves": 300,
+   "why": "기본 축",
+   "used_before": false,
+   "url": "https://x.com/search?q=%E3%83%AD%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%A2%E3%83%8B%E3%83%A1%20filter%3Amedia%20-filter%3Areplies%20since%3A2026-12-10%20min_faves%3A300&f=top"
+  }
+ ]
+}

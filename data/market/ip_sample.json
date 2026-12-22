@@ -1,0 +1,721 @@
+{
+ "version": 1,
+ "updated": "2026-12-22T09:59",
+ "week_of": "2026-12-22",
+ "sample": {
+  "youtube": {
+   "total": 1818,
+   "table": [
+    {
+     "name": "Roblox",
+     "n": 138,
+     "share": 7.6
+    },
+    {
+     "name": "Minecraft",
+     "n": 121,
+     "share": 6.7
+    },
+    {
+     "name": "GTA 6 / GTA",
+     "n": 35,
+     "share": 1.9
+    },
+    {
+     "name": "Mobile Legends: Bang Bang",
+     "n": 29,
+     "share": 1.6
+    },
+    {
+     "name": "Garena Free Fire",
+     "n": 23,
+     "share": 1.3
+    },
+    {
+     "name": "Fortnite",
+     "n": 21,
+     "share": 1.2
+    },
+    {
+     "name": "Spider-Man",
+     "n": 10,
+     "share": 0.6
+    },
+    {
+     "name": "League of Legends",
+     "n": 10,
+     "share": 0.6
+    },
+    {
+     "name": "Brawl Stars",
+     "n": 10,
+     "share": 0.6
+    },
+    {
+     "name": "원피스",
+     "n": 10,
+     "share": 0.6
+    },
+    {
+     "name": "LEGO",
+     "n": 10,
+     "share": 0.6
+    },
+    {
+     "name": "Pokémon",
+     "n": 6,
+     "share": 0.3
+    },
+    {
+     "name": "The Legend of Zelda",
+     "n": 6,
+     "share": 0.3
+    },
+    {
+     "name": "Zenless Zone Zero",
+     "n": 5,
+     "share": 0.3
+    },
+    {
+     "name": "Genshin Impact",
+     "n": 5,
+     "share": 0.3
+    },
+    {
+     "name": "Honkai: Star Rail",
+     "n": 5,
+     "share": 0.3
+    },
+    {
+     "name": "Harry Potter",
+     "n": 4,
+     "share": 0.2
+    },
+    {
+     "name": "귀멸의 칼날",
+     "n": 3,
+     "share": 0.2
+    },
+    {
+     "name": "블루 록",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "Star Wars",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "나루토",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "주술회전",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "紅白歌合戦",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "Godzilla",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "약사의 혼잣말",
+     "n": 2,
+     "share": 0.1
+    },
+    {
+     "name": "헌터×헌터",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Dragon Quest",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Wuthering Waves",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Fallout",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Marvel Rivals",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "KPop Demon Hunters",
+     "n": 1,
+     "share": 0.1
+    }
+   ],
+   "team": {
+    "Roblox": 6
+   }
+  },
+  "tiktok": {
+   "total": 544,
+   "table": [
+    {
+     "name": "PUBG",
+     "n": 3,
+     "share": 0.6
+    },
+    {
+     "name": "Roblox",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "GTA 6 / GTA",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "Pokémon",
+     "n": 1,
+     "share": 0.2
+    },
+    {
+     "name": "주술회전",
+     "n": 1,
+     "share": 0.2
+    },
+    {
+     "name": "나루토",
+     "n": 1,
+     "share": 0.2
+    }
+   ]
+  },
+  "instagram": {
+   "total": 809,
+   "table": [
+    {
+     "name": "GTA 6 / GTA",
+     "n": 12,
+     "share": 1.5
+    },
+    {
+     "name": "Minecraft",
+     "n": 3,
+     "share": 0.4
+    },
+    {
+     "name": "Fortnite",
+     "n": 3,
+     "share": 0.4
+    },
+    {
+     "name": "Spider-Man",
+     "n": 3,
+     "share": 0.4
+    },
+    {
+     "name": "League of Legends",
+     "n": 2,
+     "share": 0.2
+    },
+    {
+     "name": "Roblox",
+     "n": 2,
+     "share": 0.2
+    },
+    {
+     "name": "PUBG",
+     "n": 2,
+     "share": 0.2
+    },
+    {
+     "name": "나루토",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "나 혼자만 레벨업",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Pokémon",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Elf on the Shelf",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "주술회전",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "Stranger Things",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "귀멸의 칼날",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "The Hunger Games",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "VALORANT",
+     "n": 1,
+     "share": 0.1
+    },
+    {
+     "name": "紅白歌合戦",
+     "n": 1,
+     "share": 0.1
+    }
+   ]
+  },
+  "china": {
+   "total": 571,
+   "table": [
+    {
+     "name": "Genshin Impact",
+     "n": 20,
+     "share": 3.5
+    },
+    {
+     "name": "나루토",
+     "n": 6,
+     "share": 1.1
+    },
+    {
+     "name": "Zenless Zone Zero",
+     "n": 3,
+     "share": 0.5
+    },
+    {
+     "name": "Pokémon",
+     "n": 3,
+     "share": 0.5
+    },
+    {
+     "name": "Honkai: Star Rail",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "League of Legends",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "Wuthering Waves",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "주술회전",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "Arknights",
+     "n": 2,
+     "share": 0.4
+    },
+    {
+     "name": "Minecraft",
+     "n": 1,
+     "share": 0.2
+    },
+    {
+     "name": "Blue Archive",
+     "n": 1,
+     "share": 0.2
+    },
+    {
+     "name": "Roblox",
+     "n": 1,
+     "share": 0.2
+    },
+    {
+     "name": "VALORANT",
+     "n": 1,
+     "share": 0.2
+    }
+   ]
+  }
+ },
+ "note": "건수 = 우리가 모은 인기 줄 표본 중 그 IP 이름이 걸린 수(전체 영상 수 아님)",
+ "missed": {
+  "explained_videos": 10187,
+  "rows": [
+   {
+    "ip": "Roblox",
+    "title_hits": 217,
+    "missed_candidates": 302,
+    "miss_pct": 58.2,
+    "examples": [
+     "강아지가 차를 추월했다",
+     "다들 파티하러 나갔을 때"
+    ]
+   },
+   {
+    "ip": "Minecraft",
+    "title_hits": 257,
+    "missed_candidates": 115,
+    "miss_pct": 30.9,
+    "examples": [
+     "욕을 하면 생기는 일!",
+     "파이널 라이프: 7화 - 포위전!"
+    ]
+   },
+   {
+    "ip": "The Legend of Zelda",
+    "title_hits": 2,
+    "missed_candidates": 27,
+    "miss_pct": 93.1,
+    "examples": [
+     "우리 고양이는 크리스마스에 다른 계획이 있었다 😂",
+     "불가능해.. #로블록스 #로블록스애니메이션"
+    ]
+   },
+   {
+    "ip": "Garena Free Fire",
+    "title_hits": 16,
+    "missed_candidates": 26,
+    "miss_pct": 61.9,
+    "examples": [
+     "POV: 넌 도둑인데 눈이 나쁨",
+     "축구하는데 공을 안 쓸 줄 누가 알았겠냐 🗿"
+    ]
+   },
+   {
+    "ip": "League of Legends",
+    "title_hits": 43,
+    "missed_candidates": 23,
+    "miss_pct": 34.8,
+    "examples": [
+     "언젠가 GTA6에서 잊지 못할 모험을 하는 날을 꿈꾼다",
+     "마인크래프트에서 현실판 소닉 가족에게 입양됐다!"
+    ]
+   },
+   {
+    "ip": "주술회전",
+    "title_hits": 12,
+    "missed_candidates": 21,
+    "miss_pct": 63.6,
+    "examples": [
+     "이 리믹스에 포메이션 B를 얹으면",
+     "00:00 오늘은 그분의 날❤️ 12월 7일 — 고죠 사토루 생일!"
+    ]
+   },
+   {
+    "ip": "Fortnite",
+    "title_hits": 23,
+    "missed_candidates": 14,
+    "miss_pct": 37.8,
+    "examples": [
+     "이렇게 해적 토큰을 잃다니 😭💀",
+     "전형적인 게이머가 해적 토큰을 얻었다, 일어나 형!!"
+    ]
+   },
+   {
+    "ip": "원피스",
+    "title_hits": 8,
+    "missed_candidates": 11,
+    "miss_pct": 57.9,
+    "examples": [
+     "엄지 댄스 챌린지! 11편",
+     "감히 내 머리를 만져? 애니 세계관 전체가 반응한다!"
+    ]
+   },
+   {
+    "ip": "Spider-Man",
+    "title_hits": 32,
+    "missed_candidates": 10,
+    "miss_pct": 23.8,
+    "examples": [
+     "어벤져스 둠스데이: 토비 맥과이어 vs 엑스맨, 15분 신규 영상!",
+     "기차 타야 하지 않나 – 옥타비우스 박사. 신용카드 하나 더 간다! 이제"
+    ]
+   },
+   {
+    "ip": "LEGO",
+    "title_hits": 5,
+    "missed_candidates": 10,
+    "miss_pct": 66.7,
+    "examples": [
+     "오리지널 닌자고 가족사진 – 보면 눈물 나요",
+     "펜 버그캣의 반격 - 버그캣 카푸"
+    ]
+   },
+   {
+    "ip": "Five Nights at Freddy's",
+    "title_hits": 8,
+    "missed_candidates": 9,
+    "miss_pct": 52.9,
+    "examples": [
+     "코스프레 대회 특징",
+     "포트나이트에서 대체 무슨 일이 벌어지고 있는 거야"
+    ]
+   },
+   {
+    "ip": "GTA 6 / GTA",
+    "title_hits": 91,
+    "missed_candidates": 8,
+    "miss_pct": 8.1,
+    "examples": [
+     "처음으로 팬케이크 뒤집기… 내 실력 10점 만점에 몇 점?",
+     "내 폰에 뭔가 떴어요 :"
+    ]
+   },
+   {
+    "ip": "나루토",
+    "title_hits": 12,
+    "missed_candidates": 7,
+    "miss_pct": 36.8,
+    "examples": [
+     "금발 캐릭터를 흑발로 만들어 본다면?",
+     "감히 내 머리를 만져? 애니 세계관 전체가 반응한다!"
+    ]
+   },
+   {
+    "ip": "Star Wars",
+    "title_hits": 3,
+    "missed_candidates": 6,
+    "miss_pct": 66.7,
+    "examples": [
+     "knights of the Old Republic 리메이크 | 발표 트레",
+     "아담 놀소나레의 OC 코스프레"
+    ]
+   },
+   {
+    "ip": "Brawl Stars",
+    "title_hits": 4,
+    "missed_candidates": 5,
+    "miss_pct": 55.6,
+    "examples": [
+     "엘 프리모가 부수고 싶대! (기프트 숍 TV)",
+     "브롤 토크: 새 브롤러 3명!"
+    ]
+   },
+   {
+    "ip": "귀멸의 칼날",
+    "title_hits": 8,
+    "missed_candidates": 5,
+    "miss_pct": 38.5,
+    "examples": [
+     "감히 내 머리를 만져? 애니 세계관 전체가 반응한다!",
+     "도넛 대 도넛 메이커 😭🙏"
+    ]
+   },
+   {
+    "ip": "KPop Demon Hunters",
+    "title_hits": 12,
+    "missed_candidates": 4,
+    "miss_pct": 25.0,
+    "examples": [
+     "루미가 신의 반지를 찾았다",
+     "루미가 루나파크에서 숨바꼭질을 한다"
+    ]
+   },
+   {
+    "ip": "Arknights",
+    "title_hits": 2,
+    "missed_candidates": 3,
+    "miss_pct": 60.0,
+    "examples": [
+     "안녕하세요! 드디어 제 숍을 다시 열어요. 프로필 링크 확인해 주세요",
+     "아트 커미션 받을 때 특징 🌮"
+    ]
+   },
+   {
+    "ip": "Harry Potter",
+    "title_hits": 8,
+    "missed_candidates": 3,
+    "miss_pct": 27.3,
+    "examples": [
+     "임씨 간택 3부 몰아보기 6+3 TS 말포이 애니메이션",
+     "호그와트에 간 레젭 이베딕 - 불의 잔 부서짐, 수정구 점, 디멘터 놀래"
+    ]
+   },
+   {
+    "ip": "Honkai: Star Rail",
+    "title_hits": 7,
+    "missed_candidates": 3,
+    "miss_pct": 30.0,
+    "examples": [
+     "'이름 없는 우주 판타지' | 반딧불이 • 애프터플레어",
+     "'이름 없는 우주 판타지' | 개척자: 피날리티"
+    ]
+   }
+  ]
+ },
+ "ext": {
+  "source": "letsplayindex",
+  "date": "2026-12-21",
+  "rows": [
+   {
+    "ip": "Roblox",
+    "ext_name": "Roblox",
+    "ext_videos_7d": 1468,
+    "ext_views_7d": 41827801,
+    "our_n": 138,
+    "coverage": 0.094
+   },
+   {
+    "ip": "Garena Free Fire",
+    "ext_name": "Garena Free Fire",
+    "ext_videos_7d": 2831,
+    "ext_views_7d": 35429716,
+    "our_n": 23,
+    "coverage": 0.008
+   },
+   {
+    "ip": "Minecraft",
+    "ext_name": "Minecraft",
+    "ext_videos_7d": 669,
+    "ext_views_7d": 25822280,
+    "our_n": 121,
+    "coverage": 0.181
+   },
+   {
+    "ip": "Mobile Legends: Bang Bang",
+    "ext_name": "Mobile Legends: Bang Bang",
+    "ext_videos_7d": 1036,
+    "ext_views_7d": 15275707,
+    "our_n": 29,
+    "coverage": 0.028
+   },
+   {
+    "ip": "GTA 6 / GTA",
+    "ext_name": "Grand Theft Auto VI + Grand Theft Auto V",
+    "ext_videos_7d": 1510,
+    "ext_views_7d": 15389418,
+    "our_n": 35,
+    "coverage": 0.023
+   },
+   {
+    "ip": "Fortnite",
+    "ext_name": "Fortnite",
+    "ext_videos_7d": 437,
+    "ext_views_7d": 7779547,
+    "our_n": 21,
+    "coverage": 0.048
+   },
+   {
+    "ip": "BeamNG.drive",
+    "ext_name": "BeamNG.drive",
+    "ext_videos_7d": 102,
+    "ext_views_7d": 7673669,
+    "our_n": 0,
+    "coverage": 0.0
+   },
+   {
+    "ip": "Genshin Impact",
+    "ext_name": "Genshin Impact",
+    "ext_videos_7d": 279,
+    "ext_views_7d": 6286141,
+    "our_n": 5,
+    "coverage": 0.018
+   },
+   {
+    "ip": "Red Dead Redemption 2",
+    "ext_name": "Red Dead Redemption 2",
+    "ext_videos_7d": 46,
+    "ext_views_7d": 3072225,
+    "our_n": 0,
+    "coverage": 0.0
+   },
+   {
+    "ip": "Overwatch 2",
+    "ext_name": "Overwatch 2",
+    "ext_videos_7d": 79,
+    "ext_views_7d": 2843783,
+    "our_n": 0,
+    "coverage": 0.0
+   },
+   {
+    "ip": "The Elder Scrolls Online",
+    "ext_name": "The Elder Scrolls Online",
+    "ext_videos_7d": 89,
+    "ext_views_7d": 2801142,
+    "our_n": 0,
+    "coverage": 0.0
+   },
+   {
+    "ip": "League of Legends",
+    "ext_name": "League of Legends",
+    "ext_videos_7d": 233,
+    "ext_views_7d": 2539741,
+    "our_n": 10,
+    "coverage": 0.043
+   },
+   {
+    "ip": "Honkai: Star Rail",
+    "ext_name": "Honkai: Star Rail",
+    "ext_videos_7d": 71,
+    "ext_views_7d": 2443294,
+    "our_n": 5,
+    "coverage": 0.07
+   },
+   {
+    "ip": "Brawl Stars",
+    "ext_name": "Brawl Stars",
+    "ext_videos_7d": 45,
+    "ext_views_7d": 2079847,
+    "our_n": 10,
+    "coverage": 0.222
+   },
+   {
+    "ip": "VALORANT",
+    "ext_name": "Valorant",
+    "ext_videos_7d": 253,
+    "ext_views_7d": 2039985,
+    "our_n": 0,
+    "coverage": 0.0
+   },
+   {
+    "ip": "eFootball",
+    "ext_name": "eFootball 2024",
+    "ext_videos_7d": 56,
+    "ext_views_7d": 1737201,
+    "our_n": 0,
+    "coverage": 0.0
+   },
+   {
+    "ip": "Marvel Rivals",
+    "ext_name": "Marvel Rivals",
+    "ext_videos_7d": 68,
+    "ext_views_7d": 1601399,
+    "our_n": 1,
+    "coverage": 0.015
+   },
+   {
+    "ip": "Undertale",
+    "ext_name": "Undertale",
+    "ext_videos_7d": 30,
+    "ext_views_7d": 1527121,
+    "our_n": 0,
+    "coverage": 0.0
+   }
+  ]
+ }
+}

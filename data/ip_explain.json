@@ -1,0 +1,1292 @@
+{
+ "source": "ip_explain",
+ "label": "유행 IP AI 분석",
+ "updated_at": "2026-12-21T18:32:09+09:00",
+ "period": "7",
+ "reuse_days": 7,
+ "youtube_api_units": 0,
+ "items": {
+  "약사의 혼잣말": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.369,
+   "tags": [
+    {
+     "tag": "#theapothecarydiaries",
+     "where": "TikTok 영국",
+     "rank": 6,
+     "views": 6873662
+    }
+   ],
+   "videos": [],
+   "seen_in": [
+    "AniList 방영 중 트렌딩 2위",
+    "Netflix 주간 Top 10 JP 6위"
+   ],
+   "why": "3기가 2026-10-02에 Crunchyroll에서 시작해 방영 중입니다. 2026년 10월과 2027년 4월로 나눠 방영될 예정이고, 후반부 날짜는 아직 잠정입니다.",
+   "when": "2026-10-02",
+   "where": "영국 TikTok 6위, AniList 방영 중 트렌딩 3위, 일본 Netflix 주간 Top 10 6위에 올라 있습니다.",
+   "sources": [
+    "https://finalweapon.net/2026/12/04/the-apothecary-diaries-season-3-release-dates-schedule-episodes-crunchyroll/",
+    "https://hypebeast.com/2025/10/the-apothecary-diaries-season-3-anime-renewal-original-film-2026-release-info"
+   ],
+   "confidence": "high",
+   "at": "2026-12-14",
+   "rank_at": 3,
+   "tries": 2
+  },
+  "Elf on the Shelf": {
+   "cat": "캐릭터·완구",
+   "rank": null,
+   "score": 0.493,
+   "tags": [
+    {
+     "tag": "#elfontheshelf",
+     "where": "TikTok 영국",
+     "rank": 8,
+     "views": 92498772
+    },
+    {
+     "tag": "#elfontheshelfideas",
+     "where": "TikTok 영국",
+     "rank": 9,
+     "views": 67671149
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "연말 크리스마스 시즌마다 아이디어 영상이 크게 유행합니다. 2026-12에는 Fortnite 윈터페스트 콜라보 코스메틱도 나왔습니다. 올해만의 특별한 계기는 따로 찾지 못했습니다.",
+   "when": "2026-12",
+   "where": "영국 TikTok 8·9위에 #elfontheshelf와 #elfontheshelfideas가 올라 있습니다.",
+   "sources": [
+    "https://esports.gg/guides/fortnite/when-is-fortnite-winterfest-2026/",
+    "https://malaysia.news.yahoo.com/13-elf-shelf-ideas-wreak-082818238.html"
+   ],
+   "confidence": "low",
+   "at": "2026-12-14",
+   "rank_at": 2,
+   "tries": 2
+  },
+  "하이큐!!": {
+   "cat": "애니·만화",
+   "rank": 6,
+   "score": 0.159,
+   "tags": [
+    {
+     "tag": "#haikyuu",
+     "where": "TikTok 일본",
+     "rank": 9,
+     "views": 21844485
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-15에 극장판 2편 『하이큐!! VS 작은 거인』의 새 티저 비주얼이 공개됐습니다. 2026-12-20 점프 페스타 2027 무대에서 추가 정보가 나올 예정이며, 개봉은 2027년입니다.",
+   "when": "2026-12-15",
+   "where": "TikTok 일본 9위(#haikyuu)에 올랐고, 극장판 소식이 일본 중심으로 퍼지고 있습니다.",
+   "sources": [
+    "https://animecorner.me/haikyu-movie-2-reveals-new-teaser-visual-featuring-karasuno-and-kamomedai-ahead-of-jump-festa-2027/",
+    "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/970399/haikyu-vs-the-little-giant-haikyuu-the-place-where-monsters-go-to-be-released-in-2027/story/"
+   ],
+   "confidence": "high",
+   "at": "2026-12-17",
+   "rank_at": 8,
+   "tries": 2
+  },
+  "Dragon Quest": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.812,
+   "tags": [
+    {
+     "tag": "#ドラクエ",
+     "where": "TikTok 일본 게임",
+     "rank": 4,
+     "views": 5501494
+    }
+   ],
+   "videos": [
+    {
+     "title": "加藤純一のドラゴンクエストモンスターズ4 ダイジェスト【2026/12/05】",
+     "url": "https://www.youtube.com/watch?v=rHRRbXOst0Y",
+     "views": 180822,
+     "channel": "加藤純一ロードショー",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-08",
+     "thumb": "https://i.ytimg.com/vi/rHRRbXOst0Y/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "새 게임 「드래곤 퀘스트 몬스터즈 4」가 2026-12-03 발매됐어요(Steam판은 2026-12-04). 2026-11-10에는 모바일 신작도 발표됐어요.",
+   "when": "2026-12-03",
+   "where": "일본 TikTok 게임 분야(#ドラクエ)에서 새 게임 플레이 영상과 반응 영상이 뜨고 있어요.",
+   "sources": [
+    "https://www.dragonquest.jp/news/detail/4247/",
+    "https://www.famitsu.com/article/202612/95794"
+   ],
+   "confidence": "high",
+   "at": "2026-12-07",
+   "rank_at": 4,
+   "tries": 1
+  },
+  "Delta Force": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.75,
+   "tags": [
+    {
+     "tag": "#deltaforce",
+     "where": "TikTok 미국 게임",
+     "rank": 5,
+     "views": 11479576
+    }
+   ],
+   "videos": [],
+   "seen_in": [
+    "Steam 최다 플레이 33위"
+   ],
+   "why": "시즌 12 「Aurora」가 2026-11-10 시작됐어요. 2026-11-27부터 12-31까지 메탈기어 솔리드 Delta 콜라보도 열려요. 2026-12-11 겨울 이벤트도 시작한다고 해요.",
+   "when": "2026-11-10",
+   "where": "미국 TikTok 게임 분야(#deltaforce)에서 뜨고, Steam 최다 플레이 순위에도 올라 있어요.",
+   "sources": [
+    "https://steamcommunity.com/games/2507950/announcements/detail/676261964507253471",
+    "https://timesaver.gg/blog/delta-force-events",
+    "https://timesaver.gg/blog/delta-force-season-aurora-release-date-martelo"
+   ],
+   "confidence": "high",
+   "at": "2026-12-07",
+   "rank_at": 5,
+   "tries": 1
+  },
+  "SPY×FAMILY": {
+   "cat": "애니·만화",
+   "rank": 10,
+   "score": 0.045,
+   "tags": [
+    {
+     "tag": "#spyxfamily",
+     "where": "TikTok 일본",
+     "rank": 10,
+     "views": 9064870
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-11-08 스페셜 이벤트에서 TV 애니메이션 Season 4(2027년 방송)와 극장판 2탄(2027년 개봉)이 발표돼 화제입니다. 티저 비주얼도 함께 공개됐고, 구체적인 방송·개봉일은 확인하지 못했습니다.",
+   "when": "2026-11-08",
+   "where": "순위 자료상 일본 TikTok 10위(#spyxfamily)입니다. 발표가 일본 애니메이션 제작 소식이라 일본 중심으로 뜨는 것으로 보이지만, 다른 나라의 반응은 확인하지 못했습니다.",
+   "sources": [
+    "https://realsound.jp/movie/2026/11/post-2578497.html",
+    "https://animeanime.jp/article/2026/11/09/104604.html",
+    "https://eiga.com/news/20261113/19"
+   ],
+   "confidence": "high",
+   "at": "2026-12-15",
+   "rank_at": 6,
+   "tries": 2
+  },
+  "eFootball": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.688,
+   "tags": [
+    {
+     "tag": "#イーフットボール",
+     "where": "TikTok 일본 게임",
+     "rank": 6,
+     "views": 14986146
+    }
+   ],
+   "videos": [],
+   "seen_in": [
+    "Steam 최다 플레이 52위"
+   ],
+   "why": "2026-12-03에 v6.2.0 대형 업데이트가 나왔어요. Unreal Engine 5.7로 그래픽이 좋아졌고, 친구 초대 캠페인 'Play On, All Together'도 함께 시작됐어요.",
+   "when": "2026-12-03",
+   "where": "일본 TikTok 게임 순위(#イーフットボール 6위)와 Steam 최다 플레이 52위에 오르는 등 일본과 PC 유저 사이에서 반응이 커요.",
+   "sources": [
+    "https://www.konami.com/efootball/en/topic/news/list",
+    "https://soccergaming.com/efootball-v6-2-0-update-confirmed-to-bring-graphics-upgrades/",
+    "https://en.wikipedia.org/wiki/EFootball"
+   ],
+   "confidence": "high",
+   "at": "2026-12-07",
+   "rank_at": 7,
+   "tries": 1
+  },
+  "나 혼자만 레벨업": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.048,
+   "tags": [
+    {
+     "tag": "#sungjinwoo",
+     "where": "TikTok 영국",
+     "rank": 23,
+     "views": 10032145
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "애니 3기는 공식 발표가 아직 없어요. 다만 극장판 'Beyond the System'이 2026-07-03에 발표됐고, 게임 'ARISE'에 2026-11 신규 업데이트가 나와 성진우 관련 콘텐츠가 계속 소비되는 것으로 보여요. 이번에 뜬 직접적인 계기는 확인하지 못했어요.",
+   "when": "2026-11",
+   "where": "미국 TikTok 게임 순위에서 #sungjinwoo 해시태그가 7위에 올라 있어요.",
+   "sources": [
+    "https://gamerant.com/solo-leveling-season-3-release-update/",
+    "https://finalweapon.net/2026/11/19/solo-leveling-arise-update-adds-ssr-hunter-thalia-de-rossi/",
+    "https://otakuapex.com/status/solo-leveling-season-3/"
+   ],
+   "confidence": "low",
+   "at": "2026-12-07",
+   "rank_at": 8,
+   "tries": 1
+  },
+  "도쿄 리벤저스": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.5,
+   "tags": [
+    {
+     "tag": "#mikey",
+     "where": "TikTok 미국 게임",
+     "rank": 9,
+     "views": 20334862
+    }
+   ],
+   "videos": [],
+   "seen_in": [
+    "AniList 방영 중 트렌딩 24위"
+   ],
+   "why": "마지막 장인 애니 4기 '삼천전편(War of the Three Titans Arc)'이 2026-10에 일본에서 방영을 시작해 지금 방영 중이에요. 그래서 인기 캐릭터 '마이키' 관련 영상이 다시 늘고 있어요.",
+   "when": "2026-10",
+   "where": "미국 TikTok 게임 순위(#mikey 9위)와 AniList 방영 중 트렌딩 23위에 올랐고, 해외에서는 Disney+로 볼 수 있어요.",
+   "sources": [
+    "https://hypebeast.com/2026/3/tokyo-revengers-war-of-the-three-titans-arc-season-4-official-trailer-release-info",
+    "https://www.betaseries.com/en/article/91088-tokyo-revengers-season-4-premieres-october-3-2026-why-now-is-the-perfect-time-to-catch-up",
+    "https://essential-japan.com/news/new-trailer-confirms-tokyo-revengers-war-of-the-three-titans-arc-premieres-october-2026/"
+   ],
+   "confidence": "high",
+   "at": "2026-12-07",
+   "rank_at": 9,
+   "tries": 1
+  },
+  "Sky: Children of the Light": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.5,
+   "tags": [
+    {
+     "tag": "#skychildrenofthelight",
+     "where": "TikTok 일본 게임",
+     "rank": 9,
+     "views": 4099647
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-10-16에 시작한 '진주의 시즌(Season of Pearl)'이 2026-12-31까지 이어지고 있어요. 여기에 패션 이벤트 Days of Style(11-27~12-10)과 Radiance 이벤트(12-04~12-17)가 연달아 열려 유저 활동이 많아졌어요.",
+   "when": "2026-12-04",
+   "where": "일본 TikTok 게임 순위(#skychildrenofthelight 9위)에서 뜨고 있으며, 모바일·Steam·Switch 유저가 함께 즐기는 게임이에요.",
+   "sources": [
+    "https://store.steampowered.com/news/app/2325290/view/683018270553408196?snr=1_5_9_",
+    "https://sky-children-of-the-light.fandom.com/wiki/Season_of_Pearl",
+    "https://www.mmorpg.com/news/this-month-sky-children-of-the-light-continues-sea-adventures-adds-bonuses-and-brings-back-days-of-style-2000139296"
+   ],
+   "confidence": "high",
+   "at": "2026-12-07",
+   "rank_at": 10,
+   "tries": 1
+  },
+  "BIGBANG": {
+   "cat": "음악",
+   "rank": null,
+   "score": 0.055,
+   "tags": [
+    {
+     "tag": "#bigbang",
+     "where": "TikTok 일본",
+     "rank": 9,
+     "views": 46510376
+    }
+   ],
+   "videos": [
+    {
+     "title": "BIGBANG - ‘기립 (GiiiRIP)’ PERFORMANCE VIDEO",
+     "url": "https://www.youtube.com/watch?v=EWLIVoDJ26s",
+     "views": 1831759,
+     "channel": "BIGBANG",
+     "region": "KR",
+     "source": "youtube_video",
+     "date": "2026-12-07",
+     "thumb": "https://i.ytimg.com/vi/EWLIVoDJ26s/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "20주년 월드투어 중에 신곡 '기립 (GiiiRIP)'을 냈고, 2026-12-04에는 교세라돔 오사카에서 찍은 퍼포먼스 영상을 공개해 다시 화제가 됐어요. 화면에 번쩍이는 '起立(기립)' 글자가 영상의 대표 장면이에요.",
+   "when": "2026-12-04",
+   "where": "일본 TikTok 엔터 부문 10위에 올라 있어요. 오사카 공연 영상이 계기라서 일본 팬들 사이에서 특히 반응이 커요.",
+   "sources": [
+    "https://newsen.com/news_view.php?uid=202612050923566310",
+    "https://en.koreadaily.com/bigbang-giiirip-performance-video/",
+    "https://namu.wiki/w/%EA%B8%B0%EB%A6%BD%20(GiiiRIP)"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 11,
+   "tries": 1
+  },
+  "Marvel Rivals": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.301,
+   "tags": [
+    {
+     "tag": "#marvelrivals",
+     "where": "TikTok 영국",
+     "rank": 3,
+     "views": 26497377
+    }
+   ],
+   "videos": [
+    {
+     "title": "Lord of Darkness | Character Reveal Trailer | Marvel Rivals",
+     "url": "https://www.youtube.com/watch?v=qYObbMEqybE",
+     "views": 851210,
+     "channel": "Marvel Rivals",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-09",
+     "thumb": "https://i.ytimg.com/vi/qYObbMEqybE/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [
+    "Steam 최다 플레이 16위"
+   ],
+   "why": "2026-12-04에 과거 의상과 이벤트를 다시 여는 '페스티브 스로우백' 이벤트가 시작됐어요. 2026-12-11에는 새 영웅 드라큘라가 나오는 시즌 11.5가 열릴 예정이라 기대가 커요.",
+   "when": "2026-12-11",
+   "where": "영국 TikTok 1위이고 Steam 최다 플레이 15위예요. 서양권 PC 게이머 사이에서 특히 뜨거워요.",
+   "sources": [
+    "https://marvelrivals.gg/festive-throwback-event/",
+    "https://insider-gaming.com/marvel-rivals-season-11-5-release-date-start-times-new-hero/",
+    "https://timesaver.gg/blog/marvel-rivals-season-11-5-release-date-dracula"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 12,
+   "tries": 1
+  },
+  "주술회전": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.438,
+   "tags": [
+    {
+     "tag": "#itadori",
+     "where": "TikTok 미국 게임",
+     "rank": 10,
+     "views": 23161508
+    }
+   ],
+   "videos": [
+    {
+     "title": "SSR[最悪の呪詛師]夏油傑 スキル紹介【呪術廻戦 ファントムパレード】",
+     "url": "https://www.youtube.com/watch?v=2x3DCd6IXmk",
+     "views": 167871,
+     "channel": "『呪術廻戦 ファントムパレード』公式チャンネル＜ファンパレ＞",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-07",
+     "thumb": "https://i.ytimg.com/vi/2x3DCd6IXmk/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "모바일 게임 '주술회전 팬텀 퍼레이드'가 3주년을 맞아, 2026-12-08부터 한정 SSR '[최악의 주저사] 게토 스구루' 뽑기를 시작했어요(2027-01-11까지).",
+   "when": "2026-12-08",
+   "where": "미국 TikTok 게임 부문 10위(#itadori)에 올라 있어요. 게임 소식은 일본 공식 X와 일본 공략 사이트가 중심이에요.",
+   "sources": [
+    "https://x.com/jujutsuphanpara/status/2129820896210898949",
+    "https://game8.jp/jujutsuphanpara/843038"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 13,
+   "tries": 1
+  },
+  "헌터×헌터": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.016,
+   "tags": [
+    {
+     "tag": "#gon",
+     "where": "TikTok 영국",
+     "rank": 29,
+     "views": 10006200
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "작가 토가시가 2026-10-26에 430화 원고를 끝냈다고 알려서 연재 재개 기대가 커졌어요. 다만 정확한 재개 날짜는 확인되지 않았어요.",
+   "when": "2026-10",
+   "where": "미국 TikTok 게임 부문 11위(#gon)예요. 뜨는 이유는 연재 재개 기대와 관련 게임 소식으로 보이지만 확실하지 않아요.",
+   "sources": [
+    "https://gamerant.com/hunter-x-hunter-togashi-sequel-update/",
+    "https://gamerant.com/hunter-x-hunter-manga-comeback/"
+   ],
+   "confidence": "low",
+   "at": "2026-12-08",
+   "rank_at": 14,
+   "tries": 1
+  },
+  "VALORANT": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.375,
+   "tags": [
+    {
+     "tag": "#valorant女子",
+     "where": "TikTok 일본 게임",
+     "rank": 11,
+     "views": 970300
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-01에 올해 마지막 패치 13.11이 나왔고, 2026-12-12부터 상위 랭크는 TPM·보안 부팅을 켜야 해요. 다만 #valorant女子 태그가 뜬 직접적인 이유는 찾지 못했어요.",
+   "when": "2026-12-01",
+   "where": "일본 TikTok 게임 부문 11위(#valorant女子)예요. 일본 여성 게이머들의 플레이·듀오 영상이 중심인 것으로 보여요.",
+   "sources": [
+    "https://www.valorant4jp.com/2026/12/13111212tpm.html",
+    "https://fistbump-news.jp/article/2026/10/27/3095.html"
+   ],
+   "confidence": "low",
+   "at": "2026-12-08",
+   "rank_at": 15,
+   "tries": 1
+  },
+  "귀멸의 칼날": {
+   "cat": "애니·만화",
+   "rank": 2,
+   "score": 0.523,
+   "tags": [
+    {
+     "tag": "#zenitsu",
+     "where": "TikTok 일본",
+     "rank": 4,
+     "views": 7258182
+    },
+    {
+     "tag": "#demonslayer",
+     "where": "TikTok 일본",
+     "rank": 5,
+     "views": 21501845
+    }
+   ],
+   "videos": [
+    {
+     "title": "O \"NOVO DEMON SLAYER\" TEM 2 PROBLEMAS!",
+     "url": "https://www.youtube.com/watch?v=wTEmWtEPhgw",
+     "views": 76999,
+     "channel": "Intoxi Anime",
+     "region": "BR",
+     "source": "youtube_video",
+     "date": "2026-12-21",
+     "thumb": "https://i.ytimg.com/vi/wTEmWtEPhgw/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "극장판 무한성편 제2장이 2026년에는 나오지 않고 빨리 나와도 2027년이라는 소식이 전해졌습니다. 이 소식과 기존 극장판 열기가 겹쳐 화제가 된 것으로 보입니다. 다만 영상 제목(\"NOVO DEMON SLAYER\")과 순위 태그(#zenitsu, #demonslayer)가 이 소식 때문인지는 확인하지 못했습니다.",
+   "when": "",
+   "where": "TikTok 일본의 #zenitsu(4위), #demonslayer(5위) 해시태그에서 뜨고 있습니다. 관련 영상 제목은 포르투갈어(브라질)입니다.",
+   "sources": [
+    "https://www.gamesradar.com/entertainment/anime-movies/demon-slayer-infinity-castle-2-confirmed-to-skip-2026-to-the-surprise-of-no-one/",
+    "https://respawn.outlookindia.com/pop-culture/pop-culture-news/demon-slayer-infinity-castle-part-2-delayed-2027"
+   ],
+   "confidence": "low",
+   "at": "2026-12-21",
+   "rank_at": 2,
+   "tries": 3
+  },
+  "Azur Lane": {
+   "cat": "게임",
+   "rank": 5,
+   "score": 0.182,
+   "tags": [
+    {
+     "tag": "#azurlane",
+     "where": "TikTok 영국",
+     "rank": 6,
+     "views": 9513445
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-10에 시작된 '콜 투 암즈: 블랙 선' 사전 이벤트가 2단계(2026-12-16~2027-01-13)로 이어지고 있습니다. 다만 이 내용은 비공식 단일 출처라 공식 확인은 못 했습니다.",
+   "when": "2026-12-10",
+   "where": "TikTok 영국 6위(#azurlane)에 올랐습니다. 영국에서 뜨는 구체적 이유는 검색으로 확인하지 못했습니다.",
+   "sources": [
+    "https://www.theclick.gg/azur-lane-call-to-arms-black-sun/"
+   ],
+   "confidence": "low",
+   "at": "2026-12-17",
+   "rank_at": 6,
+   "tries": 2
+  },
+  "The Hunger Games": {
+   "cat": "영화·드라마",
+   "rank": null,
+   "score": 0.345,
+   "tags": [
+    {
+     "tag": "#hungergames",
+     "where": "TikTok 일본",
+     "rank": 4,
+     "views": 3879695
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "젊은 헤이미치가 주인공인 프리퀄 영화 'Sunrise on the Reaping'이 2026-10-28 런던 시사회를 거쳐 2026-11-20 미국에서 개봉했어요. 디지털 공개는 2026-12-29라는 자료가 하나 있지만 다른 곳에서는 확인되지 않았어요.",
+   "when": "2026-11-20",
+   "where": "일본 TikTok에서 #hungergames가 4위예요. 미국 개봉 소식이 퍼진 영향으로 보이지만, 일본 개봉일은 확인하지 못했어요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
+    "https://www.imdb.com/title/tt32558705/",
+    "https://www.movieinsider.com/m22978/the-hunger-games-sunrise-on-the-reaping"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 18,
+   "tries": 1
+  },
+  "Honor of Kings": {
+   "cat": "게임",
+   "rank": 7,
+   "score": 0.091,
+   "tags": [
+    {
+     "tag": "#hok",
+     "where": "TikTok 영국",
+     "rank": 8,
+     "views": 10345388
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-16에 신규 영웅 치차(Chicha)가 나오는 '유대(Bonds)' 업데이트가 예정돼 있고, 2026-12-18에는 오봉(Five Peaks) 스킨이 출시된다고 합니다. 12월에는 국제 대회 KIC2026도 예정돼 있습니다. 다만 일부 날짜는 비공식 출처나 오류 가능성이 있는 자료에 근거합니다.",
+   "when": "2026-12-16",
+   "where": "TikTok 영국 8위(#hok)에 올랐습니다. 영국에서 뜨는 구체적 이유는 확인하지 못했습니다.",
+   "sources": [
+    "https://press.levelinfinite.com/CELEBRATE-TEAM-SPIRIT-WITH-THE-HONOR-OF-KINGS-BONDS-UPDATE-AND-EXPLORE",
+    "https://buffget.com/news/honor-of-kings-december-2026-skin-calendar-arke-phantom-reborn-time-vault-tokens-cost"
+   ],
+   "confidence": "low",
+   "at": "2026-12-17",
+   "rank_at": 7,
+   "tries": 2
+  },
+  "League of Legends: Wild Rift": {
+   "cat": "게임",
+   "rank": 11,
+   "score": 0.045,
+   "tags": [
+    {
+     "tag": "#wildrift",
+     "where": "TikTok 영국",
+     "rank": 10,
+     "views": 9515453
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12 시점의 와일드 리프트 패치나 이벤트는 찾지 못했습니다. 확인된 최신 패치는 7.2(2026-07 시즌 S22 시작)뿐이라 지금 뜨는 이유는 불명확합니다.",
+   "when": "",
+   "where": "TikTok 영국 10위(#wildrift)에 올랐습니다. 그 외 지역이나 플랫폼 정보는 확인하지 못했습니다.",
+   "sources": [
+    "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2"
+   ],
+   "confidence": "low",
+   "at": "2026-12-17",
+   "rank_at": 10,
+   "tries": 2
+  },
+  "NIKKE": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.199,
+   "tags": [
+    {
+     "tag": "#nikkegoddessofvictory",
+     "where": "TikTok 영국",
+     "rank": 12,
+     "views": 8906095
+    },
+    {
+     "tag": "#nikke",
+     "where": "TikTok 영국",
+     "rank": 15,
+     "views": 9049864
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-03에 크리스마스 겨울 업데이트가 나왔어. 한정 SSR 2종(Bready: Santa Stollen, Quiry: Blind Rudolph)과 크리스마스 스토리 이벤트가 추가돼서 화제가 됐어.",
+   "when": "2026-12-03",
+   "where": "순위 자료 기준으로 영국 TikTok에서 #nikkegoddessofvictory(8위)와 #nikke(15위) 해시태그가 함께 뜨고 있어.",
+   "sources": [
+    "https://gamingonphone.com/news/goddess-of-victory-nikke-a-c-p-u-ho-ho-hold-it-update-arrives-with-two-new-ssrs-christmas-events-and-more/",
+    "https://gaming-age.com/2026/12/celebrate-christmas-with-goddess-of-victory-nikke-with-its-latest-update-available-now/",
+    "https://www.animonlifeofficial.com/animon-hub/nikke-christmas-2026-bready-santa-stollen-quiry-blind-rudolph"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 21,
+   "tries": 1
+  },
+  "블루 록": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.25,
+   "tags": [
+    {
+     "tag": "#bachira",
+     "where": "TikTok 미국 게임",
+     "rank": 13,
+     "views": 18197587
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "바치라와 직접 관련된 12월 소식은 확인하지 못했어. 팬 위키에 따르면 원작 370화가 2026-12-02에 나왔고, 로블록스 블루 록 게임(Blue Lock Rivals 등)의 12월 코드 글도 이어지고 있어. 게임 카테고리에 잡힌 걸 보면 로블록스 게임 영향일 수 있지만 추정이야.",
+   "when": "2026-12",
+   "where": "순위 자료 기준으로 미국 TikTok 게임 카테고리에서 #bachira가 13위야.",
+   "sources": [
+    "https://bluelock.fandom.com/wiki/Blue_Lock_Wiki",
+    "https://beebom.com/blue-lock-rivals-codes/",
+    "https://www.pockettactics.com/start-your-blue-lock-career-codes"
+   ],
+   "confidence": "low",
+   "at": "2026-12-08",
+   "rank_at": 22,
+   "tries": 1
+  },
+  "Blue Archive": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.113,
+   "tags": [
+    {
+     "tag": "#bluearchive",
+     "where": "TikTok 영국",
+     "rank": 11,
+     "views": 9260823
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-08 업데이트로 메인 스토리 2부 새 챕터가 열렸어. 새 학생 코코로·코토네가 나오는 이벤트 'DIVE into OCEAN!'도 시작됐어(픽업은 12-22까지). 2026-12-11부터는 선샤인 수족관 콜라보도 열려.",
+   "when": "2026-12-08",
+   "where": "순위 자료 기준으로 영국 TikTok에서 #bluearchive가 7위야.",
+   "sources": [
+    "https://forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3596101",
+    "https://www.invenglobal.com/articles/29700/blue-archive-updates-main-story-part-2",
+    "https://www.prydwen.gg/other-games/blue-archive/banners"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 23,
+   "tries": 1
+  },
+  "Spider-Man": {
+   "cat": "영화·드라마",
+   "rank": null,
+   "score": 0.188,
+   "tags": [
+    {
+     "tag": "#spiderman2",
+     "where": "TikTok 미국 게임",
+     "rank": 14,
+     "views": 12392105
+    }
+   ],
+   "videos": [
+    {
+     "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+     "url": "https://www.youtube.com/watch?v=jvnKh_znwuE",
+     "views": 9825468,
+     "channel": "IGN",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-07",
+     "thumb": "https://i.ytimg.com/vi/jvnKh_znwuE/mqdefault.jpg"
+    },
+    {
+     "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+     "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
+     "views": 8411411,
+     "channel": "Sony Pictures Entertainment",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-08",
+     "thumb": "https://i.ytimg.com/vi/pDFKv81BxFU/mqdefault.jpg"
+    },
+    {
+     "title": "Spider-Man: Beyond the Spider-Verse | Official Trailer",
+     "url": "https://www.youtube.com/watch?v=mhqmZsCiAEA",
+     "views": 5154287,
+     "channel": "Marvel Entertainment",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-07",
+     "thumb": "https://i.ytimg.com/vi/mhqmZsCiAEA/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [
+    "Netflix 주간 Top 10 GLOBAL 4위",
+    "Netflix 주간 Top 10 KR 1위"
+   ],
+   "why": "'스파이더맨: 브랜드 뉴 데이'가 2026-11-26~27쯤 약 38개국 넷플릭스에 공개된 뒤 글로벌 영화 순위 3~4위권에 올랐어. 미국에서는 2026-12-04 확장판 재개봉을 했고 2026-12-29에 넷플릭스 공개 예정이야. '비욘드 더 스파이더버스' 예고편 영상도 함께 돌고 있어.",
+   "when": "2026-11-26",
+   "where": "순위 자료 기준으로 넷플릭스 주간 순위 한국 1위·글로벌 4위이고, 미국 TikTok 게임 카테고리에서는 #spiderman2가 14위야.",
+   "sources": [
+    "https://flixpatrol.com/top10/netflix/world/2026-12-02/",
+    "https://particle.news/story/spider-man-brand-new-day-set-for-netflix-us-on-dec-29",
+    "https://discussingfilm.net/2026/12/01/new-on-netflix-december-2026/"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 24,
+   "tries": 1
+  },
+  "Roblox": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.188,
+   "tags": [
+    {
+     "tag": "#ロブロックス実況",
+     "where": "TikTok 일본 게임",
+     "rank": 14,
+     "views": 1899126
+    }
+   ],
+   "videos": [
+    {
+     "title": "While they are out partying🪩 #roblox #inthistown #fyp",
+     "url": "https://www.tiktok.com/@larpniverse/video/7707635922652630285",
+     "views": 103050749,
+     "channel": "larpniverse",
+     "region": "GB",
+     "source": "tiktok_video",
+     "date": "2026-12-07",
+     "thumb": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oMzkfABegBDDpiRAqItONASEgEU3Cm1IAA14iv~tplv-tiktokx-shrink_ep:640:640:q78.jpeg?dr=1346&refresh_token=v3_5cbc906c&x-expires=1796709600&x-signature=HDMBoyrE5WkrzBqpB%2FY%2BzF05%2FTU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=1a816805&idc=no1a&sc=cover&biz_tag=tt_video&s=FEED"
+    },
+    {
+     "title": "このロブロックスの世界では..",
+     "url": "https://www.youtube.com/watch?v=UkQBAVIJV5s",
+     "views": 236933,
+     "channel": "マエスケ",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-07",
+     "thumb": "https://i.ytimg.com/vi/UkQBAVIJV5s/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "12월에 일본에서 특별한 계기는 확인하지 못했어. 2026년 3분기 일본 일일 이용자가 1년 전보다 33% 늘었고, 2026-11-13에 도쿄에서 크리에이터 행사가 열리는 등 일본 인기가 꾸준히 커지고 있어. 그래서 실황 영상이 많아진 걸로 보여.",
+   "when": "2026-11-13",
+   "where": "순위 자료 기준으로 일본 TikTok 게임 카테고리에서 #ロブロックス実況(로블록스 실황)이 14위야.",
+   "sources": [
+    "https://www.moguravr.com/roblox-creator-series-tokyo-2026-report/",
+    "https://asia.nikkei.com/spotlight/global-management-dialogue/global-management-dialogue-2026/roblox-uses-japan-playbook-to-grow-in-asia-pacific-gaming-market",
+    "https://prtimes.jp/main/html/rd/p/000000020.000136913.html"
+   ],
+   "confidence": "low",
+   "at": "2026-12-08",
+   "rank_at": 25,
+   "tries": 1
+  },
+  "나루토": {
+   "cat": "애니·만화",
+   "rank": null,
+   "score": 0.125,
+   "tags": [
+    {
+     "tag": "#narutouzumaki",
+     "where": "TikTok 미국 게임",
+     "rank": 15,
+     "views": 50580040
+    }
+   ],
+   "videos": [
+    {
+     "title": "Dan - Me Vejo Em Você (Jiraya, Minato, Naruto) | Feat. MHRap & Player Tauz",
+     "url": "https://www.youtube.com/watch?v=3arjCT4rxkw",
+     "views": 108721,
+     "channel": "ÉoDan",
+     "region": "BR",
+     "source": "youtube_video",
+     "date": "2026-12-07",
+     "thumb": "https://i.ytimg.com/vi/3arjCT4rxkw/mqdefault.jpg"
+    },
+    {
+     "title": "Basara - Bakayaro, Konoyaro! | Killer Bee (Naruto Shippuden)",
+     "url": "https://www.youtube.com/watch?v=wTHUgnLf4WY",
+     "views": 73771,
+     "channel": "Basara",
+     "region": "BR",
+     "source": "youtube_video",
+     "date": "2026-12-08",
+     "thumb": "https://i.ytimg.com/vi/wTHUgnLf4WY/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "2026-10 뉴욕 코믹콘에서 기시모토 마사시의 새 나루토 만화가 발표됐고, 2026-12-19~20 점프 페스타에서 추가 발표가 예고돼 관심이 커지고 있어. 다만 TikTok 인기 영상은 브라질 랩 같은 팬 콘텐츠라서, 이 발표가 바로 유행의 계기인지는 확인하지 못했어.",
+   "when": "2026-10",
+   "where": "미국 TikTok 게임 순위 15위(#narutouzumaki)에 올라 있고, 브라질 팬 랩 영상도 함께 퍼지고 있어.",
+   "sources": [
+    "https://screenrant.com/new-naruto-manga-masashi-kishimoto/",
+    "https://naruto-official.com/en/news/01_2716"
+   ],
+   "confidence": "low",
+   "at": "2026-12-08",
+   "rank_at": 26,
+   "tries": 1
+  },
+  "Brawl Stars": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.125,
+   "tags": [
+    {
+     "tag": "#ブロスタ好きと繋がりたい",
+     "where": "TikTok 일본 게임",
+     "rank": 15,
+     "views": 1366190
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-03에 겨울 시즌 'Brawlidays'가 시작됐어. 어드벤트 캘린더, 무료 신규 브롤러(Rey 또는 Ruby) 선택, 크리스마스 스킨과 특별 모드가 나와 플레이어가 몰리고 있어.",
+   "when": "2026-12-03",
+   "where": "일본 TikTok 게임 순위 15위(#ブロスタ好きと繋がりたい)로, 일본 플레이어 커뮤니티에서 인기가 많아.",
+   "sources": [
+    "https://timesaver.gg/blog/brawl-stars-season-57-brawlidays",
+    "https://players.com.ua/en/news/brawl-stars-launches-brawlidays-2026-winter-event-with-new-brawlers-and-christmas-skins/"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 27,
+   "tries": 1
+  },
+  "WWE": {
+   "cat": "방송·스포츠",
+   "rank": null,
+   "score": 0.045,
+   "tags": [
+    {
+     "tag": "#bronsonreed",
+     "where": "TikTok 미국",
+     "rank": 9,
+     "views": 54200438
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "WWE 선수 브론슨 리드가 2026-11-27 38세로 세상을 떠났어. 그 뒤 WWE가 Raw에서 추모하지 않은 일과 크라운 주얼 경기에서 입은 부상 보도가 논란이 되고 있어.",
+   "when": "2026-11-27",
+   "where": "미국 TikTok 순위 8위(#bronsonreed)로, 미국 팬들의 추모와 논란 영상이 많아.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bronson_Reed",
+    "https://sports.yahoo.com/wrestling/articles/wwe-star-bronson-reed-dead-005148623.html",
+    "https://athlonsports.com/wrestling/wwe-breaks-silence-on-not-honoring-bronson-reed-on-raw"
+   ],
+   "confidence": "high",
+   "at": "2026-12-08",
+   "rank_at": 28,
+   "tries": 1
+  },
+  "Arknights": {
+   "cat": "게임",
+   "rank": null,
+   "score": 0.075,
+   "tags": [
+    {
+     "tag": "#arknights",
+     "where": "TikTok 영국",
+     "rank": 18,
+     "views": 9067673
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "글로벌 서버에서 2026-11-30부터 몬스터 헌터 콜라보 재개최가 열렸고, 2026-12-01부터 안젤리나·미즈키 픽업 배너가 진행 중이야. 다만 이것이 영국 TikTok 유행의 직접 계기인지는 확인하지 못했어.",
+   "when": "2026-11-30",
+   "where": "영국 TikTok 순위 10위(#arknights)에 올라 있고, 글로벌 서버 이용자가 중심으로 보여.",
+   "sources": [
+    "https://www.arknights.global/news/5229",
+    "https://www.animonlifeofficial.com/animon-hub/arknights-angelina-mizuki-rate-up-banner-december-2026"
+   ],
+   "confidence": "low",
+   "at": "2026-12-08",
+   "rank_at": 29,
+   "tries": 1
+  },
+  "Pokémon": {
+   "cat": "애니·만화",
+   "rank": 8,
+   "score": 0.068,
+   "tags": [
+    {
+     "tag": "#pokemongo",
+     "where": "TikTok 일본",
+     "rank": 9,
+     "views": 8648973
+    }
+   ],
+   "videos": [
+    {
+     "title": "【新企画】ポケモンじゃなくて\"\"他人\"\"をスカウトして対戦！？『スカウト他人バトル』",
+     "url": "https://www.youtube.com/watch?v=7kVQwJpF3S0",
+     "views": 347536,
+     "channel": "今日ポケch.",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-17",
+     "thumb": "https://i.ytimg.com/vi/7kVQwJpF3S0/mqdefault.jpg"
+    },
+    {
+     "title": "【強さを議論】\"\"新解禁されたポケモン達\"\"を見たポケモン廃人の評価がこちら。",
+     "url": "https://www.youtube.com/watch?v=SQ-qULwT6sQ",
+     "views": 343626,
+     "channel": "今日ポケch.",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-08",
+     "thumb": "https://i.ytimg.com/vi/SQ-qULwT6sQ/mqdefault.jpg"
+    },
+    {
+     "title": "カクレオン、わざ没収されすぎじゃない？【ポケモンチャンピオンズ】【ゆっくり実況】",
+     "url": "https://www.youtube.com/watch?v=Sm4ILkFWkQQ",
+     "views": 292264,
+     "channel": "ぽへチャンネル",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-12",
+     "thumb": "https://i.ytimg.com/vi/Sm4ILkFWkQQ/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "대전 게임 '포켓몬 챔피언스'에 새 레귤레이션 M-D가 2026-12-02에 시작됐습니다. 히드런, 헤이라시, 싸리용 등이 새로 참전하고 전설 포켓몬이 처음 풀렸습니다. 일본 영상들도 \"새로 해금된 포켓몬\" 평가와 챔피언스 플레이를 다루고 있습니다.",
+   "when": "2026-12-02",
+   "where": "TikTok 일본에서 #pokemongo가 9위입니다. 포켓몬 챔피언스 관련 일본어 영상이 많아 일본에서 특히 화제로 보입니다. 다만 #pokemongo 태그와 챔피언스 소식이 직접 이어지는지는 확인하지 못했습니다.",
+   "sources": [
+    "https://dengekionline.com/article/202612/95875",
+    "https://saiganak.com/ja/news/pokemon-champions-regulation-md-annoucement/amp/"
+   ],
+   "confidence": "high",
+   "at": "2026-12-21",
+   "rank_at": 8,
+   "tries": 3
+  },
+  "aespa": {
+   "cat": "음악",
+   "rank": null,
+   "score": 0.03,
+   "tags": [
+    {
+     "tag": "#에스파",
+     "where": "TikTok 한국",
+     "rank": 10,
+     "views": 6701537
+    }
+   ],
+   "videos": [],
+   "seen_in": []
+  },
+  "Fortnite": {
+   "cat": "게임",
+   "rank": null,
+   "score": 3.625,
+   "tags": [
+    {
+     "tag": "#fortniteinfinite",
+     "where": "TikTok 미국 게임",
+     "rank": 1,
+     "views": 73636743
+    },
+    {
+     "tag": "#fortniteliveevent",
+     "where": "TikTok 미국 게임",
+     "rank": 2,
+     "views": 22702380
+    },
+    {
+     "tag": "#fortniteinfinte",
+     "where": "TikTok 미국 게임",
+     "rank": 3,
+     "views": 10547181
+    },
+    {
+     "tag": "#fortniteevent",
+     "where": "TikTok 미국 게임",
+     "rank": 4,
+     "views": 16415881
+    }
+   ],
+   "videos": [
+    {
+     "title": "🔴LIVE | NEW FORTNITE FIRST PERSON | w/ John & Kona | HALF & HALF STREAM | #BUNGULATE",
+     "url": "https://www.youtube.com/watch?v=6DiAjfL3AXY",
+     "views": 1610963,
+     "channel": "TheBurntPeanut",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-10",
+     "thumb": "https://i.ytimg.com/vi/6DiAjfL3AXY/mqdefault.jpg"
+    },
+    {
+     "title": "Doomsday x Fortnite Reload | Trailer",
+     "url": "https://www.youtube.com/watch?v=3W4r9k3NP6k",
+     "views": 821438,
+     "channel": "Fortnite",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-15",
+     "thumb": "https://i.ytimg.com/vi/3W4r9k3NP6k/mqdefault.jpg"
+    },
+    {
+     "title": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
+     "url": "https://www.youtube.com/watch?v=c-cwALLuNqs",
+     "views": 776146,
+     "channel": "Fortnite",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-14",
+     "thumb": "https://i.ytimg.com/vi/c-cwALLuNqs/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "윈터페스트 2026 이벤트가 2026-12-17에 시작할 것으로 데이터마이너들이 예상하고 있습니다(공식 발표 전). Elf on the Shelf 콜라보 코스메틱은 이미 아이템샵에 나왔습니다. 소니 픽처스 애니메이션 시네마틱 트레일러와 Fortnite Infinite 라이브 이벤트는 검색으로 확인하지 못했습니다.",
+   "when": "2026-12",
+   "where": "TikTok 미국 게임 순위 1~4위에 #fortniteinfinite, #fortniteliveevent, #fortniteevent 해시태그가 올라 있습니다.",
+   "sources": [
+    "https://esports.gg/guides/fortnite/when-is-fortnite-winterfest-2026/",
+    "https://insider-gaming.com/fortnite-winterfest-2026/"
+   ],
+   "confidence": "low",
+   "at": "2026-12-14",
+   "rank_at": 1,
+   "tries": 1
+  },
+  "Godzilla": {
+   "cat": "영화·드라마",
+   "rank": null,
+   "score": 0.227,
+   "tags": [
+    {
+     "tag": "godzillaxkongsupernova",
+     "where": "Instagram",
+     "rank": 2,
+     "views": null
+    }
+   ],
+   "videos": [
+    {
+     "title": "Godzilla x Kong: Supernova | Official Teaser Trailer",
+     "url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
+     "views": 16814025,
+     "channel": "Warner Bros.",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-10",
+     "thumb": "https://i.ytimg.com/vi/7-H5jiGZeTM/mqdefault.jpg"
+    },
+    {
+     "title": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
+     "url": "https://www.youtube.com/watch?v=OHL_fhyJGQk",
+     "views": 1318348,
+     "channel": "Warner Bros.",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-08",
+     "thumb": "https://i.ytimg.com/vi/OHL_fhyJGQk/mqdefault.jpg"
+    },
+    {
+     "title": "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+     "url": "https://www.youtube.com/watch?v=NcB0h2bB_0Y",
+     "views": 1081690,
+     "channel": "Warner Bros. Pictures Brasil",
+     "region": "BR",
+     "source": "youtube_video",
+     "date": "2026-12-10",
+     "thumb": "https://i.ytimg.com/vi/NcB0h2bB_0Y/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "「Godzilla x Kong: Supernova」 티저 예고편이 2026-12-07에 공개됐고, 스페이스고지라 암시가 화제입니다. 영화는 2027-03-26에 개봉합니다.",
+   "when": "2026-12-07",
+   "where": "Instagram 2위(godzillaxkongsupernova)이고, 포르투갈어 더빙 예고편이 있어 브라질 등에서도 관심이 있는 것으로 보입니다.",
+   "sources": [
+    "https://hypebeast.com/2026/12/legendary-warner-bros-godzilla-x-kong-supernova-teaser-trailer-release-info",
+    "https://www.sacnilk.com/news/godzilla-x-kong-supernova-trailer-teases-spacegodzilla-releases-march-26-2027",
+    "https://www.dreadcentral.com/news/599819/godzilla-x-kong-supernova-utah-trailer-tease/"
+   ],
+   "confidence": "high",
+   "at": "2026-12-14",
+   "rank_at": 4,
+   "tries": 1
+  },
+  "League of Legends": {
+   "cat": "게임",
+   "rank": 4,
+   "score": 0.227,
+   "tags": [
+    {
+     "tag": "#leagueoflegends",
+     "where": "TikTok 일본",
+     "rank": 2,
+     "views": 9117406
+    }
+   ],
+   "videos": [
+    {
+     "title": "Who claims the CHAMPIONS LEAGUE trophy? ⚽ Zoky decides",
+     "url": "https://www.youtube.com/shorts/suRQx3QM7t8",
+     "views": 27091050,
+     "channel": "Zoky",
+     "region": "US",
+     "source": "youtube_shorts",
+     "date": "2026-12-15",
+     "thumb": "https://i.ytimg.com/vi/suRQx3QM7t8/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [
+    "Steam 최다 플레이 50위"
+   ],
+   "why": "2026년 마지막 패치 26.24가 2026-12-09에 나와 챔피언 17명을 조정하고 새 스킨 4종을 추가했습니다. 2026-12-18 영상에서 라이엇이 2026년 이후 더 큰 업데이트를 준비 중이라고 밝힌 것도 화제입니다. 다만 이것이 TikTok 순위 상승의 직접 원인인지는 확인하지 못했습니다.",
+   "when": "2026-12-09",
+   "where": "TikTok 일본 #leagueoflegends 2위이고, Steam 최다 플레이 50위에도 올라 있습니다. 관련 영상 제목은 축구 챔피언스리그 이야기라 LoL과 직접 관련이 없어 보입니다.",
+   "sources": [
+    "https://www.strafe.com/news/read/lol-patch-26-24-closes-2026-with-17-champion-changes-and-four-new-skins/",
+    "https://www.pcgamesn.com/league-of-legends/next-huge-game-overhaul",
+    "https://liquipedia.net/leagueoflegends/Patch_26.24"
+   ],
+   "confidence": "low",
+   "at": "2026-12-21",
+   "rank_at": 4,
+   "tries": 2
+  },
+  "PUBG": {
+   "cat": "게임",
+   "rank": 1,
+   "score": 1.909,
+   "tags": [
+    {
+     "tag": "#pubgm470",
+     "where": "TikTok 미국 게임",
+     "rank": 1,
+     "views": 8795095
+    },
+    {
+     "tag": "#pubgmarcticchronicles",
+     "where": "TikTok 미국 게임",
+     "rank": 2,
+     "views": 6955194
+    }
+   ],
+   "videos": [],
+   "seen_in": [
+    "Steam 최다 플레이 2위"
+   ],
+   "why": "PUBG Mobile 4.7 업데이트가 2026-11-11부터 배포됐습니다. 노르드풍 테마 모드 '아크틱 크로니클스'(2027-01-12까지)가 들어갔고, 2026-12-03에는 얼어붙은 맵 '에란겔 서브제로'도 열렸습니다. 같은 시기에 PC판 업데이트 44.2(2026-12-02, 5v5 데몰리션 모드)도 나왔습니다.",
+   "when": "2026-11-11",
+   "where": "TikTok 미국 게임 순위 1위(#pubgm470)와 2위(#pubgmarcticchronicles)에 올랐고, Steam 최다 플레이 3위에도 있습니다. 모바일 4.7 업데이트와 PC 업데이트가 함께 영향을 준 것으로 보입니다.",
+   "sources": [
+    "https://www.invenglobal.com/articles/28470/pubg-mobile-launches-version-47-with-the-ancient-beast-erangel-subzero-and-godzillas-return",
+    "https://www.androidsage.com/2026/11/12/download-pubg-mobile-4-7-update/",
+    "https://www.theclick.gg/?p=143881"
+   ],
+   "confidence": "high",
+   "at": "2026-12-16",
+   "rank_at": 1,
+   "tries": 1
+  },
+  "Honkai: Star Rail": {
+   "cat": "게임",
+   "rank": 3,
+   "score": 0.273,
+   "tags": [
+    {
+     "tag": "#honkaistarrail",
+     "where": "TikTok 일본",
+     "rank": 6,
+     "views": 13559100
+    }
+   ],
+   "videos": [
+    {
+     "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+     "url": "https://www.youtube.com/watch?v=HqH2rtxa1zo",
+     "views": 520051,
+     "channel": "Honkai: Star Rail",
+     "region": "US",
+     "source": "youtube_video",
+     "date": "2026-12-21",
+     "thumb": "https://i.ytimg.com/vi/HqH2rtxa1zo/mqdefault.jpg"
+    },
+    {
+     "title": "『崩壊：スターレイル』Ver.4.8「フィルムから来た旅人」予告番組",
+     "url": "https://www.youtube.com/watch?v=HUY13CP6sgw",
+     "views": 352581,
+     "channel": "崩壊：スターレイル",
+     "region": "JP",
+     "source": "youtube_video",
+     "date": "2026-12-12",
+     "thumb": "https://i.ytimg.com/vi/HUY13CP6sgw/mqdefault.jpg"
+    }
+   ],
+   "seen_in": [],
+   "why": "2026-12-11에 Ver.4.8 「필름에서 온 여행자」 출시일(2026-12-23)이 발표됐고, 일본어 예고 방송도 공개됐습니다. 이번 버전에는 젠레스 존 제로(ZZZ) 콜라보와 Ver.5.0 예고가 포함돼 화제입니다.",
+   "when": "2026-12-23",
+   "where": "TikTok 일본 6위(#honkaistarrail)에 올랐고, 일본어 Ver.4.8 예고 방송 영상이 관련 영상으로 잡혔습니다.",
+   "sources": [
+    "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+    "https://animecorner.me/honkai-star-rail-version-4-8-traveler-from-the-film-reel-launches-on-december-23/",
+    "https://www.invenglobal.com/articles/29938/honkai-star-rail-to-release-version-48-update-on-december-23"
+   ],
+   "confidence": "high",
+   "at": "2026-12-17",
+   "rank_at": 5,
+   "tries": 1
+  },
+  "Mobile Legends: Bang Bang": {
+   "cat": "게임",
+   "rank": 9,
+   "score": 0.068,
+   "tags": [
+    {
+     "tag": "#mobilelegends",
+     "where": "TikTok 일본",
+     "rank": 9,
+     "views": 14503834
+    }
+   ],
+   "videos": [],
+   "seen_in": [],
+   "why": "2026-12-04에 Avatar: The Last Airbender 콜라보가 포함된 Friend Fest 이벤트가 시작됐고, 시즌 43과 신규 영웅 Dori 출시(2026-12-16 추정), M8 세계 대회 개막(2026-12-17)도 겹쳤습니다. 다만 일본에서 뜬 직접 원인은 확인하지 못했습니다.",
+   "when": "2026-12-04",
+   "where": "TikTok 일본 9위(#mobilelegends)에 올랐습니다. 일본에서만 뜨는 이유를 보여 주는 자료는 찾지 못했습니다.",
+   "sources": [
+    "https://esports.gg/guides/mobile-legends-bang-bang/mlbb-friend-fest-2026-events-free-skins-avatar-collab/",
+    "https://buffget.com/news/mlbb-december-2026-starlight-suyou-lylia-collector-guide",
+    "https://bittopup.com/ja/article/m8-mlbb-schedule-wild-card-matchups-teams"
+   ],
+   "confidence": "low",
+   "at": "2026-12-19",
+   "rank_at": 9,
+   "tries": 1
+  }
+ }
+}

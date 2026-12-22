@@ -1,0 +1,5 @@
+{
+ "version": 1,
+ "설명": "👍/👎 반응. items[곡 id] = {\"v\": \"up\"|\"down\", \"at\": \"ISO 시각\"}. 형식은 자료형식_music.md.",
+ "items": {}
+}

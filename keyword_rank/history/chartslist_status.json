@@ -1,0 +1,38 @@
+{
+ "chartslist_youtube_shorts_kr": {
+  "ok_at": "2026-12-22T00:12+09:00",
+  "count": 40,
+  "error": null,
+  "error_at": "2026-12-15T09:28+09:00"
+ },
+ "chartslist_youtube_shorts_us": {
+  "ok_at": "2026-12-22T00:12+09:00",
+  "count": 40,
+  "error": null,
+  "error_at": "2026-12-15T09:29+09:00"
+ },
+ "chartslist_youtube_shorts_jp": {
+  "ok_at": "2026-12-22T00:12+09:00",
+  "count": 40,
+  "error": null,
+  "error_at": "2026-12-15T09:30+09:00"
+ },
+ "chartslist_youtube_shorts_br": {
+  "ok_at": "2026-12-22T00:12+09:00",
+  "count": 40,
+  "error": null,
+  "error_at": "2026-12-15T09:31+09:00"
+ },
+ "chartslist_youtube_shorts_gb": {
+  "ok_at": "2026-12-22T00:13+09:00",
+  "count": 40,
+  "error": null,
+  "error_at": "2026-12-15T10:14+09:00"
+ },
+ "chartslist_youtube_shorts_global": {
+  "ok_at": "2026-12-22T00:13+09:00",
+  "count": 40,
+  "error": null,
+  "error_at": "2026-12-15T09:33+09:00"
+ }
+}

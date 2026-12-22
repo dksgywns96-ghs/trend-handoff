@@ -1,0 +1,808 @@
+{
+ "groups": [
+  "creepy",
+  "indie",
+  "jpop"
+ ],
+ "n_cands": 150,
+ "variants": {
+  "A_sonnet": {
+   "secs": 74.52539420127869,
+   "got": 36,
+   "itunes": 34,
+   "trending": 1,
+   "seed_dup": 5,
+   "artist_dup": 0,
+   "from_list": 0,
+   "songs": [
+    {
+     "mood": "creepy",
+     "title": "Midnight, the Stars and You",
+     "artist": "Ray Noble and His Orchestra",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "I Don't Want to Set the World on Fire",
+     "artist": "The Ink Spots",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "A Smile and a Ribbon",
+     "artist": "Patience & Prudence",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Minnie the Moocher",
+     "artist": "Cab Calloway",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Gloomy Sunday",
+     "artist": "Billie Holiday",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Living in the Sunlight, Loving in the Moonlight",
+     "artist": "Tiny Tim",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "dlp 1.1",
+     "artist": "William Basinski",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Roygbiv",
+     "artist": "Boards of Canada",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Spiracle",
+     "artist": "Soap&Skin",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Клетка",
+     "artist": "Molchat Doma",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Oh Klahoma",
+     "artist": "Jack Stauber",
+     "itunes": true,
+     "trending": true
+    },
+    {
+     "mood": "creepy",
+     "title": "Sleepwalker",
+     "artist": "akiaura",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Apocalypse",
+     "artist": "Cigarettes After Sex",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Lovers Rock",
+     "artist": "TV Girl",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Dream Sweet in Sea Major",
+     "artist": "Miracle Musical",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Mr. Loverman",
+     "artist": "Ricky Montgomery",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Kingston",
+     "artist": "Faye Webster",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Japanese Denim",
+     "artist": "Daniel Caesar",
+     "itunes": false,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Mister Sandman",
+     "artist": "The Chordettes",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Nobody",
+     "artist": "Mitski",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "From The Start",
+     "artist": "Laufey",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Saturn",
+     "artist": "Sleeping At Last",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Ribs",
+     "artist": "Lorde",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Sofia",
+     "artist": "Clairo",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "ラグトレイン",
+     "artist": "稲葉曇",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "メズマライザー",
+     "artist": "サツキ",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "MACHINE LOVE",
+     "artist": "Jamie Paige",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "ラビットホール",
+     "artist": "DECO*27",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "きゅうくらりん",
+     "artist": "いよわ",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "マーシャル・マキシマイザー",
+     "artist": "柊マグネタイト",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "CH4NGE",
+     "artist": "Giga",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "東京テディベア",
+     "artist": "Neru",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Pixel Galaxy",
+     "artist": "Snail's House",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "インドア系ならトラックメイカー",
+     "artist": "Yunomi",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Final Duet",
+     "artist": "Pedro Silva",
+     "itunes": false,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "真夜中のドア〜stay with me",
+     "artist": "松原みき",
+     "itunes": true,
+     "trending": false
+    }
+   ],
+   "fit_avg": 4.33,
+   "fit_n": 36,
+   "itunes_rate": 0.94
+  },
+  "B_sonnet_후보": {
+   "secs": 88.0013542175293,
+   "got": 36,
+   "itunes": 34,
+   "trending": 2,
+   "seed_dup": 3,
+   "artist_dup": 2,
+   "from_list": 2,
+   "songs": [
+    {
+     "mood": "creepy",
+     "title": "All You Are Going To Want To Do Is Get Back There",
+     "artist": "The Caretaker",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Heartaches",
+     "artist": "Al Bowlly",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Gonna Get Along Without Ya Now",
+     "artist": "Patience & Prudence",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "I Don't Want to Set the World on Fire",
+     "artist": "The Ink Spots",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Lollipop",
+     "artist": "The Chordettes",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Minnie the Moocher",
+     "artist": "Cab Calloway",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Gloomy Sunday",
+     "artist": "Billie Holiday",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Everything Stays",
+     "artist": "Rebecca Sugar",
+     "itunes": false,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Resonance",
+     "artist": "HOME",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Spiracle",
+     "artist": "Soap&Skin",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Sleep Walk",
+     "artist": "Santo & Johnny",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Little Dark Age",
+     "artist": "MGMT",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Bags",
+     "artist": "Clairo",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Apocalypse",
+     "artist": "Cigarettes After Sex",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Valentine",
+     "artist": "Laufey",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Chamber Of Reflection",
+     "artist": "Mac DeMarco",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Nobody",
+     "artist": "Mitski",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Line Without a Hook",
+     "artist": "Ricky Montgomery",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Cherry Wine",
+     "artist": "grentperez",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Mr. Sandman",
+     "artist": "The Chordettes",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Mystery of Love",
+     "artist": "Sufjan Stevens",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Touch-Tone Telephone",
+     "artist": "Lemon Demon",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Blue Velvet",
+     "artist": "Bobby Vinton",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "blue",
+     "artist": "yung kai",
+     "itunes": true,
+     "trending": true
+    },
+    {
+     "mood": "jpop",
+     "title": "ラビットホール",
+     "artist": "DECO*27",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "メズマライザー",
+     "artist": "サツキ",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "おちゃめ機能",
+     "artist": "ゴジマジP",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Bad Apple!! feat.nomico",
+     "artist": "Alstroemeria Records",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Love Taste",
+     "artist": "Moe Shop",
+     "itunes": false,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "インドア系ならトラックメイカー",
+     "artist": "Yunomi",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Flamingo",
+     "artist": "Kero Kero Bonito",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "ベノム",
+     "artist": "かいりきベア",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "ラグトレイン",
+     "artist": "稲葉曇",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "It's Raining Somewhere Else",
+     "artist": "Toby Fox",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "ジェヘナ",
+     "artist": "wotaku",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "3:03 PM",
+     "artist": "しゃろう",
+     "itunes": true,
+     "trending": true
+    }
+   ],
+   "fit_avg": 4.33,
+   "fit_n": 36,
+   "itunes_rate": 0.94
+  },
+  "C_opus": {
+   "secs": 93.66019248962402,
+   "got": 36,
+   "itunes": 34,
+   "trending": 0,
+   "seed_dup": 3,
+   "artist_dup": 2,
+   "from_list": 0,
+   "songs": [
+    {
+     "mood": "creepy",
+     "title": "Midnight, the Stars and You",
+     "artist": "Al Bowlly",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "All You Are Going to Want to Do Is Get Back There",
+     "artist": "The Caretaker",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Heartaches",
+     "artist": "Ted Weems",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "We'll Meet Again",
+     "artist": "Vera Lynn",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "I Don't Want to Set the World on Fire",
+     "artist": "The Ink Spots",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Lollipop",
+     "artist": "The Chordettes",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Sleep Walk",
+     "artist": "Santo & Johnny",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Gloomy Sunday",
+     "artist": "Billie Holiday",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Living in the Sunlight, Loving in the Moonlight",
+     "artist": "Tiny Tim",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Spiracle",
+     "artist": "Soap&Skin",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Клетка",
+     "artist": "Molchat Doma",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "creepy",
+     "title": "Buttercup",
+     "artist": "Jack Stauber",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Apocalypse",
+     "artist": "Cigarettes After Sex",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Mr. Loverman",
+     "artist": "Ricky Montgomery",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Kingston",
+     "artist": "Faye Webster",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "From The Start",
+     "artist": "Laufey",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Sunset Lover",
+     "artist": "Petit Biscuit",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Mr. Sandman",
+     "artist": "The Chordettes",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Ruler of Everything",
+     "artist": "Tally Hall",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Nobody",
+     "artist": "Mitski",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Little Dark Age",
+     "artist": "MGMT",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Lovers Rock",
+     "artist": "TV Girl",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Chamber of Reflection",
+     "artist": "Mac DeMarco",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "indie",
+     "title": "Cherry Wine",
+     "artist": "Hozier",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "ラビットホール",
+     "artist": "DECO*27",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Mesmerizer",
+     "artist": "サツキ",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "テトリス",
+     "artist": "柊マグネタイト",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Machine Love",
+     "artist": "Jamie Paige",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Lagtrain",
+     "artist": "inabakumori",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Midnight Pretenders",
+     "artist": "Tomoko Aran",
+     "itunes": false,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Love Taste",
+     "artist": "Moe Shop",
+     "itunes": false,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "マインドブランド",
+     "artist": "MARETU",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "KING",
+     "artist": "Kanaria",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Tip Taps Tip",
+     "artist": "HALCALI",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "メルティランドナイトメア",
+     "artist": "はるまきごはん",
+     "itunes": true,
+     "trending": false
+    },
+    {
+     "mood": "jpop",
+     "title": "Shelter",
+     "artist": "Porter Robinson & Madeon",
+     "itunes": true,
+     "trending": false
+    }
+   ],
+   "fit_avg": 4.42,
+   "fit_n": 36,
+   "itunes_rate": 0.94
+  }
+ }
+}

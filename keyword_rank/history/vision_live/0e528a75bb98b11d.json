@@ -1,0 +1,24 @@
+{
+ "url": "https://www.youtube.com/shorts/hEPBahxJcAc",
+ "platform": "YouTube",
+ "entry": {
+  "ko_title": "모든 블록은 두 번 튕긴 뒤… 딸깍 🔊",
+  "what": "작은 레고 형태의 블록들이 두 번씩 튕긴 뒤 제자리에 딱 맞춰지며 끝없이 이어지는 3D 루프 애니메이션.",
+  "why": "경쾌한 블록 타격음과 끝없이 빨려 들어가는 무한 루프 연출이 시각적·청각적 쾌감을 주어 반복 시청하게 만듦.",
+  "context": "프랙탈 구조처럼 축소되며 끝없이 이어지는 무한 루프(Infinite loop) 3D 시뮬레이션 영상.",
+  "genre": "캐릭터·완구",
+  "hook_3s": "가운데 빈 사각 공간 주변으로 작은 블록들이 튕기며 딸깍 맞춰지는 장면.",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "생성형 AI 특유의 왜곡 없이 3D 그래픽 툴로 정교하게 렌더링된 물리 시뮬레이션 애니메이션임."
+  },
+  "basis": "video+comments",
+  "top_comments": [
+   "끝없이 계속 반복돼요. 보고 또 보게 되네요.",
+   "이 쇼츠는 절대 끝나지 않음.",
+   "이걸 20번이나 계속 보느라 시간 다 썼네."
+  ],
+  "model": "gemini-flash-latest",
+  "vision_at": "2026-12-22T11:10:57"
+ }
+}

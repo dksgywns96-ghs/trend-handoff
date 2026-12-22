@@ -1,0 +1,28 @@
+{
+ "cat": "대사·노래·효과음",
+ "url": "https://www.youtube.com/shorts/KWec9ZYizE8",
+ "title": "Good Habits Song with Lily & Eric | Bouncy Beats Nursery Rhymes",
+ "secs": 15,
+ "took": 17,
+ "comments": 0,
+ "frames": {
+  "sure": false,
+  "ko_title": "좋은 습관 노래 | Bouncy Beats 동요",
+  "what": "분홍 옷을 입은 아이가 세면대에서 손을 씻고, 칫솔질을 하고, 블록과 장난감을 정리하는 일상 습관 장면이 이어짐. 노래 가사와 멜로디는 소리가 없어 확인할 수 없음.",
+  "why": "댓글과 조회수 자료가 없어 확정할 수 없음. 화면상으로는 아이가 따라 하기 쉬운 생활 습관 장면이 짧게 이어지는 구성이 특징.",
+  "context": "동요(nursery rhyme): 어린이가 따라 부르기 쉬운 짧은 노래 영상.",
+  "genre": "음악",
+  "hook_3s": "분홍 옷과 멜빵 청바지 차림의 아이가 손을 입가에 대고 있는 장면",
+  "top_comments": []
+ },
+ "gemini": {
+  "what": "어린이들이 코 파기나 씻지 않기 등 나쁜 생활 습관과 양치질, 손 씻기 등 바른 생활 습관을 비교해 보여주는 영상입니다.\n동요 챈트에 맞춰 'No'와 'Yes'로 옳고 그름을 재미있게 가르치는 키즈 교육 콘텐츠입니다.",
+  "why": null,
+  "genre": "기타",
+  "sound": {
+   "speech": "영어 챈트로 코 파기나 방 어지럽히기엔 'No', 양치질과 청소엔 'Yes'를 외치는 가사",
+   "music": "단순하고 경쾌한 박자의 어린이 동요 멜로디와 효과음",
+   "mood": "발랄함"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "url": "https://www.youtube.com/watch?v=A2E6LtrlSVQ",
+ "platform": "YouTube",
+ "entry": {
+  "ko_title": "제이미 밀러 - Babydoll (가사 영상)",
+  "what": "노을빛 하늘과 산 능선 배경 위에 제이미 밀러(Jamie Miller)의 노래 'Babydoll' 음원과 함께 영어 가사 자막이 나오는 리릭 비디오입니다.",
+  "why": "감미로운 보컬과 경쾌한 멜로디, 욕설 없이 기분 좋게 즐길 수 있는 팝 음악으로 리스너들의 긍정적인 반응을 얻고 있습니다.",
+  "context": "영국의 싱어송라이터 제이미 밀러(Jamie Miller)가 부른 곡 'Babydoll'의 가사 영상입니다.",
+  "genre": "음악",
+  "hook_3s": "노을 배경에 'BABYDOLL JAMIE MILLER' 타이틀 텍스트가 표시되며 전주가 시작됩니다.",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "일반적인 풍경 일러스트 배경에 텍스트 그래픽을 얹은 영상 편집물입니다."
+  },
+  "basis": "video+comments",
+  "top_comments": [
+   "이 노래는 정말 최고예요. 보컬도 훌륭하고 욕설도 전혀 없어서 들을 때마다 기분이 너무 좋아집니다.",
+   "제이미의 목소리가 정말 다정하게 느껴져요. 쿨한 자신감으로 춤추는 모습부터 솔직한 취약함을 드러내는 가사까지 완벽합니다.",
+   "우리 딸 4명이 매일 틀어놓고 춤출 정도로 정말 좋아하는 노래예요."
+  ],
+  "model": "gemini-flash-latest",
+  "vision_at": "2026-12-21T18:43:50"
+ }
+}

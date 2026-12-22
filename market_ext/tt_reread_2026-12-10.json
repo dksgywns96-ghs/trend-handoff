@@ -1,0 +1,341 @@
+{
+ "read_at": "2026-12-10T14:38+09:00",
+ "source": "yt-dlp(계정 추적 맥 · 공개 정보 · 쿠키 X)",
+ "rule": "vosscore · buzzlytics TikTok 주간 최신 파일의 @작성자/video/번호 · 순위 순 합쳐 20개까지 · 하루 1번 · 5~9초 쉼 · 막힘 2번이면 그날 멈춤",
+ "items": {
+  "7716815110840323342": {
+   "url": "https://www.tiktok.com/@user.1298745/video/7716815110840323342",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T08:50+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 1,
+     "views": 48400000,
+     "likes": 7100000,
+     "posted": "2026-12-08"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716815110840323342: Your IP address is blocked from accessing this post"
+  },
+  "7714392424071630094": {
+   "url": "https://www.tiktok.com/@khaby.lame/video/7714392424071630094",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T08:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 1,
+     "views": 89000000,
+     "likes": null,
+     "posted": null
+    }
+   },
+   "error": "ERROR: [TikTok] 7714392424071630094: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 1061813 milliseconds. See https://curl."
+  },
+  "7716682371386379553": {
+   "url": "https://www.tiktok.com/@ouss_fanm/video/7716682371386379553",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T09:36+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 2,
+     "views": 26100000,
+     "likes": 2700000,
+     "posted": "2026-12-07"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716682371386379553: Your IP address is blocked from accessing this post"
+  },
+  "7715653287764102431": {
+   "url": "https://www.tiktok.com/@ishowspeed/video/7715653287764102431",
+   "views": 82200000,
+   "likes": 13900000,
+   "published": "2026-12-05",
+   "read_at": "2026-12-10T09:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 2,
+     "views": 58000000,
+     "likes": null,
+     "posted": null
+    }
+   }
+  },
+  "7716624797169405214": {
+   "url": "https://www.tiktok.com/@user353484520/video/7716624797169405214",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T10:25+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 3,
+     "views": 28200000,
+     "likes": 2600000,
+     "posted": "2026-12-07"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716624797169405214: Unable to download webpage: Failed to perform, curl: (28) Operation too slow. Less than 1 bytes/sec transferred the last 40"
+  },
+  "7714651985550527764": {
+   "url": "https://www.tiktok.com/@dubbers17/video/7714651985550527764",
+   "views": 15800000,
+   "likes": 1400000,
+   "published": "2026-12-02",
+   "read_at": "2026-12-10T10:48+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 3,
+     "views": 12500000,
+     "likes": null,
+     "posted": null
+    }
+   }
+  },
+  "7716789259524476173": {
+   "url": "https://www.tiktok.com/@tenebreursossa/video/7716789259524476173",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T10:48+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 4,
+     "views": 17900000,
+     "likes": 1700000,
+     "posted": "2026-12-08"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716789259524476173: Your IP address is blocked from accessing this post"
+  },
+  "7714450830065257742": {
+   "url": "https://www.tiktok.com/@mikaylanogueira/video/7714450830065257742",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T10:48+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 4,
+     "views": 11100000,
+     "likes": 891000,
+     "posted": "2026-12-01"
+    }
+   },
+   "error": "ERROR: [TikTok] 7714450830065257742: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 900180 milliseconds. See https://curl.s"
+  },
+  "7716695260562279719": {
+   "url": "https://www.tiktok.com/@.astmp/video/7716695260562279719",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T11:21+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 5,
+     "views": 17300000,
+     "likes": 1500000,
+     "posted": "2026-12-07"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716695260562279719: Unable to download webpage: Failed to perform, curl: (56) Recv failure: Connection reset by peer. See https://curl.se/libcu"
+  },
+  "7715050919674613014": {
+   "url": "https://www.tiktok.com/@wildtrouble1/video/7715050919674613014",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T11:38+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 5,
+     "views": 7600000,
+     "likes": 201000,
+     "posted": "2026-12-03"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715050919674613014: Unable to download webpage: Failed to perform, curl: (56) Recv failure: Connection reset by peer. See https://curl.se/libcu"
+  },
+  "7716487832042360078": {
+   "url": "https://www.tiktok.com/@megaamerican/video/7716487832042360078",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T11:48+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 6,
+     "views": 15700000,
+     "likes": 2300000,
+     "posted": "2026-12-07"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716487832042360078: 7716487832042360078: Error reading response: Failed to perform, curl: (56) Recv failure: Connection reset by peer. See http"
+  },
+  "7715053184212798772": {
+   "url": "https://www.tiktok.com/@thayasyahla/video/7715053184212798772",
+   "views": 6400000,
+   "likes": 1200000,
+   "published": "2026-12-03",
+   "read_at": "2026-12-10T12:23+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 6,
+     "views": 4800000,
+     "likes": 880000,
+     "posted": "2026-12-03"
+    }
+   }
+  },
+  "7716672783698234657": {
+   "url": "https://www.tiktok.com/@user57888282828848/video/7716672783698234657",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T12:39+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 7,
+     "views": 9600000,
+     "likes": 1300000,
+     "posted": "2026-12-07"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716672783698234657: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 263498 milliseconds. See https://curl.s"
+  },
+  "7714428612379823399": {
+   "url": "https://www.tiktok.com/@evening.eva/video/7714428612379823399",
+   "views": 7300000,
+   "likes": 965700,
+   "published": "2026-12-02",
+   "read_at": "2026-12-10T12:43+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 7,
+     "views": 4600000,
+     "likes": 631000,
+     "posted": "2026-12-01"
+    }
+   }
+  },
+  "7716812549202709778": {
+   "url": "https://www.tiktok.com/@kaikamakai/video/7716812549202709778",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T12:47+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 8,
+     "views": 6200000,
+     "likes": 455700,
+     "posted": "2026-12-08"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716812549202709778: Unable to download webpage: Failed to perform, curl: (56) Recv failure: Connection reset by peer. See https://curl.se/libcu"
+  },
+  "7715507678621158669": {
+   "url": "https://www.tiktok.com/@mariahcrose/video/7715507678621158669",
+   "views": 2900000,
+   "likes": 393100,
+   "published": "2026-12-05",
+   "read_at": "2026-12-10T13:12+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 8,
+     "views": 2800000,
+     "likes": 374000,
+     "posted": "2026-12-04"
+    }
+   }
+  },
+  "7716755449571298578": {
+   "url": "https://www.tiktok.com/@ms_asnv/video/7716755449571298578",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T13:28+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 9,
+     "views": 5300000,
+     "likes": 189000,
+     "posted": "2026-12-08"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716755449571298578: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling o"
+  },
+  "7715493566721854759": {
+   "url": "https://www.tiktok.com/@jexario/video/7715493566721854759",
+   "views": 2800000,
+   "likes": 385800,
+   "published": "2026-12-05",
+   "read_at": "2026-12-10T13:55+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 9,
+     "views": 2600000,
+     "likes": 362000,
+     "posted": "2026-12-04"
+    }
+   }
+  },
+  "7716817223729384717": {
+   "url": "https://www.tiktok.com/@idekforreal3/video/7716817223729384717",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-10T14:12+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-09.json",
+     "rank": 10,
+     "views": 3500000,
+     "likes": 541900,
+     "posted": "2026-12-08"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716817223729384717: Your IP address is blocked from accessing this post"
+  },
+  "7715492935944441118": {
+   "url": "https://www.tiktok.com/@mrbeast/video/7715492935944441118",
+   "views": 3100000,
+   "likes": 192000,
+   "published": "2026-12-05",
+   "read_at": "2026-12-10T14:38+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-09.json",
+     "rank": 10,
+     "views": 2400000,
+     "likes": 165000,
+     "posted": "2026-12-04"
+    }
+   }
+  }
+ },
+ "blocked": null
+}

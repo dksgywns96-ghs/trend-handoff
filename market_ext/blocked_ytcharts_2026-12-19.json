@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-19",
+ "from": "총괄 비서 2",
+ "note": "ytcharts_2026-12-19.json 은 일부러 만들지 않음(빈 파일이면 🎵 음악 탭의 유튜브 차트가 비어 보일 수 있음 · keyword_rank/music_charts.py latest_ytcharts 가 가장 새 파일을 씀)",
+ "blocked": [
+  {
+   "site": "charts.youtube.com",
+   "page": "https://charts.youtube.com/charts/TrendingVideos/us",
+   "seen": "reCAPTCHA 그림 고르기(계단) · 첫 쪽에서",
+   "action": "풀지 않고 이 회차 유튜브 차트 끝 · 내일 9시 다시",
+   "at": "2026-12-19T09:06+09:00"
+  }
+ ]
+}

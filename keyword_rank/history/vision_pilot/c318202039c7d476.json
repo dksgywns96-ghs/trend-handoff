@@ -1,0 +1,40 @@
+{
+ "url": "https://www.tiktok.com/@khaby.lame/video/7714392424071630094",
+ "platform": "TikTok",
+ "title": "The future looks bright",
+ "account": "khaby.lame",
+ "secs": 17,
+ "model": "gemini-flash-latest",
+ "took_s": 13,
+ "tokens": {
+  "in": 1866,
+  "out": 319
+ },
+ "at": "2026-12-14T15:47:20",
+ "title_only": {
+  "ko_title": "미래가 밝아 보이네",
+  "what": "말없이 표정과 손짓으로 웃기는 카비 레임의 짧은 영상입니다. 구체적인 내용은 확실하지 않음",
+  "why": "8,610만 조회로 buzzlytics 틱톡 주간 1위이고 이번 달 틱톡 목록에도 들었습니다",
+  "context": "카비 레임은 말 없이 과장된 손짓으로 복잡한 생활 꿀팁을 비꼬는 세계 최상위 틱톡커입니다",
+  "genre": "기타"
+ },
+ "vision": {
+  "what": "이마에 장착하는 소형 자동차 와이퍼 장치를 써서 비를 닦아내는 엉뚱한 발명품 영상과,\n이에 대해 카비 라메가 그냥 우산을 펼쳐 들며 특유의 표정을 짓는 패러디 쇼츠 영상입니다.",
+  "hook_3s": "대머리 남성이 관자놀이 쪽에 달린 스위치를 누르자 이마에 달린 미니 와이퍼가 작동하는 황당한 장면",
+  "genre": "기타",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "실제 인물들이 직접 촬영한 실사 코미디 영상"
+  },
+  "characters_ip_memes": [
+   "카비 라메(Khaby Lame) 밈"
+  ],
+  "sound": {
+   "speech": "없음",
+   "music": "기계 모터 작동음과 우산 펴는 소리에 어우러진 경쾌하고 유머러스한 배경 음악",
+   "mood": "익살스러운"
+  },
+  "format": "코미디 숏폼 / 패러디",
+  "length_note": "약 16초 길이로 기발한 장치 시연 후 카비 라메의 단순 명쾌한 해결책으로 이어지는 2단 구성"
+ }
+}

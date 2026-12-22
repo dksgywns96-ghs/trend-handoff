@@ -1,0 +1,1432 @@
+{
+ "read_at": "2026-12-16T14:47+09:00",
+ "source": "yt-dlp(계정 추적 맥 · 공개 정보 · 쿠키 X)",
+ "rule": "vosscore 주간 · 월간 · buzzlytics 주간 TikTok 최신 파일의 @작성자/video/번호 · 순위 순 합쳐 50개까지 · 하루 1번 · 5~9초 쉼 · 막힘 2번이면 그날 멈춤",
+ "items": {
+  "7717667717792271646": {
+   "url": "https://www.tiktok.com/@zachking/video/7717667717792271646",
+   "views": 29500000,
+   "likes": 2700000,
+   "comments": 17800,
+   "published": "2026-12-10",
+   "author": "zachking",
+   "desc": "Is this the #backrooms ? ",
+   "create": 1796909556,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oQWAk117lEhIVALjfHRQsfIAANI5AveAkPUGIm~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=mSbGXOUhHTC6ohGaqZ4akR38ZLo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:40+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 1,
+     "views": 27600000,
+     "likes": null,
+     "posted": null
+    }
+   },
+   "at": "2026-12-16T14:40+09:00",
+   "vph": 459677,
+   "vph_hours": 4.1,
+   "vph_src": "diff",
+   "vph_avg": 216709,
+   "age_h": 136.1,
+   "vph_metric": "views",
+   "age_x": 27.0
+  },
+  "7718858441019673886": {
+   "url": "https://www.tiktok.com/@mrbeast/video/7718858441019673886",
+   "views": 19100000,
+   "likes": 1900000,
+   "comments": 51300,
+   "published": "2026-12-14",
+   "author": "mrbeast",
+   "desc": "Come claim your money 😭",
+   "create": 1797186796,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oMecdaAdREYfgbWWAmCoQyQ9fZIYXCIqaDtjPF~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=pfyyp9TEd7Oml%2BVrWgcdUu6rAQY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:40+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 1,
+     "views": 15900000,
+     "likes": 1600000,
+     "posted": "2026-12-13"
+    },
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 2,
+     "views": 13600000,
+     "likes": null,
+     "posted": null
+    }
+   },
+   "at": "2026-12-16T14:40+09:00",
+   "vph": 775131,
+   "vph_hours": 4.1,
+   "vph_src": "diff",
+   "vph_avg": 323088,
+   "age_h": 59.1,
+   "vph_metric": "views",
+   "age_x": 91.6
+  },
+  "7718838993680370977": {
+   "url": "https://www.tiktok.com/@khalifi27125/video/7718838993680370977",
+   "views": 15300000,
+   "likes": 968500,
+   "comments": 20000,
+   "published": "2026-12-14",
+   "author": "khalifi27125",
+   "desc": "الوعل الجبلي سيد المنحدرات الذي لا يسقط! #اللهم_صلي_على_نبينا_محمد💓🕋📿 #اللهم_لك_الحمد_ولك_الشكر #videoviral #tik_tok #explore ",
+   "create": 1797182262,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oIkruWLXAAApAR1vQIF8H0mD7fQnVvtEDECAeQ~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/o4tDFC6AtEhAzALeIAAvEfO7m0HyrQAkZDgRQN.image?dr=14573&x-expires=1797570000&x-signature=vPyz3%2Bb5Q0vMZqsSLE3TC2nfKyI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:40+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 2,
+     "views": 12700000,
+     "likes": 808700,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:40+09:00",
+   "vph": 629032,
+   "vph_hours": 4.1,
+   "vph_src": "diff",
+   "vph_avg": 253417,
+   "age_h": 60.4,
+   "vph_metric": "views",
+   "age_x": 74.3
+  },
+  "7718066614389755157": {
+   "url": "https://www.tiktok.com/@officialokezone/video/7718066614389755157",
+   "views": 11600000,
+   "likes": 187900,
+   "comments": 3969,
+   "published": "2026-12-12",
+   "author": "officialokezone",
+   "desc": "Gagal membawa kabur motor setelah terjatuh, satu dari dua pelaku curanmor di Kota Bekasi, Jawa Barat, justru menodongkan senjata api kepada pemilik motor yang memergoki aksinya. Tak ingin mengambil risiko menjadi korban penembakan, korban akhirnya mengurungkan niat menangkap pelaku. Keduanya pun lan",
+   "create": 1797033600,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8AT8AlxYaA5UIAwAAcnEI41AavFKNiDZ3Bia~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=W681w1lhDCIJmxToLttR%2FtsJ0GE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:40+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 4,
+     "views": 8600000,
+     "likes": 138000,
+     "posted": "2026-12-12"
+    }
+   },
+   "at": "2026-12-16T14:40+09:00",
+   "vph": 725806,
+   "vph_hours": 4.1,
+   "vph_src": "diff",
+   "vph_avg": 105140,
+   "age_h": 110.3,
+   "vph_metric": "views",
+   "age_x": 42.6
+  },
+  "7717042080157011218": {
+   "url": "https://www.tiktok.com/@kimberly.loaiza/video/7717042080157011218",
+   "views": 8100000,
+   "likes": 1300000,
+   "comments": 4447,
+   "published": "2026-12-09",
+   "author": "kimberly.loaiza",
+   "desc": "Me explican la obsesión que tenía con esa pose 🫪 ",
+   "create": 1796763883,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-i-photomode-sg/99336cf975cc42b4a0235cd2040346cf~tplv-photomode-image.jpeg?dr=14555&x-expires=1797570000&x-signature=mMVGF1MU9zzLCqVx0DixS4XcbP4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+   "read_at": "2026-12-16T14:40+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 5,
+     "views": 7500000,
+     "likes": 1300000,
+     "posted": "2026-12-08"
+    }
+   },
+   "at": "2026-12-16T14:40+09:00",
+   "vph": 145161,
+   "vph_hours": 4.1,
+   "vph_src": "diff",
+   "vph_avg": 45869,
+   "age_h": 176.6,
+   "vph_metric": "views",
+   "age_x": 4.4
+  },
+  "7718893811782470913": {
+   "url": "https://www.tiktok.com/@artthuroficial_/video/7718893811782470913",
+   "views": 8900000,
+   "likes": 729900,
+   "comments": 10100,
+   "published": "2026-12-14",
+   "author": "artthuroficial_",
+   "desc": "TikTok video #7718893811782470913",
+   "create": 1797195029,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMwEOHAAvF80ACcAMrtSRDgAUEIgfB3DQfBRJT~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=QSMuuaZ30XJ7pzw6WludlBPXQxw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:40+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 3,
+     "views": 7400000,
+     "likes": 619900,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:40+09:00",
+   "vph": 362903,
+   "vph_hours": 4.1,
+   "vph_src": "diff",
+   "vph_avg": 156609,
+   "age_h": 56.8,
+   "vph_metric": "views",
+   "age_x": 42.9
+  },
+  "7717098585434705182": {
+   "url": "https://www.tiktok.com/@pawchio_tales/video/7717098585434705182",
+   "views": 5900000,
+   "likes": 1100000,
+   "comments": 2988,
+   "published": "2026-12-09",
+   "author": "pawchio_tales",
+   "desc": "cuteeeee#cat #catsoftiktok #pet #petsoftiktok #fyp ",
+   "create": 1796777041,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/owFYmZIiAEIgAI1EbBi1ApABAmKjAiMEfFjCHx~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=1kKiNHIIKP430wRYH3J6ed6H890%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 6,
+     "views": 5600000,
+     "likes": 1100000,
+     "posted": "2026-12-09"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 72289,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 34113,
+   "age_h": 173.0,
+   "vph_metric": "views",
+   "age_x": 2.2
+  },
+  "7718975026317348109": {
+   "url": "https://www.tiktok.com/@giannamjoyce/video/7718975026317348109",
+   "views": 5700000,
+   "likes": 513300,
+   "comments": 1639,
+   "published": "2026-12-14",
+   "author": "giannamjoyce",
+   "desc": "TikTok video #7718975026317348109",
+   "create": 1797213942,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/owmfU0AQIfGAfQaLToKfAYTEFMAcNiDcIUv6et~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=iow%2BYS9emi8E9YKYqeHM678wl6I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 4,
+     "views": 4500000,
+     "likes": 416000,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 289157,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 110479,
+   "age_h": 51.6,
+   "vph_metric": "views",
+   "age_x": 34.2
+  },
+  "7718186321310698766": {
+   "url": "https://www.tiktok.com/@mikaylanogueira/video/7718186321310698766",
+   "views": 5000000,
+   "likes": 546400,
+   "comments": 5273,
+   "published": "2026-12-12",
+   "author": "mikaylanogueira",
+   "desc": "2026, you were amazing ❤️",
+   "create": 1797030312,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oEwHSQMQDVYAIBAygEf1AdJokFZDjrDEBxQRf5~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=O0e4jPoXLzvwDFM5Y6XCMtCTA1Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 7,
+     "views": 4300000,
+     "likes": 475000,
+     "posted": "2026-12-11"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 168675,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 48731,
+   "age_h": 102.6,
+   "vph_metric": "views",
+   "age_x": 9.9
+  },
+  "7718052789556907272": {
+   "url": "https://www.tiktok.com/@yasminartdrawing/video/7718052789556907272",
+   "views": 7000000,
+   "likes": 240400,
+   "comments": 584,
+   "published": "2026-12-11",
+   "author": "yasminartdrawing",
+   "desc": "Easy DIY Confetti POPPER 💖✨ #diy #craft #creative ",
+   "create": 1796999204,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYA7aPRAIixBAYACRwCcAchlBAIEM3IBn9Eli~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=wXlheABYiYlItqmFCIl2JNcohig%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 8,
+     "views": 4300000,
+     "likes": 142000,
+     "posted": "2026-12-11"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 650602,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 62927,
+   "age_h": 111.2,
+   "vph_metric": "views",
+   "age_x": 38.2
+  },
+  "7718953096247807246": {
+   "url": "https://www.tiktok.com/@imtekin/video/7718953096247807246",
+   "views": 5400000,
+   "likes": 418700,
+   "comments": 2995,
+   "published": "2026-12-14",
+   "author": "imtekin",
+   "desc": "Which one do you think your kid would pick?? 😂🤷‍♂️ #fyp #tiktok #prank #fy #iphone ",
+   "create": 1797208844,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oIAAnQATfbWAeanOy0IHELPIjHwGnAYkWIeAWR~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=CkgGuVVfDfuYTRkEZjG6vd6PBC8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 5,
+     "views": 4200000,
+     "likes": 334500,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 289157,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 101864,
+   "age_h": 53.0,
+   "vph_metric": "views",
+   "age_x": 34.2
+  },
+  "7717740580343794977": {
+   "url": "https://www.tiktok.com/@rmnftbl/video/7717740580343794977",
+   "views": 4500000,
+   "likes": 99400,
+   "comments": 334,
+   "published": "2026-12-11",
+   "author": "rmnftbl",
+   "desc": "Paquetá dance celebrations 🔥☠️ #paqueta #dance #celebration #fyp #viral ",
+   "create": 1796926522,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/ow3axgTAEE7FiBBBAAncAIGap0PAaKqm6ji6r~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=zgwG7tliQ7iqS0UDP5ICbZyKaKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 9,
+     "views": 4099999,
+     "likes": 85900,
+     "posted": "2026-12-10"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 96386,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 34238,
+   "age_h": 131.4,
+   "vph_metric": "views",
+   "age_x": 5.7
+  },
+  "7717239183030357278": {
+   "url": "https://www.tiktok.com/@sportfrenzy50/video/7717239183030357278",
+   "views": 5600000,
+   "likes": 260800,
+   "comments": 945,
+   "published": "2026-12-09",
+   "author": "sportfrenzy50",
+   "desc": "The most unbelievable gymnastics recovery ever! 🤸‍♀️#Gymnastics #Gymnast #GymnasticsHighlights #usa #sportsskills ",
+   "create": 1796809781,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/ogQEEpTwiiAdWGBAIRgBVfFlSSJYJ6rZGEufBD~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=fvEc9qgioFOsFKrNJbvBbZodiqY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:41+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 10,
+     "views": 3600000,
+     "likes": 178000,
+     "posted": "2026-12-09"
+    }
+   },
+   "at": "2026-12-16T14:41+09:00",
+   "vph": 481928,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 34176,
+   "age_h": 163.9,
+   "vph_metric": "views",
+   "age_x": 28.3
+  },
+  "7717950604244438285": {
+   "url": "https://www.tiktok.com/@foodiefantasia520/video/7717950604244438285",
+   "views": 7700000,
+   "likes": 406000,
+   "comments": 3618,
+   "published": "2026-12-11",
+   "author": "foodiefantasia520",
+   "desc": "Pro Skills vs. Pure Chaos! Who Actually Takes Home the Savannah High Diving Crown? 💦🔥 #ViralAnimals #FunnyMoments #SavannahComedy #AnimalKingdom #CrazyAnimals #NatureComedy #SavannahMadness #AnimalComedy #UnexpectedMoments #WildTrouble #FunnyWildlife #AnimalPranks #WildlifeComedy #WildAnimals #Funny",
+   "create": 1796975420,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oofxuAMP1kAqAQgWBNW8HEAfrqeAWcQ1rAMIEN~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=oSPxVRX%2BO%2BZ7ETKGZdiQbm3RQfw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 11,
+     "views": 3600000,
+     "likes": 190000,
+     "posted": "2026-12-11"
+    }
+   },
+   "at": "2026-12-16T14:42+09:00",
+   "vph": 984000,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 65329,
+   "age_h": 117.9,
+   "vph_metric": "views",
+   "age_x": 57.7
+  },
+  "7718033984633982222": {
+   "url": "https://www.tiktok.com/@nbcchicago/video/7718033984633982222",
+   "views": 3400000,
+   "likes": 500000,
+   "comments": 3764,
+   "published": "2026-12-11",
+   "author": "nbcchicago",
+   "desc": "Abandoned by his mother and comforted by a stuffed orangutan, Punch the baby monkey captured hearts around the world. Now, the beloved viral sensation has died at just 16 months old. ⠀ Born at a zoo in Japan, Punch was rejected by his mother shortly after birth and raised by zookeepers, who gave him",
+   "create": 1796994825,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/o4LNDeAkGOYsLEGAV3I7eGIhbFIQ9eYAt2Ge4T~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=foCYSMPZgNYuqVw%2BfHFZK8RXjh0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 12,
+     "views": 3000000,
+     "likes": 451000,
+     "posted": "2026-12-11"
+    }
+   },
+   "at": "2026-12-16T14:42+09:00",
+   "vph": 96000,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 30230,
+   "age_h": 112.5,
+   "vph_metric": "views",
+   "age_x": 5.6
+  },
+  "7717690492766522642": {
+   "url": "https://www.tiktok.com/@duolingobrasil/video/7717690492766522642",
+   "views": 3100000,
+   "likes": 484900,
+   "comments": 4792,
+   "published": "2026-12-11",
+   "author": "duolingobrasil",
+   "desc": "dia 10 de dezembro e o menor teteu ta oficialmente descongelado pra cantar dingo bell pra vocês #duolingobrasil ",
+   "create": 1796914853,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8T7vVhnBIwq9a2eAviFu2ImgAPF1YAIinwcCj~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=sofcVrnpvRo1fTdTKZlUrt5pgbk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 13,
+     "views": 2900000,
+     "likes": 468000,
+     "posted": "2026-12-10"
+    }
+   },
+   "at": "2026-12-16T14:42+09:00",
+   "vph": 48000,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 23016,
+   "age_h": 134.7,
+   "vph_metric": "views",
+   "age_x": 2.8
+  },
+  "7718958318701530398": {
+   "url": "https://www.tiktok.com/@galaxyrestore168/video/7718958318701530398",
+   "views": 3600000,
+   "likes": 230700,
+   "comments": 3183,
+   "published": "2026-12-14",
+   "author": "galaxyrestore168",
+   "desc": "Checking so many phones #phone #samsung #iphone #tiktok #viral ",
+   "create": 1797210041,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oMLE2AFHyIDZEiAA2MAAfwEurfQSRKrEVAYzPC~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=Pqel5LFKBORxri%2BT%2F3Wq%2BOrgAho%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 7,
+     "views": 2800000,
+     "likes": 178100,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:42+09:00",
+   "vph": 192000,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 68323,
+   "age_h": 52.7,
+   "vph_metric": "views",
+   "age_x": 22.7
+  },
+  "7718597889546669333": {
+   "url": "https://www.tiktok.com/@nepaltube_australia/video/7718597889546669333",
+   "views": 3100000,
+   "likes": 229100,
+   "comments": 4340,
+   "published": "2026-12-13",
+   "author": "nepaltube_australia",
+   "desc": "अब नेपालमा #news #nepaltube #nepali #nepal ",
+   "create": 1797126134,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM3YTLURIgBgAed5e3e9sJvAGJF9sGkSGLgeGT~tplv-tiktokx-dmt-logom:tos-alisg-i-0068/oka0fsAQIEicQiAGe7sR7DfKdQOOkuAfAAcFAG.image?dr=14573&x-expires=1797570000&x-signature=l6eOIq7zFUlKVGTJK4lYHe6hm6o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 14,
+     "views": 2800000,
+     "likes": 210000,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:42+09:00",
+   "vph": 72000,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 40789,
+   "age_h": 76.0,
+   "vph_metric": "views",
+   "age_x": 4.2
+  },
+  "7716920679144148230": {
+   "url": "https://www.tiktok.com/@mindcerq/video/7716920679144148230",
+   "views": null,
+   "likes": null,
+   "published": "2026-12-08T22:13+09:00",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 15,
+     "views": 2600000,
+     "likes": 143000,
+     "posted": "2026-12-08"
+    }
+   },
+   "error": "ERROR: [TikTok] 7716920679144148230: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling o",
+   "at": "2026-12-16T14:42+09:00"
+  },
+  "7718252213017054485": {
+   "url": "https://www.tiktok.com/@imyr.m4rcky/video/7718252213017054485",
+   "views": 3000000,
+   "likes": 630100,
+   "comments": 3501,
+   "published": "2026-12-12",
+   "author": "imyr.m4rcky",
+   "desc": "Ito na update sa dilaw na payong guys!!#dilawnapayong #angdilawnapayong #sadstrory #pinoysadstory #migo ",
+   "create": 1797045638,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/os91eXfFGgxwoychAuLT4HjDsCeDWzDgIuADIO~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=vEwLI1RAezOIpLMrcGbBp4%2Bu3tc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 16,
+     "views": 2500000,
+     "likes": 538000,
+     "posted": "2026-12-12"
+    }
+   },
+   "at": "2026-12-16T14:42+09:00",
+   "vph": 120000,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 30501,
+   "age_h": 98.4,
+   "vph_metric": "views",
+   "age_x": 7.0
+  },
+  "7719029133266685198": {
+   "url": "https://www.tiktok.com/@hiitious/video/7719029133266685198",
+   "views": null,
+   "likes": null,
+   "published": "2026-12-14T14:35+09:00",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 8,
+     "views": 2400000,
+     "likes": 40600,
+     "posted": "2026-12-14"
+    }
+   },
+   "error": "ERROR: [TikTok] 7719029133266685198: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling o",
+   "at": "2026-12-16T14:43+09:00"
+  },
+  "7719131414079311137": {
+   "url": "https://www.tiktok.com/@togivlogs/video/7719131414079311137",
+   "views": 3300000,
+   "likes": 275600,
+   "comments": 909,
+   "published": "2026-12-14",
+   "author": "togivlogs",
+   "desc": "Togi bought pokemon packs😭",
+   "create": 1797250353,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oQC3TLPIx40XveffZNvgA8YfEfBauSeggS4ygt~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=EcqVZ3SGF7MBsDPf4Wk43UwLX5c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 6,
+     "views": 2300000,
+     "likes": 192100,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:43+09:00",
+   "vph": 239044,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 79494,
+   "age_h": 41.5,
+   "vph_metric": "views",
+   "age_x": 28.2
+  },
+  "7718848729012309268": {
+   "url": "https://www.tiktok.com/@neso_55/video/7718848729012309268",
+   "views": 2500000,
+   "likes": 244800,
+   "comments": 590,
+   "published": "2026-12-14",
+   "author": "neso_55",
+   "desc": "#explore #viral #xyzbca #foryou #foryoupage تعريف برج المملكة  يُعد برج المملكة من أشهر المعالم الحضارية والسياحية في مدينة الرياض، عاصمة المملكة العربية السعودية، ويتميز بتصميمه المعماري الفريد الذي يجمع بين الحداثة والفخامة. يقع البرج في قلب مدينة الرياض، ويُعتبر من الرموز البارزة التي تعكس التطور",
+   "create": 1797184527,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osEjWT2ejWIp4oDfCfG9rdLb3CDPAA0QAIu6QI~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=nJtNXoEvUTeVz%2FKcPZnpRhVVjuA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 10,
+     "views": 2300000,
+     "likes": 222000,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:43+09:00",
+   "vph": 47809,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 41809,
+   "age_h": 59.8,
+   "vph_metric": "views",
+   "age_x": 5.6
+  },
+  "7716905259540466974": {
+   "url": "https://www.tiktok.com/@news.fox2/video/7716905259540466974",
+   "views": 3400000,
+   "likes": 139900,
+   "comments": 709,
+   "published": "2026-12-08",
+   "author": "news.fox2",
+   "desc": "#DIY #diyprojects #homedecor #creativity #craft ",
+   "create": 1796732050,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/ospIAdiECXq9ib1ZBifLCJiFXByJvBA6IBA0kq~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=W03PDXlYiT8fXMrswmLGGvJKc0g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 17,
+     "views": 2300000,
+     "likes": 85900,
+     "posted": "2026-12-08"
+    }
+   },
+   "at": "2026-12-16T14:43+09:00",
+   "vph": 262948,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 18330,
+   "age_h": 185.5,
+   "vph_metric": "views",
+   "age_x": 7.9
+  },
+  "7718951619328478478": {
+   "url": "https://www.tiktok.com/@vietdiamond_/video/7718951619328478478",
+   "views": 3000000,
+   "likes": 189800,
+   "comments": 8367,
+   "published": "2026-12-14",
+   "author": "vietdiamond_",
+   "desc": "My new toy  #fyp #viral #rich #makeup",
+   "create": 1797208499,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oELfzFmpAbtRdDnvQsODxVoso0EEHruSgHBfQL~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=aHVtyDBPNXktq%2F1i%2BMzkSPzbUIk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 9,
+     "views": 2200000,
+     "likes": 136300,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:43+09:00",
+   "vph": 191235,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 56454,
+   "age_h": 53.1,
+   "vph_metric": "views",
+   "age_x": 22.6
+  },
+  "7717606927026556181": {
+   "url": "https://www.tiktok.com/@rotoichoi/video/7717606927026556181",
+   "views": 2400000,
+   "likes": 189200,
+   "comments": 538,
+   "published": "2026-12-10",
+   "author": "rotoichoi",
+   "desc": "Đừng quên +1 follow ủng hộ Rô nhé Ý tưởng kịch bản và animation được thực hiện bởi Rô",
+   "create": 1796895395,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUNECAFNEIDTz5AAf6AAfAEiW0QOroIDSAfN3F~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=PRCz%2F4xPiCHIW5avDpfAVXDBkkc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 18,
+     "views": 2200000,
+     "likes": 181000,
+     "posted": "2026-12-10"
+    }
+   },
+   "at": "2026-12-16T14:43+09:00",
+   "vph": 47809,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 17130,
+   "age_h": 140.1,
+   "vph_metric": "views",
+   "age_x": 2.8
+  },
+  "7717916996804939038": {
+   "url": "https://www.tiktok.com/@uniquediyhicks0/video/7717916996804939038",
+   "views": 5100000,
+   "likes": 161500,
+   "comments": 713,
+   "published": "2026-12-11",
+   "author": "uniquediyhicks0",
+   "desc": "#diy #amazing #ideas ",
+   "create": 1796967612,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/owAEDXE3DMrQfBep2oD4PIolVGGREwFAdvbE86~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=tirObIUf%2F2g58UuFluC6%2Bfx62v0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:43+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-16.json",
+     "rank": 20,
+     "views": 2200000,
+     "likes": 57500,
+     "posted": "2026-12-11"
+    }
+   },
+   "at": "2026-12-16T14:43+09:00",
+   "vph": 693227,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 42481,
+   "age_h": 120.1,
+   "vph_metric": "views",
+   "age_x": 40.7
+  },
+  "7718825500881210654": {
+   "url": "https://www.tiktok.com/@aistudio855/video/7718825500881210654",
+   "views": 2300000,
+   "likes": 108500,
+   "comments": 648,
+   "published": "2026-12-14",
+   "author": "aistudio855",
+   "desc": "#tiktokgrowthchallenge#fruitstory#foryoupage#aistory",
+   "create": 1797179125,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/osV7R03I3uj9BgkQ0CLWAGxGAcq6vIeeeYPIo6~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=h7rbDE0rSopb1u%2FhFBC1ft8Fz90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 11,
+     "views": 2100000,
+     "likes": 95700,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:44+09:00",
+   "vph": 47619,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 37512,
+   "age_h": 61.3,
+   "vph_metric": "views",
+   "age_x": 5.6
+  },
+  "7718934818800602398": {
+   "url": "https://www.tiktok.com/@linkinaction/video/7718934818800602398",
+   "views": 1700000,
+   "likes": 88100,
+   "comments": 169,
+   "published": "2026-12-14",
+   "author": "linkinaction",
+   "desc": "Real life. #fyp #viral #trending",
+   "create": 1797204575,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/owCKQUVRCEJygwDNEaAFHHmdQfK4r3EBADkqfA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=xjGeV3FpN%2BJrIkpGZOrN1jfG3pw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 12,
+     "views": 1500000,
+     "likes": 74900,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:44+09:00",
+   "vph": 47619,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 31340,
+   "age_h": 54.2,
+   "vph_metric": "views",
+   "age_x": 5.6
+  },
+  "7718892102670716182": {
+   "url": "https://www.tiktok.com/@rideordiejjtv/video/7718892102670716182",
+   "views": 3100000,
+   "likes": 244600,
+   "comments": 696,
+   "published": "2026-12-14",
+   "author": "rideordiejjtv",
+   "desc": "My brain really said WAKE UP, WE'RE FALLING! 😂 #hypnicjerk #sleepproblems #Relatablecomedy #comedyskits #fyp ",
+   "create": 1797194625,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUk6HSQRMQBgEAvFErwgbJDzFvfGAB4LoQ7fVN~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=uTjIDCNWToqvbQ5edyhqef1TJn0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 14,
+     "views": 1200000,
+     "likes": 91200,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:44+09:00",
+   "vph": 452381,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 54380,
+   "age_h": 57.0,
+   "vph_metric": "views",
+   "age_x": 53.5
+  },
+  "7718848845307825441": {
+   "url": "https://www.tiktok.com/@weresigned/video/7718848845307825441",
+   "views": null,
+   "likes": null,
+   "published": "2026-12-14T02:55+09:00",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 15,
+     "views": 1200000,
+     "likes": 93100,
+     "posted": "2026-12-13"
+    }
+   },
+   "error": "ERROR: [TikTok] 7718848845307825441: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling o",
+   "at": "2026-12-16T14:44+09:00"
+  },
+  "7718879720418446625": {
+   "url": "https://www.tiktok.com/@axel_dudee/video/7718879720418446625",
+   "views": 1400000,
+   "likes": 262200,
+   "comments": 6303,
+   "published": "2026-12-14",
+   "author": "axel_dudee",
+   "desc": "❤️‍🩹 #kindness #animetiktok #fyp #happy #vinlandsaga ",
+   "create": 1797191744,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/ooBeM8ehiQbwQDe7dAYAXUe9ICNfAAgMAaBACK~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=HNSH%2F6oNKCGoBR1GeuNPwVhccTw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 19,
+     "views": 967200,
+     "likes": 185500,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:44+09:00",
+   "vph": 103048,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 24218,
+   "age_h": 57.8,
+   "vph_metric": "views",
+   "age_x": 12.2
+  },
+  "7719044096916081953": {
+   "url": "https://www.tiktok.com/@paulineeee.crg/video/7719044096916081953",
+   "views": 1200000,
+   "likes": 250000,
+   "comments": 791,
+   "published": "2026-12-14",
+   "author": "paulineeee.crg",
+   "desc": "#CarGirl #vw #fyp #volkswagengolfgti #golf7gti ",
+   "create": 1797230032,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/o4AEfLdHiPfdGjAUjehDxMIsgMIqGI2QPWpXQW~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=JuscZCXxgdtKb6w6NqEsxpWDy7U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 17,
+     "views": 859500,
+     "likes": 176300,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:44+09:00",
+   "vph": 81071,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 25436,
+   "age_h": 47.2,
+   "vph_metric": "views",
+   "age_x": 9.6
+  },
+  "7719104342208417055": {
+   "url": "https://www.tiktok.com/@emma_bennett9/video/7719104342208417055",
+   "views": 1500000,
+   "likes": 19800,
+   "comments": 0,
+   "published": "2026-12-14",
+   "author": "emma_bennett9",
+   "desc": "One more toss” turns into the whole family joining in 😂🌈 Pick a color, toss it, and watch it stick! A little friendly competition for cozy nights and holiday get-togethers. Who’s getting competitive first? 🎄🎁 #StickyBalls #FamilyGameNight #FamilyFun #ChristmasGiftIdeas #StockingStuffers #PartyGames",
+   "create": 1797244092,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oAAENxlLIg0CVrHCAfODfEOVSzAFAA8AA3srQU~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=pASV0bApg%2Bs83sQtSor6kBGB9PA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 18,
+     "views": 778200,
+     "likes": 10100,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:44+09:00",
+   "vph": 171857,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 34658,
+   "age_h": 43.3,
+   "vph_metric": "views",
+   "age_x": 20.3
+  },
+  "7719099452820163854": {
+   "url": "https://www.tiktok.com/@rdbmk6/video/7719099452820163854",
+   "views": 1300000,
+   "likes": 54600,
+   "comments": 277,
+   "published": "2026-12-14",
+   "author": "rdbmk6",
+   "desc": "#fyp",
+   "create": 1797243017,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/owfrmuRYEhDHifSElwFRNI3IDMkYQgBi74FSJA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=JmvWRGvaqiJrAEymnaJVUTh%2BCTc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 20,
+     "views": 704300,
+     "likes": 24100,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 141273,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 29808,
+   "age_h": 43.6,
+   "vph_metric": "views",
+   "age_x": 16.7
+  },
+  "7719186725997743382": {
+   "url": "https://www.tiktok.com/@scottsreality/video/7719186725997743382",
+   "views": 3900000,
+   "likes": 33000,
+   "comments": 2150,
+   "published": "2026-12-15",
+   "author": "scottsreality",
+   "desc": "Which egg would you eat? 🥚👀",
+   "create": 1797307200,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIIGWQAe0RjBEFSvuF5Lj2AAIAIzgfAE0AeLrD~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=whDZNIIyZUO362ZjHtl8MGcKBgQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 13,
+     "views": 518400,
+     "likes": 6184,
+     "posted": "2026-12-15"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 801960,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 102716,
+   "age_h": 38.0,
+   "vph_metric": "views",
+   "age_x": 94.8
+  },
+  "7719398687608278294": {
+   "url": "https://www.tiktok.com/@foo_tball_cr1/video/7719398687608278294",
+   "views": 870200,
+   "likes": 52600,
+   "comments": 543,
+   "published": "2026-12-15",
+   "author": "foo_tball_cr1",
+   "desc": "Ronaldo jr haircut like Cristiano Ronaldo 💈#Ronaldo jr #fyp #foryoupage #haircut #cristianoronaldojr ",
+   "create": 1797312589,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oA5QGeUTIIPIQE0egCWALDBgIWjZAe6KEL0RiM~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=C3o0QkYuGQFuHLEuEm5puzE7rdM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 16,
+     "views": 427600,
+     "likes": 22600,
+     "posted": "2026-12-15"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 104964,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 35870,
+   "age_h": 24.3,
+   "vph_metric": "views",
+   "age_x": 12.4
+  },
+  "7709552172706336014": {
+   "url": "https://www.tiktok.com/@zotik_6/video/7709552172706336014",
+   "views": 122600000,
+   "likes": 9300000,
+   "comments": 56300,
+   "published": "2026-11-19",
+   "author": "zotik_6",
+   "desc": "Странный он какой то",
+   "create": 1795020034,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/oYQIBfd9LATjDHmICnzEAICk1HfFIdmPVlRfAz~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=T1GNwkITh4tyPngskcc7hePrbbs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 2,
+     "views": 122300000,
+     "likes": 9200000,
+     "posted": "2026-11-18"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 71231,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 185453,
+   "age_h": 661.1,
+   "vph_metric": "views",
+   "age_x": 2.1
+  },
+  "7719222276566125837": {
+   "url": "https://www.tiktok.com/@0ldenburger/video/7719222276566125837",
+   "views": 1300000,
+   "likes": 66200,
+   "comments": 246,
+   "published": "2026-12-15",
+   "author": "0ldenburger",
+   "desc": "Современный ковбой😎",
+   "create": 1797271533,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/o8XPuWHIQgpgAzQxFA81ox1AjflKWMkfHW9fCP~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=f%2F7gTrLkBt9VopVtxddx5M2Bul8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 21,
+     "views": 554100,
+     "likes": 28600,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 176893,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 36446,
+   "age_h": 35.7,
+   "vph_metric": "views",
+   "age_x": 20.9
+  },
+  "7710725081399397662": {
+   "url": "https://www.tiktok.com/@nataliireynoldss/video/7710725081399397662",
+   "views": 107900000,
+   "likes": 10300000,
+   "comments": 296000,
+   "published": "2026-11-22",
+   "author": "nataliireynoldss",
+   "desc": "cleaning my boyfriends PS5 ❤️",
+   "create": 1795293100,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/o4XGLJmPfR9AJA9HQAA1Ie8VUfBesgA1VQqGAM~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=7wpNTAu4hFXvIzeNUNHwCcENmDs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 3,
+     "views": 107600000,
+     "likes": 10300000,
+     "posted": "2026-11-21"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 71231,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 184373,
+   "age_h": 585.2,
+   "vph_metric": "views",
+   "age_x": 2.1
+  },
+  "7719326822982372647": {
+   "url": "https://www.tiktok.com/@3dclarkk/video/7719326822982372647",
+   "views": 1200000,
+   "likes": 117400,
+   "comments": 279,
+   "published": "2026-12-15",
+   "author": "3dclarkk",
+   "desc": "He wanted to be the mogger 🤣#OnRegardeQuoi ",
+   "create": 1797295900,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oYIAeCEIxSDARaQ08jAaFtgDfhmAArIEjrEbjt~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=m6abxf%2FuuNmQI5KIWRArO%2FvZ5r8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:45+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 23,
+     "views": 402200,
+     "likes": 42600,
+     "posted": "2026-12-15"
+    }
+   },
+   "at": "2026-12-16T14:45+09:00",
+   "vph": 189202,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 41511,
+   "age_h": 28.9,
+   "vph_metric": "views",
+   "age_x": 22.4
+  },
+  "7714392424071630094": {
+   "url": "https://www.tiktok.com/@khaby.lame/video/7714392424071630094",
+   "views": 99100000,
+   "likes": 6300000,
+   "comments": 77900,
+   "published": "2026-12-02",
+   "author": "khaby.lame",
+   "desc": "The future looks bright #learnfromkhaby #comedy ",
+   "create": 1796146965,
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oQg9EIfDVIw4R3rERB16EDfwPBxAaEbyFDgWIA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=BS6fJ%2FL42VQfhhSCqiv0KoeSZyg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 4,
+     "views": 98400000,
+     "likes": 6200000,
+     "posted": "2026-12-01"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 165354,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 284723,
+   "age_h": 348.1,
+   "vph_metric": "views",
+   "age_x": 5.0
+  },
+  "7717449906276879630": {
+   "url": "https://www.tiktok.com/@anwar/video/7717449906276879630",
+   "views": 841300,
+   "likes": 57300,
+   "comments": 594,
+   "published": "2026-12-15",
+   "author": "anwar",
+   "desc": "Gender reveal gone wrong 😳",
+   "create": 1797285600,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/ockDUAaAEA1AQeFAWjtAUxefjPnjEoIMzIH16E~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=jjfB2BcBMGFV6GZNpyDL%2F9eGrg4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 24,
+     "views": 429200,
+     "likes": 31100,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 97346,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 5597,
+   "age_h": 150.3,
+   "vph_metric": "views",
+   "age_x": 5.7
+  },
+  "7715653287764102431": {
+   "url": "https://www.tiktok.com/@ishowspeed/video/7715653287764102431",
+   "views": 99300000,
+   "likes": 16500000,
+   "comments": 246500,
+   "published": "2026-12-05",
+   "author": "ishowspeed",
+   "desc": "#ishowspeed @Balun ",
+   "create": 1796440548,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-0068-tx/osefnjzAHUCIjuA3hxGUkWQeJQlLKAjlwLkIQx~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=KVrgLFnn9%2F79KIsLRdoBNqU2CTc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 5,
+     "views": 97500000,
+     "likes": 16300000,
+     "posted": "2026-12-05"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 425197,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 372593,
+   "age_h": 266.5,
+   "vph_metric": "views",
+   "age_x": 12.8
+  },
+  "7718915548112801063": {
+   "url": "https://www.tiktok.com/@karadlanio/video/7718915548112801063",
+   "views": 1000000,
+   "likes": 59700,
+   "comments": 1021,
+   "published": "2026-12-14",
+   "author": "karadlanio",
+   "desc": "TikTok video #7718915548112801063",
+   "create": 1797200095,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/oEIfQADARG4HAdDrwFAVfEPQ4j6EXEAQmnxNCT~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/osIxsvQgM8ALcIjMBfjdlPelAGGnGFAgjAaWke.image?dr=14573&x-expires=1797570000&x-signature=%2BGUE9CSbojyUZgFqokb4VdVcnEA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 25,
+     "views": 787500,
+     "likes": 47600,
+     "posted": "2026-12-13"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 50197,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 18010,
+   "age_h": 55.5,
+   "vph_metric": "views",
+   "age_x": 5.9
+  },
+  "7712950891992698134": {
+   "url": "https://www.tiktok.com/@justlennygta6/video/7712950891992698134",
+   "views": 91900000,
+   "likes": 8900000,
+   "comments": 50400,
+   "published": "2026-11-28",
+   "author": "justlennygta6",
+   "desc": "First time flipping a pancake… rate my flip out of 10 : ",
+   "create": 1795811327,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0YLfADLFqATE6JROjR6ADoILjJIIIBfAW8eEE~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=Z0KKEyFxM3I8XdOlGeYDs5aIhVM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 6,
+     "views": 91000000,
+     "likes": 8800000,
+     "posted": "2026-11-27"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 212850,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 208254,
+   "age_h": 441.3,
+   "vph_metric": "views",
+   "age_x": 6.4
+  },
+  "7719386746684951839": {
+   "url": "https://www.tiktok.com/@zorm_dinoguru/video/7719386746684951839",
+   "views": 317000,
+   "likes": 7852,
+   "comments": 92,
+   "published": "2026-12-15",
+   "author": "zorm_dinoguru",
+   "desc": "Evolution of MOSASAURUS 🔥🦈 • Jurassic World #mosasaurus #dinosaur #jurassicworld #viral #shorts The evolution of Mosasaurus throughout all four Jurassic World movies (2015–2025). Featuring four versions of Lady Gaga’s “Bad Romance,” epic beat drops, cinematic transitions, and pure Mosasaurus aura. 🌊",
+   "create": 1797309803,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oMZgIGD81EKACAi2xBkiNAKiI6BAElA60AfkW6~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=4l%2FgN3z74HRHfvOwFNKyl6jQX9Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 26,
+     "views": 269800,
+     "likes": 6658,
+     "posted": "2026-12-15"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 11150,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 12655,
+   "age_h": 25.0,
+   "vph_metric": "views",
+   "age_x": 1.3
+  },
+  "7718013952751488259": {
+   "url": "https://www.tiktok.com/@justlennygta6/video/7718013952751488259",
+   "views": 130600000,
+   "likes": 12000000,
+   "comments": 91000,
+   "published": "2026-12-11",
+   "author": "justlennygta6",
+   "desc": "My phone lit up something :",
+   "create": 1796990164,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okcbGpTEhUjsAIbI2DFWA5QDAIIi4LNNfeNIeo~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=TnQbCf8fq%2BbwDULi%2FD3bex2IuFk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:46+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 7,
+     "views": 88300000,
+     "likes": 8400000,
+     "posted": "2026-12-11"
+    }
+   },
+   "at": "2026-12-16T14:46+09:00",
+   "vph": 9992126,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 1147280,
+   "age_h": 113.8,
+   "vph_metric": "views",
+   "age_x": 586.2
+  },
+  "7718955322366381326": {
+   "url": "https://www.tiktok.com/@somachhaya/video/7718955322366381326",
+   "views": 524200,
+   "likes": 195800,
+   "comments": 9663,
+   "published": "2026-12-14",
+   "author": "somachhaya",
+   "desc": "TikTok video #7718955322366381326",
+   "create": 1797209350,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast5-p-85c255-tx/o4QfDWfaPgTIgPgHHJgQHpoePZ4ACLQGCpkCsn~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=AaKroB7OEFHfE4DflQ8ow7a9JsM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:47+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-16.json",
+     "rank": 27,
+     "views": 511000,
+     "likes": 187300,
+     "posted": "2026-12-14"
+    }
+   },
+   "at": "2026-12-16T14:47+09:00",
+   "vph": 3106,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 9897,
+   "age_h": 53.0,
+   "vph_metric": "views",
+   "age_x": 0.4
+  },
+  "7711126367533878548": {
+   "url": "https://www.tiktok.com/@the_goodfilms/video/7711126367533878548",
+   "views": 88000000,
+   "likes": 19000000,
+   "comments": 62700,
+   "published": "2026-11-23",
+   "author": "the_goodfilms",
+   "desc": "Sometimes, a two-minute film can say more about love than an entire feature. Thursday Appointment (2019) is a beautiful Iranian short film that tells a simple but deeply moving story about love, kindness, and the people we carry with us even after they’re gone. Set on the busy streets of Tehran, the",
+   "create": 1795386522,
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYcjg4IwDMAT2n1eftWiDjWKYIfAAC9BgO8mGQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797570000&x-signature=h7wFiX%2B%2BhBtZlOogI46QPm3sSlA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+   "read_at": "2026-12-16T14:47+09:00",
+   "listed": {
+    "vosscore_monthly": {
+     "file": "vosscore_tiktok_monthly_2026-12-16.json",
+     "rank": 8,
+     "views": 87600000,
+     "likes": 18900000,
+     "posted": "2026-11-22"
+    }
+   },
+   "at": "2026-12-16T14:47+09:00",
+   "vph": 94229,
+   "vph_hours": 4.2,
+   "vph_src": "diff",
+   "vph_avg": 157338,
+   "age_h": 559.3,
+   "vph_metric": "views",
+   "age_x": 2.8
+  }
+ },
+ "blocked": null
+}

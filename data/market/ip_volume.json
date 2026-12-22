@@ -1,0 +1,644 @@
+{
+ "version": 1,
+ "updated": "2026-12-22T09:59",
+ "week_of": "2026-12-22",
+ "basis_note": "basis 'lpi' = Let's Play Index 의 플레이 영상 수 · 조회(그 사이트 DB) · 'sample' = 우리가 모은 표본 영상 수 · 지금 조회수 합. 두 기준을 한 막대에서 섞어 비교하지 마세요.",
+ "ips": {
+  "Fortnite": {
+   "youtube": {
+    "videos_7d": 437,
+    "views_7d": 7779547,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 21,
+    "sample_views_7d": 87080835
+   },
+   "instagram": {
+    "videos_7d": 3,
+    "views_7d": 13409830,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Roblox": {
+   "youtube": {
+    "videos_7d": 1468,
+    "views_7d": 41827801,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 138,
+    "sample_views_7d": 186245017
+   },
+   "tiktok": {
+    "videos_7d": 2,
+    "views_7d": 130876074,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 2,
+    "views_7d": 19529828,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 1,
+    "views_7d": 1446000,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Spider-Man": {
+   "youtube": {
+    "videos_7d": 10,
+    "views_7d": 47900199,
+    "prev_videos_7d": 13,
+    "prev_views_7d": 46287503,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 3,
+    "views_7d": 12083182,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "GTA 6 / GTA": {
+   "youtube": {
+    "videos_7d": 1510,
+    "views_7d": 15389418,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 35,
+    "sample_views_7d": 138614243
+   },
+   "tiktok": {
+    "videos_7d": 2,
+    "views_7d": 21800000,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 12,
+    "views_7d": 37690807,
+    "prev_videos_7d": 4,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "League of Legends": {
+   "youtube": {
+    "videos_7d": 233,
+    "views_7d": 2539741,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 10,
+    "sample_views_7d": 32025082
+   },
+   "instagram": {
+    "videos_7d": 2,
+    "views_7d": 62324174,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 2,
+    "views_7d": 7171231,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Zenless Zone Zero": {
+   "youtube": {
+    "videos_7d": 5,
+    "views_7d": 2114704,
+    "prev_videos_7d": 1,
+    "prev_views_7d": 182362,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 3,
+    "views_7d": 6267701,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Minecraft": {
+   "youtube": {
+    "videos_7d": 669,
+    "views_7d": 25822280,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 121,
+    "sample_views_7d": 183246894
+   },
+   "instagram": {
+    "videos_7d": 3,
+    "views_7d": 193845738,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 1,
+    "views_7d": 882000,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "블루 록": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 1031063,
+    "prev_videos_7d": 0,
+    "prev_views_7d": 0,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "헌터×헌터": {
+   "youtube": {
+    "videos_7d": 1,
+    "views_7d": 544488,
+    "prev_videos_7d": 0,
+    "prev_views_7d": 0,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Pokémon": {
+   "youtube": {
+    "videos_7d": 6,
+    "views_7d": 2603032,
+    "prev_videos_7d": 11,
+    "prev_views_7d": 5528572,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "tiktok": {
+    "videos_7d": 1,
+    "views_7d": 2300000,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 2688275,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 3,
+    "views_7d": 4851000,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Star Wars": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 950814,
+    "prev_videos_7d": 5,
+    "prev_views_7d": 7899972,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Brawl Stars": {
+   "youtube": {
+    "videos_7d": 45,
+    "views_7d": 2079847,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 10,
+    "sample_views_7d": 49120088
+   }
+  },
+  "The Legend of Zelda": {
+   "youtube": {
+    "videos_7d": 6,
+    "views_7d": 18746359,
+    "prev_videos_7d": 9,
+    "prev_views_7d": 14582148,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Genshin Impact": {
+   "youtube": {
+    "videos_7d": 279,
+    "views_7d": 6286141,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 5,
+    "sample_views_7d": 4982817
+   },
+   "china": {
+    "videos_7d": 20,
+    "views_7d": 16315000,
+    "prev_videos_7d": 10,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "귀멸의 칼날": {
+   "youtube": {
+    "videos_7d": 3,
+    "views_7d": 3645566,
+    "prev_videos_7d": 1,
+    "prev_views_7d": 1932389,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 4172814,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Harry Potter": {
+   "youtube": {
+    "videos_7d": 4,
+    "views_7d": 51534902,
+    "prev_videos_7d": 18,
+    "prev_views_7d": 59507543,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "나루토": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 15346283,
+    "prev_videos_7d": 2,
+    "prev_views_7d": 116802,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "tiktok": {
+    "videos_7d": 1,
+    "views_7d": 486200,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 5258407,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 6,
+    "views_7d": 12953778,
+    "prev_videos_7d": 5,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 1
+   }
+  },
+  "주술회전": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 12504762,
+    "prev_videos_7d": 1,
+    "prev_views_7d": 203447,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "tiktok": {
+    "videos_7d": 1,
+    "views_7d": 486200,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 7928809,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 2,
+    "views_7d": 1405000,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "원피스": {
+   "youtube": {
+    "videos_7d": 10,
+    "views_7d": 19084882,
+    "prev_videos_7d": 6,
+    "prev_views_7d": 9471633,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Dragon Quest": {
+   "youtube": {
+    "videos_7d": 1,
+    "views_7d": 154443,
+    "prev_videos_7d": 30,
+    "prev_views_7d": 45866356,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Garena Free Fire": {
+   "youtube": {
+    "videos_7d": 2831,
+    "views_7d": 35429716,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 23,
+    "sample_views_7d": 24883419
+   }
+  },
+  "紅白歌合戦": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 414000,
+    "prev_videos_7d": 0,
+    "prev_views_7d": 0,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 2218437,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Honkai: Star Rail": {
+   "youtube": {
+    "videos_7d": 71,
+    "views_7d": 2443294,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 5,
+    "sample_views_7d": 1670240
+   },
+   "china": {
+    "videos_7d": 2,
+    "views_7d": 6719000,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Wuthering Waves": {
+   "youtube": {
+    "videos_7d": 1,
+    "views_7d": 73619,
+    "prev_videos_7d": 2,
+    "prev_views_7d": 985326,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 2,
+    "views_7d": 1640000,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Godzilla": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 39761559,
+    "prev_videos_7d": 30,
+    "prev_views_7d": 38644964,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Fallout": {
+   "youtube": {
+    "videos_7d": 1,
+    "views_7d": 13304075,
+    "prev_videos_7d": 3,
+    "prev_views_7d": 11899231,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Marvel Rivals": {
+   "youtube": {
+    "videos_7d": 68,
+    "views_7d": 1601399,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 1,
+    "sample_views_7d": 825307
+   }
+  },
+  "LEGO": {
+   "youtube": {
+    "videos_7d": 10,
+    "views_7d": 3283555,
+    "prev_videos_7d": 9,
+    "prev_views_7d": 13001345,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Mobile Legends: Bang Bang": {
+   "youtube": {
+    "videos_7d": 1036,
+    "views_7d": 15275707,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "lpi",
+    "views_missing": 0,
+    "sample_videos_7d": 29,
+    "sample_views_7d": 1184661
+   }
+  },
+  "약사의 혼잣말": {
+   "youtube": {
+    "videos_7d": 2,
+    "views_7d": 1235896,
+    "prev_videos_7d": 0,
+    "prev_views_7d": 0,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "KPop Demon Hunters": {
+   "youtube": {
+    "videos_7d": 1,
+    "views_7d": 392613,
+    "prev_videos_7d": 0,
+    "prev_views_7d": 0,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "PUBG": {
+   "tiktok": {
+    "videos_7d": 3,
+    "views_7d": 1357500,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "instagram": {
+    "videos_7d": 2,
+    "views_7d": 16942728,
+    "prev_videos_7d": 2,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "나 혼자만 레벨업": {
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 5258407,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Elf on the Shelf": {
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 8711890,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Stranger Things": {
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 4599178,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "The Hunger Games": {
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 2743493,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "VALORANT": {
+   "instagram": {
+    "videos_7d": 1,
+    "views_7d": 2347882,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   },
+   "china": {
+    "videos_7d": 1,
+    "views_7d": 0,
+    "prev_videos_7d": 1,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 1
+   }
+  },
+  "Blue Archive": {
+   "china": {
+    "videos_7d": 1,
+    "views_7d": 387000,
+    "prev_videos_7d": null,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  },
+  "Arknights": {
+   "china": {
+    "videos_7d": 2,
+    "views_7d": 16593000,
+    "prev_videos_7d": 5,
+    "prev_views_7d": null,
+    "basis": "sample",
+    "views_missing": 0
+   }
+  }
+ }
+}

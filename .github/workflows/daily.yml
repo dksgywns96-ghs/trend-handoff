@@ -1,0 +1,272 @@
+name: daily-collect
+
+on:
+  schedule:
+    - cron: "15 0 * * *"   # 매일 00:15 UTC = 09:15 KST
+    - cron: "15 9 * * *"   # 매일 09:15 UTC = 18:15 KST — 키워드 랭킹 빠진 목록 재시도만 (KR_COLLECT 가 on 일 때)
+    - cron: "30 1 * * *"   # 매일 01:30 UTC = 10:30 KST — 배포만(수집 · Apify · YouTube API 0) · 모든 탭 '오전 기준' 한 번 (2026-12-08 사용자 승인 · 월 09:50 예비는 이것이 대신)
+    - cron: "30 4 * * *"   # 매일 04:30 UTC = 13:30 KST — 배포만 · '오후 보충'(맥을 덮어 두어 오전 맥 자료가 늦은 날용)
+  # 맥 자료(주간 브리프 · 빌리 · 도우인 · Spytrend · 설명 등 data/market/ 아래)가 올라오면 1~2분 안에 화면에(2026-12-08 사용자 지시).
+  #   이 push 로 돌 때는 '배포만'(수집 · Apify · YouTube API 0). 봇(github-actions)의 커밋은 GitHub 규칙상 워크플로를 다시 부르지 않음.
+  #   여러 번 잇달아 올라오면 deploy-only 줄에서 기다리는 것 하나만 남아 한 번으로 합쳐져요.
+  push:
+    branches: [main]
+    paths: ["data/market/**"]
+  workflow_dispatch:
+    inputs:
+      tiktok:
+        description: "TikTok 수집 (Apify 비용 발생) - none: 안 함 / sound: 음원 4개국 약 $0.12 / all: 음원 + 영상 5개국 약 $0.32 (해시태그는 키워드 랭킹 수집이 맡음)"
+        type: choice
+        options: [none, sound, all]
+        default: "none"
+      simulate_failure:
+        description: "알림 확인용: 마지막 점검 단계를 일부러 실패시킴 (수집·배포는 정상 진행)"
+        type: boolean
+        default: false
+      deploy_only:
+        description: "배포만(수집 · Apify · YouTube API 0 · 화면 코드만 바뀐 때 · 12/8)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: read   # '배포만' 실행이 다른 수집 실행이 끝나길 기다릴 때 목록을 봄
+
+# 수집 실행(매일 09:15 · 18:15 · 수동)과 '배포만' 실행(매일 10:30 · 13:30 · data/market push)은 줄을 나눠요.
+#   한 줄에 대기는 하나만 남아서, 같은 줄이면 '배포만'이 기다리던 수집 실행을 밀어내 취소할 수 있어서예요.
+#   대신 '배포만'은 빌드 전에 돌고 있는 수집 실행이 끝나길 기다린 뒤 최신 자료를 받아 빌드해요(옛 자료로 덮어쓰지 않게).
+concurrency:
+  group: ${{ (github.event_name == 'push' || github.event.schedule == '30 1 * * *' || github.event.schedule == '30 4 * * *' || inputs.deploy_only == true) && 'deploy-only' || 'daily-collect' }}
+  cancel-in-progress: false
+
+jobs:
+  collect-build-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BUILD_ONLY: ${{ github.event_name == 'push' || github.event.schedule == '30 1 * * *' || github.event.schedule == '30 4 * * *' || inputs.deploy_only == true }}
+      BUILD_SLOT: ${{ github.event.schedule == '30 4 * * *' && 'alt' || '' }}   # 각 탭 머리 '오후 보충' 표시용
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: '배포만: 돌고 있는 수집 실행이 끝나길 기다린 뒤 최신 자료 받기'
+        if: env.BUILD_ONLY == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 맥 자료 push 로 돈 때는 90초 모아 받기: 그 사이 올라온 push 들은 deploy-only 줄에서 대기 하나로 합쳐지고(나머지 취소),
+          # 이 실행이 그것까지 받아 한 번에 배포해요(2026-12-08 · Actions 시간 줄이기). 예약 '배포만'은 기다리지 않음.
+          if [ "${{ github.event_name }}" = "push" ]; then echo "맥 자료 push - 90초 모아 받기"; sleep 90; fi
+          for i in $(seq 1 40); do
+            N=$(gh run list --workflow daily.yml --json databaseId,status --jq "[.[] | select(.databaseId != ${{ github.run_id }} and (.status == \"in_progress\" or .status == \"queued\"))] | length" 2>/dev/null || echo 0)
+            [ "$N" = "0" ] && break
+            echo "다른 실행 $N개가 도는 중 - 30초 기다림 ($i/40 · 최대 20분)"; sleep 30
+          done
+          git pull --rebase --quiet || true
+          echo "배포만 실행: 수집 단계는 모두 건너뜀 (Apify · YouTube API 0)"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: 쇼츠 다시 읽기만 (배포만 예약 회차 · 하루 한 번 · search.list 0 · 12/14 총괄)
+        if: env.BUILD_ONLY == 'true' && (github.event.schedule == '30 1 * * *' || github.event.schedule == '30 4 * * *')
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 collect.py --reread || echo "::warning::쇼츠 다시 읽기 문제 - 기존 목록 유지"
+
+      - name: YouTube 수집 (매일)
+        if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 collect.py --platform youtube || echo "::warning::YouTube 수집 문제 - 기존 데이터 유지, 마지막 점검에서 실패 처리"
+
+      # Apify 무료 한도($5/월) 때문에 종류별 주기를 다르게 (사용자 결정 2026-12-07 갱신):
+      #   음원(KR·US·JP·BR 10개) = 매주 월요일(KST), 영상(KR·US·JP·BR·GB 10개) = 매주 월요일(12/15 사용자 결정 · 2주 → 1주).
+      #   해시태그는 아래 키워드 랭킹 수집(5개국 10개 · 이틀에 한 번)을 화면에서 같이 쓴다(두 번 사지 않기).
+      # ISO 주 번호 짝수 방식은 53주가 있는 해(2026년)에 3주 간격이 생겨 쓰지 않음. cron만으로는 격주가 안 돼서 여기서 판단.
+      # build.py 의 TIKTOK_EVERY_WEEKS 와 같게 유지할 것.
+      - name: TikTok 수집 (예약은 월요일 KST만 - 음원 · 영상 매주 / 수동은 고른 것만)
+        if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          MANUAL_TIKTOK: ${{ inputs.tiktok }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          DOW=$(TZ=Asia/Seoul date +%u)
+          WEEK=$(python3 -c "from datetime import datetime, date; from zoneinfo import ZoneInfo; print((datetime.now(ZoneInfo('Asia/Seoul')).date() - date(2026, 12, 7)).days // 7)")
+          KINDS=""
+          if [ "$EVENT" = "schedule" ]; then
+            if [ "$DOW" = "1" ]; then
+              KINDS="sound video"
+            fi
+          elif [ "$MANUAL_TIKTOK" = "sound" ]; then
+            KINDS="sound"
+          elif [ "$MANUAL_TIKTOK" = "all" ]; then
+            KINDS="sound video"
+          fi
+          if [ -n "$KINDS" ]; then
+            echo "TikTok 수집 종류: $KINDS (기준일로부터 $WEEK주차)"
+            python3 collect.py --platform tiktok --kind $KINDS || echo "::warning::TikTok 수집 문제 - 기존 데이터 유지, 마지막 점검에서 실패 처리"
+          else
+            echo "오늘은 TikTok 수집일이 아님 (월요일만, 기준일로부터 $WEEK주차)"
+          fi
+
+      # 키워드 랭킹 (통합 3단계 · 맥 launchd 대신). 저장소 변수 KR_COLLECT 가 on 일 때만 돈다 (기본 꺼짐).
+      #   09:15 = 수집일(기준일 2026-12-07 로부터 짝수 날)이면 TikTok 해시태그 KR·US·JP·BR·GB 각 10 + Instagram 10, 유행 IP 는 예정일이 된 기간만
+      #   18:15 = 오늘 빠진 목록만 다시 (다 모았으면 Apify 호출 없음)
+      # 안전장치 check_free(무료 플랜 · 여유분 $0.25)는 collect_kr.py 안에 있음. 문제가 나면 마지막 점검에서 실패 처리 → 알림.
+      - name: 키워드 랭킹 수집 (이틀에 한 번 · 18:15 재시도)
+        id: kr
+        if: vars.KR_COLLECT == 'on' && env.BUILD_ONLY != 'true'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          BEFORE=$(git hash-object data/keyword_rank/history.json)
+          python3 collect_kr.py || { echo "::warning::키워드 랭킹 수집 문제 - 기존 기록 유지"; echo "KR_PROBLEM=1" >> "$GITHUB_ENV"; }
+          python3 collect_kr.py --ip || { echo "::warning::유행 IP 수집 문제 - 기존 기록 유지"; echo "KR_PROBLEM=1" >> "$GITHUB_ENV"; }
+          if [ "$BEFORE" != "$(git hash-object data/keyword_rank/history.json)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
+      # 유행 IP 보조 자료(무료 · 키 없음): 새 IP 의 위키데이터 별칭(캐시) + 하루 한 번 위키백과 조회수. 실패해도 계속.
+      - name: 위키 자료 갱신 (IP 별칭 캐시 · 조회수)
+        if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'
+        run: python3 wiki_ip.py || true
+
+      # 다른 곳 교차 확인(키워드 랭킹 세션이 만드는 crosscheck.py · 무료 공개 자료). 파일이 없거나 실패해도 계속.
+      - name: 교차 확인 자료 갱신
+        if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'
+        run: if [ -f crosscheck.py ]; then python3 crosscheck.py || true; fi
+
+      # Roblox 게임 트렌드(키워드 랭킹 세션의 roblox_trend.py · 우리 자료만 · 네트워크 0). 모든 수집 뒤에. 실패해도 계속.
+      - name: Roblox 게임 트렌드 계산
+        if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'
+        run: if [ -f roblox_trend.py ]; then python3 roblox_trend.py || true; fi
+
+      # 바깥 순위(키워드 랭킹 세션의 collect_market.py · Vosscore Top 50 · Buzzlytics Top 20 · 무료 · 키 없음 · 하루 1번).
+      # 페이지만 읽고 요청 사이 4초 쉼. 실패해도 지난 자료 그대로 · 다른 수집에 영향 없음.
+      - name: 바깥 순위 수집 (Vosscore · Buzzlytics)
+        if: github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true'
+        run: if [ -f collect_market.py ]; then python3 collect_market.py || echo "::warning::바깥 순위 수집 문제 - 지난 자료 유지"; fi
+
+      - name: 데이터 커밋 (과거 기록 보존)
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trends.db data/keyword_rank/history.json data/explain_todo.json data/keyword_rank/ig_predictions.json rules/ip_aliases.json data/wiki_pageviews.json
+          git add data/youtube_usage.json data/shorts_pool.json data/miss_rate.json data/yt_reread.json 2>/dev/null || true
+          git add data/crosscheck 2>/dev/null || true
+          git add data/roblox_trend.json 2>/dev/null || true
+          git add data/market 2>/dev/null || true
+          git commit -m "data: $(TZ=Asia/Seoul date +%F) 수집" || echo "변경 없음"
+          # 올릴 새 커밋이 없으면 push 하지 않음(12/8 15:12 실패: 빈 push 가 맥 자료 push 와 엇갈려 거절됨)
+          git fetch --quiet origin main
+          if [ "$(git rev-list --count origin/main..HEAD)" = "0" ]; then echo "올릴 새 커밋 없음 - push 건너뜀"; exit 0; fi
+          # 거절되면(다른 push 가 끼어듦) 받아서 다시 - 최대 3번
+          for i in 1 2 3; do
+            git pull --rebase --quiet || { echo "::error::원격과 충돌 - 수집 결과를 올리지 못함"; exit 1; }
+            git push && exit 0
+            echo "push 거절 - 받아서 다시 ($i/3)"; sleep $((i * 5))
+          done
+          echo "::error::push 3번 거절 - 수집 결과를 올리지 못함"; exit 1
+
+      # 공통 잠금: SITE_PASSWORD(다섯 사이트 공통 비밀번호)가 있으면 데이터를 AES-GCM 으로 암호화. 없으면 평문 + 경고.
+      - name: 정적 사이트 생성
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        env:
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: |
+          pip install --quiet cryptography==44.0.0
+          python3 build.py
+
+      # 사이트 묶기(2026-12-07 승인): 월별 인기 영상 …/monthly/ · 댓글 분석 …/comments/ (merge_sites.py · README "사이트 묶기")
+      - name: 월별 지난 성공본 불러오기
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: .monthly-cache
+          key: monthly-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: monthly-
+
+      - name: 월별 인기 영상 받기 (공개 저장소 · 실패해도 계속)
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        run: git clone --quiet --depth 1 https://github.com/dksgywns96-ghs/youtube-monthly.git "$RUNNER_TEMP/ym" || echo "::warning::월별 저장소를 받지 못함"
+
+      - name: 키워드 랭킹 지난 성공본 불러오기
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: .keyword-cache
+          key: keyword-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: keyword-
+
+      - name: 키워드 랭킹 받기 (공개 저장소 · 실패해도 계속)
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        run: git clone --quiet --depth 1 https://github.com/dksgywns96-ghs/trend-keyword-rank.git "$RUNNER_TEMP/kw" || echo "::warning::키워드 랭킹 저장소를 받지 못함"
+
+      - name: 사이트 묶기 (월별 · 키워드 복사 · 댓글 함수 준비)
+        id: merge
+        if: github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true'
+        env:
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: python3 merge_sites.py --monthly "$RUNNER_TEMP/ym" --cache .monthly-cache --keyword "$RUNNER_TEMP/kw" --kw-cache .keyword-cache --deploy-dir "$RUNNER_TEMP/deploy"
+
+      - name: 월별 성공본 보관
+        if: (github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true') && hashFiles('.monthly-cache/index.html') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .monthly-cache
+          key: monthly-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: 키워드 랭킹 성공본 보관
+        if: (github.event.schedule != '15 9 * * *' || steps.kr.outputs.changed == 'true') && hashFiles('.keyword-cache/index.html') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .keyword-cache
+          key: keyword-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # 새 무료 주소(ghscontents.pages.dev)에 올린다. 빌드 · 묶기가 성공했을 때만 배포(실패하면 건너뛰고 지난 사이트 유지)
+      # 12/22 옛 주소(trend-dashboard · df3)는 이사 안내 한 장만 남겨서 매일 배포에서 뺐어요(redirect/df3_notice · 한 번 올림).
+      - name: Cloudflare Pages 배포 (새 주소 ghscontents)
+        if: steps.merge.outcome == 'success'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        working-directory: ${{ runner.temp }}/deploy
+        run: npx --yes wrangler@4.165.0 pages deploy "$GITHUB_WORKSPACE/site" --project-name=ghscontents --branch=main --commit-dirty=true
+
+      # 배포 뒤 그림 확인(2026-12-08 · 총괄): 이번 빌드가 가리키는 thumbs · covers · brief_thumbs 를 탭마다 최대 15개 HEAD
+      # → data/deploy_check.json {at, checked, failed:[{tab, path, code}]} 커밋(총괄 ops_check/thumbs.py 가 읽음) · 비공개 경로는 파일 · 로그에 안 씀 · 실패해도 배포는 그대로
+      - name: 그림 확인 (배포 직후 · 실제 주소 HEAD)
+        id: imgcheck
+        if: "!cancelled() && steps.merge.outcome == 'success'"
+        continue-on-error: true
+        env:
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+        run: |
+          python3 deploy_check.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deploy_check.json data/view_coverage.json 2>/dev/null || true
+          git commit -q -m "data: 배포 뒤 그림 확인 $(TZ=Asia/Seoul date '+%F %H:%M')" || { echo "변경 없음"; exit 0; }
+          for i in 1 2 3; do
+            git pull --rebase --quiet || { git rebase --abort 2>/dev/null; echo "::warning::그림 확인 결과를 올리지 못함(충돌)"; exit 0; }
+            git push --quiet && exit 0
+            sleep $((i * 5))
+          done
+          echo "::warning::그림 확인 결과 push 3번 거절"
+
+      # 위 단계들은 수집이 실패해도 기존 데이터로 사이트를 유지하려고 계속 진행한다.
+      # 이 단계가 오늘 수집 실패·부분 실패·건너뜀·오래된 데이터를 찾으면 job을 실패시켜
+      # GitHub 실패 알림(이메일)이 가게 한다.
+      - name: 수집 상태 점검 (문제 있으면 실패 처리 → 알림)
+        if: (github.event.schedule != '15 9 * * *' && env.BUILD_ONLY != 'true') || env.KR_PROBLEM == '1'
+        env:
+          SIMULATE_FAILURE: ${{ inputs.simulate_failure }}
+        run: |
+          if [ "$KR_PROBLEM" = "1" ]; then echo "::error::키워드 랭킹 수집 문제 (위 경고 참고)"; exit 1; fi
+          if [ "$SIMULATE_FAILURE" = "true" ]; then python3 health.py --simulate-failure; else python3 health.py; fi

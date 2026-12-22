@@ -1,0 +1,42 @@
+{
+ "url": "https://www.youtube.com/shorts/1zC47D6hae0",
+ "platform": "YouTube",
+ "title": "viral couple comedy video😊😍 #comedy #humorvibes #funny #love #fun #shorts",
+ "account": "Sristi Misti vlog video",
+ "secs": 23,
+ "model": "gemini-flash-latest",
+ "took_s": 16,
+ "tokens": {
+  "in": 2405,
+  "out": 333
+ },
+ "at": "2026-12-14T15:47:52",
+ "title_only": {
+  "ko_title": "화제의 커플 코미디 영상 😊😍",
+  "what": "커플이 나오는 짧은 코미디 쇼츠입니다. 제목만으로는 구체적인 상황을 알 수 없습니다.",
+  "why": "미국·영국 쇼츠 3위입니다. 조회 6,840만으로 매우 높습니다.",
+  "context": "계정명으로 보아 인도·남아시아권 브이로그 채널로 보이지만 확실하지 않음.",
+  "genre": "기타"
+ },
+ "vision": {
+  "what": "엄마가 딴생각을 하며 누워 있는 아기 대신 옆에 누운 남편의 입에 젖병을 물리는 코믹 콩트 영상입니다.\n남자가 젖병을 쪽쪽 빨아먹다 들키자 여성이 깜짝 놀라며 혼내는 우스꽝스러운 상황을 연출했습니다.",
+  "hook_3s": "아기 옆에 누워 있는 성인 남성의 입에 무심하게 젖병을 물려주고 있는 황당한 장면",
+  "genre": "기타",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "실제 인물들이 직접 연기하고 촬영한 실사 숏폼 영상입니다."
+  },
+  "characters_ip_memes": [
+   "초록 가디건을 입은 여성",
+   "파란 셔츠를 입고 누워 젖병을 빠는 남성",
+   "침대에 누워 있는 아기"
+  ],
+  "sound": {
+   "speech": "대사 없이 감탄사와 헛기침 소리 위주",
+   "music": "장난스럽고 코믹한 밈 효과음과 만화풍 사운드",
+   "mood": "유쾌함"
+  },
+  "format": "코믹 콩트",
+  "length_note": "약 23초 동안 실감 나는 표정 연기와 타이밍으로 웃음을 유발하는 단편 영상"
+ }
+}

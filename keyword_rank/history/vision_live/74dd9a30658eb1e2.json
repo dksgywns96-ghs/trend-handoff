@@ -1,0 +1,24 @@
+{
+ "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+ "platform": "YouTube",
+ "entry": {
+  "ko_title": "션 리(Sean Rii) - Meme Tonight (공식 뮤직비디오)",
+  "what": "솔로몬 제도 출신 가수 션 리가 마트, 옷가게, 수영장 파티 등 다양한 장소에서 춤추며 노래하는 활기찬 뮤직비디오입니다.",
+  "why": "태평양 지역의 인기 가수인 션 리의 신곡으로, 중독성 있는 멜로디와 높은 영상미, 화려한 백댄서들의 안무가 팬들의 큰 호응을 얻고 있습니다.",
+  "context": "션 리(Sean Rii)는 솔로몬 제도 출신의 유명 가수로, 태평양 지역에서 큰 인기를 누리고 있습니다. 'Meme Tonight'은 그의 최신 히트곡입니다.",
+  "genre": "음악",
+  "hook_3s": "구름 사이로 제작사 로고와 함께 'SEAN RII MEME TONIGHT'이라는 제목이 나타납니다.",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "실제 인물과 장소, 자연스러운 움직임이 담긴 실사 촬영 영상입니다."
+  },
+  "basis": "video+comments",
+  "top_comments": [
+   "영상 제작 퀄리티가 미쳤네요. 역시 제작자가 최고입니다!",
+   "솔로몬 제도의 자랑 션 리! 이 노래를 얼마나 기다렸는지 몰라요.",
+   "백댄서들 춤 실력이 장난 아니네요. 노래랑 찰떡궁합입니다."
+  ],
+  "model": "gemini-3-flash-preview",
+  "vision_at": "2026-12-21T12:39:02"
+ }
+}

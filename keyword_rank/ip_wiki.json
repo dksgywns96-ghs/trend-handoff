@@ -1,0 +1,434 @@
+{
+ "Aikatsu!": {
+  "en": "Aikatsu!",
+  "resolved_by": "title",
+  "ja": "アイカツ!",
+  "ko": "아이 엠 스타!"
+ },
+ "Arena of Valor (RoV)": {
+  "en": "Arena of Valor",
+  "resolved_by": "title",
+  "ja": "アリーナ・オブ・ヴァラー",
+  "ko": "펜타스톰"
+ },
+ "Arknights": {
+  "en": "Arknights",
+  "resolved_by": "title",
+  "ja": "アークナイツ",
+  "ko": "명일방주"
+ },
+ "Azur Lane": {
+  "en": "Azur Lane",
+  "resolved_by": "title",
+  "ja": "アズールレーン",
+  "ko": "벽람항로"
+ },
+ "BIGBANG": {
+  "en": "BigBang (South Korean band)",
+  "resolved_by": "title",
+  "ja": "BIGBANG",
+  "ko": "빅뱅 (음악 그룹)"
+ },
+ "BeamNG.drive": {
+  "en": "BeamNG.drive",
+  "resolved_by": "title",
+  "ja": "BeamNG.drive",
+  "ko": "빔엔지.드라이브"
+ },
+ "Blue Archive": {
+  "en": "Blue Archive",
+  "resolved_by": "title",
+  "ja": "ブルーアーカイブ -Blue Archive-",
+  "ko": "블루 아카이브"
+ },
+ "Brawl Stars": {
+  "en": "Brawl Stars",
+  "resolved_by": "title",
+  "ja": "ブロスタ",
+  "ko": "브롤스타즈"
+ },
+ "Chiikawa": {
+  "en": "Chiikawa",
+  "resolved_by": "title",
+  "ja": "ちいかわ なんか小さくてかわいいやつ",
+  "ko": "먼가 작고 귀여운 녀석"
+ },
+ "Delta Force": {
+  "en": "Delta Force (2025 video game)",
+  "resolved_by": "title",
+  "ja": "デルタフォース (2025年のゲーム)",
+  "ko": "델타 포스 (2025년 비디오 게임)"
+ },
+ "Dragon Quest": {
+  "en": "Dragon Quest",
+  "resolved_by": "title",
+  "ja": "ドラゴンクエストシリーズ",
+  "ko": "드래곤 퀘스트"
+ },
+ "Dying Light": {
+  "en": "Dying Light",
+  "resolved_by": "title",
+  "ja": "ダイイングライト",
+  "ko": "다잉 라이트"
+ },
+ "Elf on the Shelf": {
+  "en": "The Elf on the Shelf",
+  "resolved_by": "title",
+  "ja": "エルフ・オン・ザ・シェルフ"
+ },
+ "Fallout": {
+  "en": "Fallout (franchise)",
+  "resolved_by": "title",
+  "ja": "Fallout シリーズ",
+  "ko": "폴아웃 (시리즈)"
+ },
+ "Five Nights at Freddy's": {
+  "en": "Five Nights at Freddy's",
+  "resolved_by": "title",
+  "ja": "Five Nights at Freddy's",
+  "ko": "프레디의 피자가게"
+ },
+ "Fortnite": {
+  "en": "Fortnite",
+  "resolved_by": "title",
+  "ja": "フォートナイト (ゲーム)",
+  "ko": "포트나이트"
+ },
+ "GTA 6 / GTA": {
+  "en": "Grand Theft Auto VI",
+  "resolved_by": "title",
+  "ja": "グランド・セフト・オートVI",
+  "ko": "그랜드 테프트 오토 VI"
+ },
+ "Garena Free Fire": {
+  "en": "Free Fire",
+  "resolved_by": "title"
+ },
+ "Garfield": {
+  "en": "Garfield",
+  "resolved_by": "title",
+  "ja": "ガーフィールド (漫画)",
+  "ko": "가필드"
+ },
+ "Genshin Impact": {
+  "en": "Genshin Impact",
+  "resolved_by": "title",
+  "ja": "原神",
+  "ko": "원신"
+ },
+ "Godzilla": {
+  "en": "Godzilla",
+  "resolved_by": "title",
+  "ja": "ゴジラ (架空の怪獣)",
+  "ko": "고지라"
+ },
+ "Harry Potter": {
+  "en": "Harry Potter",
+  "resolved_by": "title",
+  "ja": "ハリー・ポッターシリーズ",
+  "ko": "해리 포터"
+ },
+ "Honkai: Star Rail": {
+  "en": "Honkai: Star Rail",
+  "resolved_by": "title",
+  "ja": "崩壊:スターレイル",
+  "ko": "붕괴: 스타레일"
+ },
+ "Honor of Kings": {
+  "en": "Honor of Kings",
+  "resolved_by": "title",
+  "ja": "Honor of Kings",
+  "ko": "왕자영요"
+ },
+ "Jellycat": {
+  "en": "Jellycat",
+  "resolved_by": "title",
+  "ja": "ジェリーキャット"
+ },
+ "KPop Demon Hunters": {
+  "en": "KPop Demon Hunters",
+  "resolved_by": "title",
+  "ja": "KPOPガールズ! デーモン・ハンターズ",
+  "ko": "케이팝 데몬 헌터스"
+ },
+ "LEGO": {
+  "en": "Lego",
+  "resolved_by": "title",
+  "ja": "レゴ",
+  "ko": "레고"
+ },
+ "Labubu": {
+  "en": "Labubu",
+  "resolved_by": "title",
+  "ja": "ラブブ",
+  "ko": "라부부"
+ },
+ "League of Legends": {
+  "en": "League of Legends",
+  "resolved_by": "title",
+  "ja": "League of Legends",
+  "ko": "리그 오브 레전드"
+ },
+ "League of Legends: Wild Rift": {
+  "en": "League of Legends: Wild Rift",
+  "resolved_by": "title",
+  "ja": "リーグ・オブ・レジェンド:ワイルドリフト",
+  "ko": "리그 오브 레전드: 와일드 리프트"
+ },
+ "MAMA": {
+  "en": "MAMA Awards",
+  "resolved_by": "title",
+  "ja": "MAMA AWARDS",
+  "ko": "MAMA AWARDS"
+ },
+ "Marvel Rivals": {
+  "en": "Marvel Rivals",
+  "resolved_by": "title",
+  "ko": "마블 라이벌즈"
+ },
+ "Minecraft": {
+  "en": "Minecraft",
+  "resolved_by": "title",
+  "ja": "Minecraft",
+  "ko": "마인크래프트"
+ },
+ "Mobile Legends: Bang Bang": {
+  "en": "Mobile Legends: Bang Bang",
+  "resolved_by": "title"
+ },
+ "Monster Hunter": {
+  "en": "Monster Hunter",
+  "resolved_by": "title",
+  "ja": "モンスターハンターシリーズ",
+  "ko": "몬스터 헌터"
+ },
+ "NIKKE": {
+  "en": "Goddess of Victory: Nikke",
+  "resolved_by": "title",
+  "ja": "勝利の女神:NIKKE",
+  "ko": "승리의 여신: 니케"
+ },
+ "Overwatch 2": {
+  "en": "Overwatch (2023 video game)",
+  "resolved_by": "title",
+  "ja": "オーバーウォッチ (2022)",
+  "ko": "오버워치 2"
+ },
+ "PUBG": {
+  "en": "PUBG: Battlegrounds",
+  "resolved_by": "title",
+  "ja": "PUBG",
+  "ko": "PUBG: BATTLEGROUNDS"
+ },
+ "Petit Planet": {
+  "missing_reason": "위키백과에 맞는 문서 없음(게임이 아직 나오기 전이거나 작은 모바일 게임)"
+ },
+ "Phantom Blade Zero": {
+  "en": "Phantom Blade Zero",
+  "resolved_by": "title",
+  "ko": "팬텀 블레이드 제로"
+ },
+ "Pokémon": {
+  "en": "Pokémon",
+  "resolved_by": "title",
+  "ja": "ポケットモンスター",
+  "ko": "포켓몬스터"
+ },
+ "Red Dead Redemption 2": {
+  "en": "Red Dead Redemption 2",
+  "resolved_by": "title",
+  "ja": "レッド・デッド・リデンプション2",
+  "ko": "레드 데드 리뎀션 2"
+ },
+ "Roblox": {
+  "en": "Roblox",
+  "resolved_by": "title",
+  "ja": "Roblox",
+  "ko": "로블록스"
+ },
+ "SPY×FAMILY": {
+  "en": "Spy × Family",
+  "resolved_by": "title",
+  "ja": "SPY×FAMILY",
+  "ko": "스파이 패밀리"
+ },
+ "Sanrio": {
+  "en": "Sanrio",
+  "resolved_by": "title",
+  "ja": "サンリオ",
+  "ko": "산리오"
+ },
+ "Sky: Children of the Light": {
+  "en": "Sky: Children of the Light",
+  "resolved_by": "title",
+  "ja": "Sky 星を紡ぐ子どもたち",
+  "ko": "Sky: 빛의 아이들"
+ },
+ "Spider-Man": {
+  "en": "Spider-Man",
+  "resolved_by": "title",
+  "ja": "スパイダーマン",
+  "ko": "스파이더맨"
+ },
+ "Star Wars": {
+  "en": "Star Wars",
+  "resolved_by": "title",
+  "ja": "スター・ウォーズシリーズ",
+  "ko": "스타워즈"
+ },
+ "Stranger Things": {
+  "en": "Stranger Things",
+  "resolved_by": "title",
+  "ja": "ストレンジャー・シングス 未知の世界",
+  "ko": "기묘한 이야기 (미국의 드라마)"
+ },
+ "Team Fortress 2": {
+  "en": "Team Fortress 2",
+  "resolved_by": "search",
+  "ja": "Team Fortress 2",
+  "ko": "팀 포트리스 2"
+ },
+ "The Elder Scrolls Online": {
+  "en": "The Elder Scrolls Online",
+  "resolved_by": "title",
+  "ja": "The Elder Scrolls Online",
+  "ko": "엘더스크롤 온라인"
+ },
+ "The Hunger Games": {
+  "en": "The Hunger Games",
+  "resolved_by": "title",
+  "ko": "헝거 게임"
+ },
+ "The Legend of Zelda": {
+  "en": "The Legend of Zelda",
+  "resolved_by": "title",
+  "ja": "ゼルダの伝説シリーズ",
+  "ko": "젤다의 전설"
+ },
+ "Toy Story": {
+  "en": "Toy Story",
+  "resolved_by": "title",
+  "ja": "トイ・ストーリー",
+  "ko": "토이 스토리"
+ },
+ "Undertale": {
+  "en": "Undertale",
+  "resolved_by": "title",
+  "ja": "UNDERTALE",
+  "ko": "언더테일"
+ },
+ "VALORANT": {
+  "en": "Valorant",
+  "resolved_by": "title",
+  "ja": "VALORANT",
+  "ko": "발로란트"
+ },
+ "WWE": {
+  "en": "WWE",
+  "resolved_by": "title",
+  "ja": "WWE",
+  "ko": "WWE"
+ },
+ "Wicked": {
+  "en": "Wicked (musical)",
+  "resolved_by": "title",
+  "ja": "ウィキッド",
+  "ko": "위키드 (뮤지컬)"
+ },
+ "Wuthering Waves": {
+  "en": "Wuthering Waves",
+  "resolved_by": "title",
+  "ja": "鳴潮",
+  "ko": "명조: 워더링 웨이브"
+ },
+ "Zenless Zone Zero": {
+  "en": "Zenless Zone Zero",
+  "resolved_by": "title",
+  "ja": "ゼンレスゾーンゼロ",
+  "ko": "젠레스 존 제로"
+ },
+ "Zootopia": {
+  "en": "Zootopia",
+  "resolved_by": "title",
+  "ja": "ズートピア",
+  "ko": "주토피아"
+ },
+ "aespa": {
+  "en": "Aespa",
+  "resolved_by": "title",
+  "ja": "Aespa",
+  "ko": "Aespa"
+ },
+ "eFootball": {
+  "en": "EFootball",
+  "resolved_by": "title",
+  "ja": "EFootball",
+  "ko": "이풋볼"
+ },
+ "紅白歌合戦": {
+  "en": "Kōhaku Uta Gassen",
+  "resolved_by": "title",
+  "ja": "NHK紅白歌合戦",
+  "ko": "NHK 홍백가합전"
+ },
+ "귀멸의 칼날": {
+  "en": "Demon Slayer: Kimetsu no Yaiba",
+  "resolved_by": "title",
+  "ja": "鬼滅の刃",
+  "ko": "귀멸의 칼날"
+ },
+ "나 혼자만 레벨업": {
+  "en": "Solo Leveling",
+  "resolved_by": "title",
+  "ja": "俺だけレベルアップな件",
+  "ko": "나 혼자만 레벨업"
+ },
+ "나루토": {
+  "en": "Naruto",
+  "resolved_by": "title",
+  "ja": "NARUTO -ナルト-",
+  "ko": "나루토"
+ },
+ "도쿄 리벤저스": {
+  "en": "Tokyo Revengers",
+  "resolved_by": "title",
+  "ja": "東京卍リベンジャーズ",
+  "ko": "도쿄 리벤저스"
+ },
+ "블루 록": {
+  "en": "Blue Lock",
+  "resolved_by": "title",
+  "ja": "ブルーロック",
+  "ko": "블루 록"
+ },
+ "약사의 혼잣말": {
+  "en": "The Apothecary Diaries",
+  "resolved_by": "title",
+  "ja": "薬屋のひとりごと",
+  "ko": "약사의 혼잣말"
+ },
+ "원피스": {
+  "en": "One Piece",
+  "resolved_by": "search",
+  "ja": "ONE PIECE",
+  "ko": "원피스 (만화)"
+ },
+ "주술회전": {
+  "en": "Jujutsu Kaisen",
+  "resolved_by": "title",
+  "ja": "呪術廻戦",
+  "ko": "주술회전"
+ },
+ "하이큐!!": {
+  "en": "Haikyu!!",
+  "resolved_by": "title",
+  "ja": "ハイキュー!!",
+  "ko": "하이큐!!"
+ },
+ "헌터×헌터": {
+  "en": "Hunter × Hunter",
+  "resolved_by": "title",
+  "ja": "HUNTER×HUNTER",
+  "ko": "헌터 × 헌터"
+ }
+}

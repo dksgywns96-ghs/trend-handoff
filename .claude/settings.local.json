@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat ~/Downloads/\"트렌드 분석/account_tracker/logs/tt_ingest.key\")"
+    ]
+  }
+}

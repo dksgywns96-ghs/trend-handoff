@@ -1,0 +1,27 @@
+{
+ "cat": "TikTok",
+ "url": "https://www.tiktok.com/@foodievibes2083/video/7716358404914072850",
+ "title": "Mouth watering😍 Pankaj Fish Fry🐟 #fishfry #pankajfish #fypシ #foodievibes #NepaliFood",
+ "secs": 11,
+ "comments": 0,
+ "frames": {
+  "sure": true,
+  "ko_title": "군침 도는 Pankaj 생선 튀김",
+  "what": "둥근 무쇠 팬에 생선 토막을 기름에 튀기는 모습을 가까이서 찍은 요리 영상입니다. 여러 장면에서 노릇하게 익은 생선이 계속 보입니다.",
+  "why": "노릇하게 튀겨진 생선을 클로즈업해 먹음직스러운 모습을 강조하는 화면이지만, 댓글과 수치가 없어 반응 근거는 확인할 수 없습니다.",
+  "context": "",
+  "genre": "기타",
+  "hook_3s": "황금빛으로 튀겨진 생선 토막들이 기름이 끓는 팬에 가득 담긴 장면으로 시작합니다.",
+  "top_comments": []
+ },
+ "gemini": {
+  "what": "팬 위에 기름을 두르고 도톰하게 썰린 생선 토막들을 노릇노릇하게 튀겨내는 모습을 담은 영상입니다.",
+  "why": "지글지글 끓는 기름에서 황금빛으로 맛있게 익어가는 생선 튀김의 먹음직스러운 비주얼이 시선을 끕니다.",
+  "genre": "기타",
+  "hook_3s": "팬 위에서 기름을 머금고 노릇하게 튀겨지는 생선 토막들이 등장합니다.",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "실제 가스레인지 위 팬에서 기름이 튀며 생선이 익어가는 자연스러운 실촬영 영상입니다."
+  }
+ }
+}

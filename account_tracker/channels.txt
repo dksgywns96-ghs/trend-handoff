@@ -1,0 +1,814 @@
+# 추적할 채널 목록 — 2026-12-07 팀 유튜브 계정 구독 채널 237개로 통째로 바꿈(사용자 지시 · 출처 루트 '구독채널_후보_2026-12-07.md')
+# 바꾸기 전 목록: channels.backup_2026-12-07_before_subs.txt (빠진 채널의 모은 기록은 지우지 않고 숨김만)
+# 한 줄에 하나 · '#' 줄은 메모 · 줄 앞 '우리팀:' 은 우리 팀 채널 · 아래 '분류' 줄은 구독 목록의 대충 분류(화면 분류는 최근 영상 제목 · 태그로 다시 정함)
+
+# 우리 팀
+우리팀: https://www.youtube.com/@GHS707x
+우리팀: https://www.youtube.com/@GHS_PP
+우리팀: https://www.youtube.com/@GHS_DD
+
+# 분류: 로블록스 (구독 목록 기준 34개)
+https://www.youtube.com/@parotter
+https://www.youtube.com/@jelly-fishtastic
+https://www.youtube.com/@MiAnimation1
+https://www.youtube.com/@Cheesymembey
+https://www.youtube.com/@Clutchmaker_Animation
+https://www.youtube.com/@HuyPro2k
+https://www.youtube.com/@toonzcraft
+https://www.youtube.com/@Potemer
+https://www.youtube.com/@HawksRBX_Official
+https://www.youtube.com/@Mashles27
+https://www.youtube.com/@Goldfishiess
+https://www.youtube.com/@pieeanimation
+https://www.youtube.com/@PoeyPepto
+https://www.youtube.com/@ApolloRBLX
+https://www.youtube.com/@YourRobloxNoob
+https://www.youtube.com/@NinjaRoblox
+https://www.youtube.com/@isHanblox08
+https://www.youtube.com/@SteadyRBLX
+https://www.youtube.com/@GatoRoblox0
+https://www.youtube.com/@HuhRoblox0
+https://www.youtube.com/@ItsSnowyBlox
+https://www.youtube.com/@Zillgo
+https://www.youtube.com/@K2_Animation2
+https://www.youtube.com/@Dirt58k
+https://www.youtube.com/@Sigma_Oofblox
+https://www.youtube.com/@GeekBlud
+https://www.youtube.com/@PEXSHOWS
+https://www.youtube.com/@Noob-Mation
+https://www.youtube.com/@KParsi
+https://www.youtube.com/@Baller007_Roblox
+https://www.youtube.com/@cinamoncoffee
+https://www.youtube.com/@boksedin
+https://www.youtube.com/@Jumbo-Official
+https://www.youtube.com/@nofair
+
+# 분류: 애니 (구독 목록 기준 83개)
+https://www.youtube.com/@alanbecker
+https://www.youtube.com/@AustrianOfficial
+https://www.youtube.com/@ricoanimations0
+https://www.youtube.com/@Rabbert
+https://www.youtube.com/@dude.dans_
+https://www.youtube.com/@somacguffin
+https://www.youtube.com/@dsand00
+https://www.youtube.com/@TheLandofBoggs
+https://www.youtube.com/@AgbapsShorts
+https://www.youtube.com/@cas
+https://www.youtube.com/@ZAMinationProductions
+https://www.youtube.com/@markcannatarofilms
+https://www.youtube.com/@DDDDani1
+https://www.youtube.com/@LIGHTSAREOFF
+https://www.youtube.com/@VIOToons
+https://www.youtube.com/@zevireth
+https://www.youtube.com/@CircleToonsHD
+https://www.youtube.com/@PMdamian
+https://www.youtube.com/@ho_salt
+https://www.youtube.com/@SiegeTales
+https://www.youtube.com/@CCAanimation
+https://www.youtube.com/@AvocadoAnimations
+https://www.youtube.com/@BugCatCapoo
+https://www.youtube.com/@BlobbyClips
+https://www.youtube.com/@raredoodle
+https://www.youtube.com/@KingScienceShorts
+https://www.youtube.com/@minbitt
+https://www.youtube.com/@tinyyelly
+https://www.youtube.com/@JGCruz3d
+https://www.youtube.com/@GibThom
+https://www.youtube.com/@PunkeyDoodles8
+https://www.youtube.com/@Musashi_ace
+https://www.youtube.com/@cherrytoon
+https://www.youtube.com/@inubis
+https://www.youtube.com/@chuckle_bone
+https://www.youtube.com/@eridinchi
+https://www.youtube.com/@ANDYLANDCHANNEL
+https://www.youtube.com/@SkyeWei1
+https://www.youtube.com/@_Nandupal_
+https://www.youtube.com/@ImCrellar
+https://www.youtube.com/@Sweet_ip
+https://www.youtube.com/@Jahrsel
+https://www.youtube.com/@Lugan3d
+https://www.youtube.com/@GameAnimania
+https://www.youtube.com/@maibuanime
+https://www.youtube.com/@fluffpillow
+https://www.youtube.com/@offsrambledegg
+https://www.youtube.com/@MotyaTV
+https://www.youtube.com/@GibbsonTV
+https://www.youtube.com/@Haemjjeo
+https://www.youtube.com/@TOOMANS
+https://www.youtube.com/@jjinstone
+https://www.youtube.com/@StudioWrong
+https://www.youtube.com/@ODS-ani
+https://www.youtube.com/@DirLexo
+https://www.youtube.com/@AAnanaYT
+https://www.youtube.com/@LuchyTrap
+https://www.youtube.com/@wabie
+https://www.youtube.com/@Brioanimations
+https://www.youtube.com/@sokdoksannim
+https://www.youtube.com/@s8nmanse
+https://www.youtube.com/@symphony_sonata
+https://www.youtube.com/@mr.crunchee
+https://www.youtube.com/@bonome12
+https://www.youtube.com/@kkamok-bird
+https://www.youtube.com/@iwanonakanomusi
+https://www.youtube.com/@Thelaserbearguy
+https://www.youtube.com/@WITMOCK
+https://www.youtube.com/@AJMarekArt
+https://www.youtube.com/@Abyss-121
+https://www.youtube.com/@빈프레임
+https://www.youtube.com/@Awesome3D
+https://www.youtube.com/@ChrisOVEMERY
+https://www.youtube.com/@모할라
+https://www.youtube.com/@grinemo
+https://www.youtube.com/@sungwon1028
+https://www.youtube.com/@RYOHAEN
+https://www.youtube.com/@2DPossum
+https://www.youtube.com/@itsDrawn
+https://www.youtube.com/@Ezlynett
+https://www.youtube.com/@MoeU33Hailey
+https://www.youtube.com/@jeong_meo_jun
+https://www.youtube.com/@animationyousef62
+
+# 분류: 마인크래프트 (구독 목록 기준 17개)
+https://www.youtube.com/@minecraft
+https://www.youtube.com/@Ethobot
+https://www.youtube.com/@KamuiAnimation
+https://www.youtube.com/@PingdomAnimation
+https://www.youtube.com/@TeddyP21
+https://www.youtube.com/@OkCorz
+https://www.youtube.com/@Sheddianime
+https://www.youtube.com/@Jrokecraft
+https://www.youtube.com/@SosonyaCraft
+https://www.youtube.com/@PRINCE_PLYZ
+https://www.youtube.com/@ApalatuCraft
+https://www.youtube.com/@cubus_maximus
+https://www.youtube.com/@QuantumCrab
+https://www.youtube.com/@WelcomeToMineburg
+https://www.youtube.com/@notstevely
+https://www.youtube.com/@romochi
+https://www.youtube.com/@SloyXP
+
+# 분류: 기타 (구독 목록 기준 103개)
+https://www.youtube.com/@MrBeast
+https://www.youtube.com/@kimpro828
+https://www.youtube.com/@AlanChikinChow
+https://www.youtube.com/@NickDiGiovanni
+https://www.youtube.com/@MrDegreeOfficial
+https://www.youtube.com/@cure0721
+https://www.youtube.com/@andrey.grechka
+https://www.youtube.com/@CRAZYGREAPA
+https://www.youtube.com/@boxtoxtv
+https://www.youtube.com/@argenby
+https://www.youtube.com/@theodd1sout
+https://www.youtube.com/@SDZS-S
+https://www.youtube.com/@cmarulho
+https://www.youtube.com/@mercuri_88
+https://www.youtube.com/@emmycombss
+https://www.youtube.com/@ExplosmEntertainment
+https://www.youtube.com/@chefkoudy
+https://www.youtube.com/@Ryanhdlombard
+https://www.youtube.com/@HandsomeJack-theBigDevil
+https://www.youtube.com/@happykelli
+https://www.youtube.com/@GroxMC
+https://www.youtube.com/@TheJohnsonBrothers
+https://www.youtube.com/@wianvandenberg
+https://www.youtube.com/@SrPelo
+https://www.youtube.com/@RealRosa
+https://www.youtube.com/@NaturalHabitatShorts
+https://www.youtube.com/@GarrettTheCarrot
+https://www.youtube.com/@ooo0eve0ooo
+https://www.youtube.com/@just-creeper
+https://www.youtube.com/@JesusBYS
+https://www.youtube.com/@damnseconds
+https://www.youtube.com/@capybluh
+https://www.youtube.com/@oulyn
+https://www.youtube.com/@Doublebite_official
+https://www.youtube.com/@Plan3
+https://www.youtube.com/@cyclopentasiIoxane
+https://www.youtube.com/@Soonrok_95
+https://www.youtube.com/@mrmodder6574
+https://www.youtube.com/@POCHI_SCIENCE
+https://www.youtube.com/@theplumpcoverofficial
+https://www.youtube.com/@b2ang
+https://www.youtube.com/@nnarow
+https://www.youtube.com/@Hapico
+https://www.youtube.com/@mojingxgz
+https://www.youtube.com/@Jakeneutron
+https://www.youtube.com/@LLusion
+https://www.youtube.com/@SAKOPAK_official
+https://www.youtube.com/@MARETUch
+https://www.youtube.com/@Ricarro
+https://www.youtube.com/@kawisouni
+https://www.youtube.com/@S2smd
+https://www.youtube.com/@Wolkiex
+https://www.youtube.com/@星有野
+https://www.youtube.com/@Yeti_dyor
+https://www.youtube.com/@panibani12
+https://www.youtube.com/@milkygalacticuniverse
+https://www.youtube.com/@RizadoGames
+https://www.youtube.com/@ubi5467
+https://www.youtube.com/@yablips
+https://www.youtube.com/@bukakameme
+https://www.youtube.com/@InstrumentManiac
+https://www.youtube.com/@정서불안김햄찌
+https://www.youtube.com/@BoyPorcelain
+https://www.youtube.com/@user-d1n6v
+https://www.youtube.com/@꼬깨
+https://www.youtube.com/@Janruary
+https://www.youtube.com/@PeppaUp
+https://www.youtube.com/@meccajohnxd001
+https://www.youtube.com/@TheZakaz
+https://www.youtube.com/@thaisunboy
+https://www.youtube.com/@garbagoob
+https://www.youtube.com/@prod.joyful
+https://www.youtube.com/@FLAVORFOLEY
+https://www.youtube.com/@AmazingLP
+https://www.youtube.com/@superzach_ocon
+https://www.youtube.com/@HeyOngsuli
+https://www.youtube.com/@TAK_DRDR
+https://www.youtube.com/@_Merong
+https://www.youtube.com/@bigbigbigmold
+https://www.youtube.com/@KAROLINAPRIHODKO
+https://www.youtube.com/@sking0919
+https://www.youtube.com/@ZachzWinner
+https://www.youtube.com/@HolyDuckstudio
+https://www.youtube.com/@starryattic
+https://www.youtube.com/@Shirotv666
+https://www.youtube.com/@AnthonyLazaroMusic
+https://www.youtube.com/@한입먹자-z5j
+https://www.youtube.com/@LCrandom
+https://www.youtube.com/@Gooeyducktoons
+https://www.youtube.com/@euang_hoya
+https://www.youtube.com/@tsunderetwintails
+https://www.youtube.com/@oi_conoyarou
+https://www.youtube.com/@papercalypso
+https://www.youtube.com/@1004insightkim
+https://www.youtube.com/@tck7422
+https://www.youtube.com/@dobu_labs
+https://www.youtube.com/@LuarLang
+https://www.youtube.com/@Thridigi
+https://www.youtube.com/@mininiworld_official
+https://www.youtube.com/@Xavz.
+
+# TikTok (2026-12-07 · 총괄 지시 · 팀 TikTok 팔로잉 · 루트 '틱톡_팔로잉_좋아요_저장_분석_2026-12-07.md' §0 · §A)
+우리팀: https://www.tiktok.com/@ghs_korea
+# 팔로잉 166곳
+https://www.tiktok.com/@argenby
+https://www.tiktok.com/@kietfei
+https://www.tiktok.com/@dsand00
+https://www.tiktok.com/@imcrellar
+https://www.tiktok.com/@lokto_0
+https://www.tiktok.com/@0919sking
+https://www.tiktok.com/@handsomejack_thebigdevil
+https://www.tiktok.com/@offscript_
+https://www.tiktok.com/@uwumong
+https://www.tiktok.com/@lugan3d
+https://www.tiktok.com/@yookyoin
+https://www.tiktok.com/@khaby.lame
+https://www.tiktok.com/@greapaxcherri
+https://www.tiktok.com/@diemarchive
+https://www.tiktok.com/@real_somacguffin
+https://www.tiktok.com/@soonrok_95
+https://www.tiktok.com/@havukyy
+https://www.tiktok.com/@airdays
+https://www.tiktok.com/@rezlebronrayjames
+https://www.tiktok.com/@dangoheart_animation_yt
+https://www.tiktok.com/@zachzwinner
+https://www.tiktok.com/@studiowrong
+https://www.tiktok.com/@bigbigbigmold
+https://www.tiktok.com/@mesigugu
+https://www.tiktok.com/@mhathaikrub
+https://www.tiktok.com/@jimedlee
+https://www.tiktok.com/@gametoonsofficial
+https://www.tiktok.com/@weirdloock
+https://www.tiktok.com/@pparu_u
+https://www.tiktok.com/@ttox.ii
+https://www.tiktok.com/@anaise_artist
+https://www.tiktok.com/@zachking
+https://www.tiktok.com/@_vector_
+https://www.tiktok.com/@ricoanimations0
+https://www.tiktok.com/@cure0721
+https://www.tiktok.com/@dreamwastakenwastaken
+https://www.tiktok.com/@glitch_productions
+https://www.tiktok.com/@naturalhabitok
+https://www.tiktok.com/@sekavines
+https://www.tiktok.com/@chippi.twins
+https://www.tiktok.com/@theunearthlyhub
+https://www.tiktok.com/@codaanim
+https://www.tiktok.com/@b2ang
+https://www.tiktok.com/@yeti_dyor
+https://www.tiktok.com/@animation_ni_edgar
+https://www.tiktok.com/@mojingxgz
+https://www.tiktok.com/@cherrytoon.tv
+https://www.tiktok.com/@vinhyu_
+https://www.tiktok.com/@minecraftice2025
+https://www.tiktok.com/@shiga_96
+https://www.tiktok.com/@vitzypie
+https://www.tiktok.com/@kingcrankykid
+https://www.tiktok.com/@slimevnyt
+https://www.tiktok.com/@soldrive
+https://www.tiktok.com/@t4kiw
+https://www.tiktok.com/@aanana_0
+https://www.tiktok.com/@syndromez_studio
+https://www.tiktok.com/@tamego7642
+https://www.tiktok.com/@err0r_404fa
+https://www.tiktok.com/@haemjjeo030
+https://www.tiktok.com/@sonnick3d
+https://www.tiktok.com/@almostgoodbits
+https://www.tiktok.com/@catsoupai
+https://www.tiktok.com/@nn161_9
+https://www.tiktok.com/@durable.egg
+https://www.tiktok.com/@wxndiipng
+https://www.tiktok.com/@fogmilo
+https://www.tiktok.com/@wit_mock
+https://www.tiktok.com/@jrokecraftonyt
+https://www.tiktok.com/@shanmuenglish
+https://www.tiktok.com/@route_i
+https://www.tiktok.com/@lennoxxa._
+https://www.tiktok.com/@imssy99
+https://www.tiktok.com/@nofuturegene
+https://www.tiktok.com/@animaestro_15
+https://www.tiktok.com/@shanghaiduck
+https://www.tiktok.com/@netflix
+https://www.tiktok.com/@bayashi.tiktok
+https://www.tiktok.com/@beatboxjcop
+https://www.tiktok.com/@northwest
+https://www.tiktok.com/@itskingchris
+https://www.tiktok.com/@uespiiiii.1115
+https://www.tiktok.com/@jakefellman
+https://www.tiktok.com/@king.science
+https://www.tiktok.com/@thequinettos
+https://www.tiktok.com/@talalanov
+https://www.tiktok.com/@pixar
+https://www.tiktok.com/@satoyu727
+https://www.tiktok.com/@_jepitot
+https://www.tiktok.com/@rabbert
+https://www.tiktok.com/@markcannatarofilms
+https://www.tiktok.com/@theanimemen
+https://www.tiktok.com/@byung_ari
+https://www.tiktok.com/@yimotapir
+https://www.tiktok.com/@kimpro828
+https://www.tiktok.com/@chada6in
+https://www.tiktok.com/@raredoodle
+https://www.tiktok.com/@gensho_yasuda
+https://www.tiktok.com/@jolly_show
+https://www.tiktok.com/@alan.becker
+https://www.tiktok.com/@slowsush
+https://www.tiktok.com/@karolineprihodko
+https://www.tiktok.com/@jmanimated01
+https://www.tiktok.com/@grugaming69
+https://www.tiktok.com/@poeypeptoofficial
+https://www.tiktok.com/@bbangthug
+https://www.tiktok.com/@noxaasht
+https://www.tiktok.com/@waroosh0
+https://www.tiktok.com/@retrobrx
+https://www.tiktok.com/@nonsense_eye
+https://www.tiktok.com/@that_one_animator_v0
+https://www.tiktok.com/@ta2subottlegod
+https://www.tiktok.com/@..hiyuki
+https://www.tiktok.com/@taoagou
+https://www.tiktok.com/@ricarroyt
+https://www.tiktok.com/@dir.lexo._
+https://www.tiktok.com/@unrestt
+https://www.tiktok.com/@circletoonstt
+https://www.tiktok.com/@ptjcomics
+https://www.tiktok.com/@seanway2
+https://www.tiktok.com/@andyl4nd
+https://www.tiktok.com/@_potg
+https://www.tiktok.com/@gungtong_
+https://www.tiktok.com/@wabievee
+https://www.tiktok.com/@toix22
+https://www.tiktok.com/@capybluh_
+https://www.tiktok.com/@skyewei1
+https://www.tiktok.com/@thezakazik
+https://www.tiktok.com/@okcorz
+https://www.tiktok.com/@yadro.greenscreen
+https://www.tiktok.com/@_bsphamphucngan
+https://www.tiktok.com/@amplected3
+https://www.tiktok.com/@anythingbecomemoe
+https://www.tiktok.com/@howcowuuu0
+https://www.tiktok.com/@sokdoksannim
+https://www.tiktok.com/@alchinal_cat
+https://www.tiktok.com/@over_sleep_zzz
+https://www.tiktok.com/@simi_loves_pizza
+https://www.tiktok.com/@morhunap
+https://www.tiktok.com/@telepurtle
+https://www.tiktok.com/@salzzak_art
+https://www.tiktok.com/@ggbss909
+https://www.tiktok.com/@popla_ko
+https://www.tiktok.com/@imsoulers
+https://www.tiktok.com/@playtime646
+https://www.tiktok.com/@jahrsell
+https://www.tiktok.com/@chrisovemery
+https://www.tiktok.com/@marshb4llz
+https://www.tiktok.com/@malonsanmeloney
+https://www.tiktok.com/@seapupshow
+https://www.tiktok.com/@adi_2real
+https://www.tiktok.com/@sangsang.commerce
+https://www.tiktok.com/@bormi2514
+https://www.tiktok.com/@touchme_midas
+https://www.tiktok.com/@certaepawis
+https://www.tiktok.com/@lufersux
+https://www.tiktok.com/@fandommrandom
+https://www.tiktok.com/@comicmartt
+https://www.tiktok.com/@prismation_abema
+https://www.tiktok.com/@roring_0831
+https://www.tiktok.com/@illi0884
+https://www.tiktok.com/@hico_012
+https://www.tiktok.com/@nemo_kimm
+https://www.tiktok.com/@mojongsap28
+https://www.tiktok.com/@odoo_cat
+https://www.tiktok.com/@dab1nim
+
+# Instagram 레퍼런스(장르 밖) · 인스타 저장 [A] (2026-12-07 · 총괄 · 비서1 · 루트 '인스타_저장목록_추적나눔_2026-12-07.txt')
+우리팀: https://www.instagram.com/ghs.contents2026/
+https://www.instagram.com/evanbodycomb/
+https://www.instagram.com/adamw/
+https://www.instagram.com/argenby/
+https://www.instagram.com/anwar/
+https://www.instagram.com/gooeyducktoons/
+https://www.instagram.com/o.bb_m/
+https://www.instagram.com/oryaka69/
+https://www.instagram.com/ramonn90/
+https://www.instagram.com/ak.supremo/
+https://www.instagram.com/aoe_ed88/
+https://www.instagram.com/by_pranes/
+https://www.instagram.com/itsmelisfis/
+https://www.instagram.com/karolineprihodko/
+https://www.instagram.com/lifewfarzy/
+https://www.instagram.com/mindblowonuniverse/
+https://www.instagram.com/northvalleygrp/
+https://www.instagram.com/rafaellatuma/
+https://www.instagram.com/sekavines/
+https://www.instagram.com/10.5billion/
+https://www.instagram.com/_edmondx/
+https://www.instagram.com/always__winnie/
+https://www.instagram.com/anithing.kr/
+https://www.instagram.com/antrofrog/
+https://www.instagram.com/arkquackie/
+https://www.instagram.com/arsen.la146/
+https://www.instagram.com/artbyshul/
+https://www.instagram.com/cadenmcdonald/
+https://www.instagram.com/carles_dalmau/
+https://www.instagram.com/colecaked/
+https://www.instagram.com/damolaa_x/
+https://www.instagram.com/danchmerk/
+https://www.instagram.com/dkdl_madmv/
+https://www.instagram.com/dylanthevi1lain/
+https://www.instagram.com/eartheye.kr/
+https://www.instagram.com/fandomtrashqwq/
+https://www.instagram.com/garbagoob/
+https://www.instagram.com/geeureka/
+https://www.instagram.com/gialores/
+https://www.instagram.com/hammyandolivia/
+https://www.instagram.com/hatsumino_8888/
+https://www.instagram.com/jevon_animations/
+https://www.instagram.com/jlmlan/
+https://www.instagram.com/johanne.juha/
+https://www.instagram.com/johnmichaelhowell/
+https://www.instagram.com/jpop_maru/
+https://www.instagram.com/k.prezzi/
+https://www.instagram.com/kokes_animations/
+https://www.instagram.com/liidixzy/
+https://www.instagram.com/lotusbubble/
+https://www.instagram.com/lucyisnotokay_official/
+https://www.instagram.com/nicocapone.comedy/
+https://www.instagram.com/noeldeyzel_bodybuilder/
+https://www.instagram.com/nuy_illust/
+https://www.instagram.com/pariniti_arts/
+https://www.instagram.com/power_art_yt/
+https://www.instagram.com/pu_oo8/
+https://www.instagram.com/puddleartstudio/
+https://www.instagram.com/rare_doodle/
+https://www.instagram.com/shuapeck/
+https://www.instagram.com/sinsin08051/
+https://www.instagram.com/so_wha.1/
+https://www.instagram.com/sonyakisa8/
+https://www.instagram.com/ssul.ssul.ssul/
+https://www.instagram.com/studiolky/
+https://www.instagram.com/tahilalats/
+https://www.instagram.com/tanitani0623/
+https://www.instagram.com/toontaxi/
+https://www.instagram.com/tovi_work/
+https://www.instagram.com/whynotmag_/
+https://www.instagram.com/wone_4/
+https://www.instagram.com/y.uuno/
+https://www.instagram.com/yaaapb/
+https://www.instagram.com/youareyeon_/
+https://www.instagram.com/ypk.raye/
+https://www.instagram.com/yuzu.yooja/
+https://www.instagram.com/candyjam_animations/
+https://www.instagram.com/circletoonsig/
+https://www.instagram.com/drowsyrbx/
+https://www.instagram.com/flambo.animation/
+https://www.instagram.com/freakanimations/
+https://www.instagram.com/itsdarktoon/
+https://www.instagram.com/little_mation/
+https://www.instagram.com/nepshublox/
+https://www.instagram.com/nivoraanimation/
+https://www.instagram.com/ourlittlefive.toons/
+https://www.instagram.com/pandeytoons/
+https://www.instagram.com/sk_animator/
+https://www.instagram.com/that_one_animator_v0/
+https://www.instagram.com/toonniq/
+https://www.instagram.com/zoomies_cartoons/
+
+# 직접 추가 2026-12-08
+https://www.youtube.com/@angel404
+
+# 직접 추가 2026-12-08
+https://www.youtube.com/@RomanceAgency
+
+# Instagram 개인 계정(저장 목록 · 비서 부계정 읽기 · 2026-12-08 자동)
+https://www.instagram.com/1llusi0n.118/
+https://www.instagram.com/1wfkc/
+https://www.instagram.com/aianime_17/
+https://www.instagram.com/alex_fishlad/
+https://www.instagram.com/aube.illustration/
+https://www.instagram.com/bloodnose.wav/
+https://www.instagram.com/blorbiter/
+https://www.instagram.com/crispycat208/
+
+# 직접 추가 2026-12-08 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UCrcBZDofBltcgGxphNia2tw
+
+# 직접 추가 2026-12-08 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UC0eLBYhxW9HC0P9PXQ73mpQ
+
+
+# 직접 추가 2026-12-08 · 추천 후보 7일 시험
+https://www.tiktok.com/@funochi
+
+# 직접 추가 2026-12-08 · 추천 후보 7일 시험
+https://www.tiktok.com/@yoaovelo
+
+# Instagram 개인 계정(저장 목록 · 비서 부계정 읽기 · 2026-12-08 자동)
+https://www.instagram.com/bethcartoonist/
+
+# 직접 추가 2026-12-08
+https://www.youtube.com/channel/UC0oePiysAHFbK9YIVeJoELg
+
+# 직접 추가 2026-12-08
+https://www.youtube.com/@Aiobahn
+
+# 직접 추가 2026-12-08
+https://www.youtube.com/@YourNoobDude
+
+# 직접 추가 2026-12-09
+https://www.youtube.com/@tp_chick
+
+# 직접 추가 2026-12-14 · source: recall_ip(표본 0건 큰 게임 IP · 총괄 승인 · 우리 자료 전체 기간 영상에서 고름 · search.list 0 · 성과 없으면 뺌 · 목록 data/recall_ip_channels.json)
+https://www.youtube.com/channel/UCY-sz0a3Thwckn-nU9qRKmw  
+https://www.youtube.com/channel/UClJ5OqRJIJu3UUEFwYpQLlw  
+https://www.youtube.com/channel/UCqmld-BIYME2i_ooRTo1EOg  
+https://www.youtube.com/channel/UC2PeMPA8PAOp-bynLoCeMLA  
+https://www.youtube.com/channel/UC2SpC8rL9LaeQriE4YNdyzA  
+https://www.youtube.com/channel/UCkGqwURQz9EW5zO1ieTsYuw  
+https://www.youtube.com/channel/UC8CX0LD98EDXl4UYX1MDCXg  
+# 2026-12-15 · source: recall_ip · 사용자 지적 12/15 놓친 빠른 쇼츠(Simply Animated · Hard Work Beats Money · 17.5시간 1,473만) · 같은 묶음 몫 안 +1곳
+https://www.youtube.com/channel/UCQeKU3-SyI5gioUe-3KO-0w  
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCcqYaaH1zimO3RMlFxE0Omw
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCNLcDFluni4jd3735h_tzQA
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCGyVEexSOXgGTWR1_kQjLrg
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCLbFbEBHb3j8rrUJbFHgi5w
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCkm0B-E73nem3VknTG7UHDQ
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@mrbeast
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@officialokezone
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@kimberly.loaiza
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@pawchio_tales
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@giannamjoyce
+
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.instagram.com/nateassets/
+
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.instagram.com/abbusif/
+
+# 직접 추가 2026-12-16 · 더블 체크 놓친 영상 · 자동 추가
+https://www.instagram.com/jozzoh12/
+
+# 직접 추가 2026-12-16 · 참고 릴스를 올린 계정 · 자동(12/16)
+https://www.instagram.com/blue.eyed.romantic/
+
+# Instagram 개인 계정(저장 목록 · 비서 부계정 읽기 · 2026-12-16 자동)
+https://www.instagram.com/ichikofilms/
+https://www.instagram.com/izzybn_art/
+https://www.instagram.com/justdanylul/
+https://www.instagram.com/justeguiliane/
+https://www.instagram.com/maxdfilmss/
+https://www.instagram.com/nazunas.lair/
+https://www.instagram.com/o.goopka/
+https://www.instagram.com/oxzxun/
+
+# Instagram 레퍼런스(장르 밖) · 인스타 저장 [B+] (2026-12-07 · 총괄 · 비서1 · 루트 '인스타_저장목록_추적나눔_2026-12-07.txt')
+https://www.instagram.com/_anime.amv._/
+https://www.instagram.com/_i.5wk/
+https://www.instagram.com/agu_knzm/
+https://www.instagram.com/airoria/
+https://www.instagram.com/aisendraw/
+https://www.instagram.com/alaska_elevated/
+https://www.instagram.com/alindraws/
+https://www.instagram.com/anime_sakuga/
+https://www.instagram.com/animeartstars/
+https://www.instagram.com/animeverse_editzs/
+https://www.instagram.com/animextol/
+https://www.instagram.com/aniplex_jp/
+https://www.instagram.com/arthyleric/
+https://www.instagram.com/artist_tips_daily/
+https://www.instagram.com/artof666k/
+https://www.instagram.com/artxrchives.mag/
+https://www.instagram.com/asuacenafavorita/
+https://www.instagram.com/azoura.art/
+https://www.instagram.com/bodam.sketch/
+https://www.instagram.com/canyonk_/
+https://www.instagram.com/charocked_/
+https://www.instagram.com/clipscultureig/
+https://www.instagram.com/craftsquartch4/
+https://www.instagram.com/crystalbeastie/
+https://www.instagram.com/cupkisu/
+https://www.instagram.com/curation_club/
+https://www.instagram.com/dcc_webtoon/
+https://www.instagram.com/dilyopa/
+https://www.instagram.com/djalesta/
+https://www.instagram.com/djm_art/
+https://www.instagram.com/draws.seal/
+https://www.instagram.com/duacaur/
+https://www.instagram.com/duartegouveiia/
+https://www.instagram.com/goodmovie_greatmovie/
+https://www.instagram.com/goofykittycats/
+https://www.instagram.com/hakeism/
+https://www.instagram.com/halleyisart/
+https://www.instagram.com/havtza/
+https://www.instagram.com/hyunsight/
+https://www.instagram.com/ido_anime/
+https://www.instagram.com/isaacspicz/
+https://www.instagram.com/jingzhiyong/
+https://www.instagram.com/kate___marko/
+https://www.instagram.com/kaye.creatives/
+https://www.instagram.com/kbsnews/
+https://www.instagram.com/kkmangakk/
+https://www.instagram.com/komugiko_2000/
+https://www.instagram.com/kosmos_nz/
+https://www.instagram.com/kse332/
+https://www.instagram.com/ligton1225/
+https://www.instagram.com/lingrongdang/
+https://www.instagram.com/lottolusdraws/
+https://www.instagram.com/marikaboniuk/
+https://www.instagram.com/matocart/
+https://www.instagram.com/metronovon/
+https://www.instagram.com/mitsuzen/
+https://www.instagram.com/moquddas_art_style/
+https://www.instagram.com/my.manga.museum/
+https://www.instagram.com/official_timespace/
+https://www.instagram.com/oshiruko465/
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.tiktok.com/@fahnijika
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.tiktok.com/@aipadi0
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.tiktok.com/@thespecial1.1
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCUWG17RpxXBZ4avKIqPX6CQ
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCBEGdZ3YyZ1qG1gSwUKKTCg
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCABS3ZlamhcnMvDZ22_7SrQ
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCxH0sQJKG6Aq9-vFIPnDZ2A
+
+# 직접 추가 2026-12-16 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCGhj3yWr0_SJbpP4mG3de_w
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@mikaylanogueira
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@yasminartdrawing
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@rmnftbl
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@nbcchicago
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.tiktok.com/@duolingobrasil
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCvz84_Q0BbvZThy75mbd-Dg
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UC3DocKssnXB36Jn27wn7Isw
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCLPShh_f73oTwsiMZehv1DQ
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCFlT9qksvX5TQrdjkFLGa2g
+
+# 직접 추가 2026-12-17 · 더블 체크 놓친 영상 · 자동 추가
+https://www.youtube.com/channel/UCrIZAWASOk3YtLr-z3xSLMA
+
+# Instagram 레퍼런스(장르 밖) · 인스타 저장 [B+] (2026-12-07 · 총괄 · 비서1 · 루트 '인스타_저장목록_추적나눔_2026-12-07.txt')
+https://www.instagram.com/amv.tt/
+https://www.instagram.com/brandontheoutcast/
+https://www.instagram.com/dicedip/
+https://www.instagram.com/history.me_me/
+https://www.instagram.com/josephofwater/
+
+# 직접 추가 2026-12-17
+https://www.youtube.com/@thedollhouse_OnlyDolls
+
+# 직접 추가 2026-12-17 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCs0Doa_M518CGs5KQQob4-A
+
+# 직접 추가 2026-12-17 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCrrsujm_msubVeDeO-M-Q6A
+
+# 직접 추가 2026-12-18 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCncBi36eUFUpMhSRwtiOmMw
+
+# 직접 추가 2026-12-18 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UCthVaQYuMaR7UVNywdf3VuQ
+
+# 직접 추가 2026-12-21
+https://www.youtube.com/channel/UC2zvQmDmTKccmEtDGT5y3BA
+
+# 직접 추가 2026-12-21
+https://www.youtube.com/channel/UCzJChEiqDKWtmWZJycgojkQ
+
+# 직접 추가 2026-12-21 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UCBZQzE2B5YCGAZ2ZkHo_twA
+
+# 직접 추가 2026-12-21 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UCvt8h7epszz7q0WeBshm2-A
+
+# 직접 추가 2026-12-21 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UCT40llTayDiKPp28PjLKDJQ
+
+# 직접 추가 2026-12-21 · 추천 후보 7일 시험
+https://www.tiktok.com/@siegetales
+
+# 직접 추가 2026-12-21 · 추천 후보 7일 시험
+https://www.tiktok.com/@larpniverse
+
+# 직접 추가 2026-12-21 · 추천 후보 7일 시험
+https://www.instagram.com/minecraft.ice2026/
+
+# 직접 추가 2026-12-21
+https://www.youtube.com/@SolivagantStick
+
+# 직접 추가 2026-12-21 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.tiktok.com/@nirooz.azougy
+
+# 직접 추가 2026-12-21
+https://www.tiktok.com/@legendjoshking_
+
+# 직접 추가 2026-12-21
+https://www.tiktok.com/@axel_dudee
+
+# 직접 추가 2026-12-21 · 참고 릴스를 올린 계정 · 자동(12/16)
+https://www.instagram.com/noctishield/
+
+# 직접 추가 2026-12-21 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UC9p4_zinPkfu79WSqHUxubw
+
+# 직접 추가 2026-12-21 · 참고 영상을 올린 계정 · 자동(12/16)
+https://www.youtube.com/channel/UC5EZrW11XSHSdbVae1Ni4xQ
+
+# 직접 추가 2026-12-21
+https://www.instagram.com/vibloai/
+
+# 직접 추가 2026-12-22 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UCiOSejLJqExtfq4DXehz3Tw
+
+# 직접 추가 2026-12-22 · 추천 후보 7일 시험
+https://www.youtube.com/channel/UCaibAh0n1V8lX8DDFDXCZYw

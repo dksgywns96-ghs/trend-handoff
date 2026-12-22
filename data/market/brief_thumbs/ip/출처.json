@@ -1,0 +1,203 @@
+{
+ "Grand Theft Auto VI": {
+  "src": "https://cdn.akamai.steamstatic.com/steam/apps/1546990/header.jpg",
+  "from": "steam",
+  "page": "https://store.steampowered.com/app/1546990/",
+  "date": "2026-12-08"
+ },
+ "Elf on the Shelf": {
+  "src": "https://upload.wikimedia.org/wikipedia/en/5/5a/The_Elf_on_the_Shelf_%28book%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://en.wikipedia.org/wiki/The_Elf_on_the_Shelf",
+  "date": "2026-12-08"
+ },
+ "약사의 혼잣말": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/c/cb/%EC%95%BD%EC%82%AC%EC%9D%98_%ED%98%BC%EC%9E%A3%EB%A7%90_1%EA%B6%8C_%ED%91%9C%EC%A7%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EC%95%BD%EC%82%AC%EC%9D%98_%ED%98%BC%EC%9E%A3%EB%A7%90",
+  "date": "2026-12-08"
+ },
+ "Spider-Man": {
+  "src": "https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://en.wikipedia.org/wiki/Spider-Man",
+  "date": "2026-12-08"
+ },
+ "Minecraft": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/f/f0/%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8_%ED%91%9C%EC%A7%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8",
+  "date": "2026-12-08"
+ },
+ "Petit Planet": {
+  "src": "https://upload.wikimedia.org/wikipedia/en/1/1d/Petit_Planet_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://en.wikipedia.org/wiki/Petit_Planet",
+  "date": "2026-12-08"
+ },
+ "Arknights": {
+  "src": "https://upload.wikimedia.org/wikipedia/en/a/aa/Arknights_icon.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://en.wikipedia.org/wiki/Arknights",
+  "date": "2026-12-08"
+ },
+ "fictionalcharacters": {
+  "miss": "2026-12-08"
+ },
+ "iworeatie": {
+  "miss": "2026-12-08"
+ },
+ "prankvideo": {
+  "miss": "2026-12-08"
+ },
+ "눈길엔 펭귄 걸음": {
+  "miss": "2026-12-08"
+ },
+ "떠날래 남을래": {
+  "miss": "2026-12-08"
+ },
+ "좋아요 백만 레전드 짤": {
+  "miss": "2026-12-08"
+ },
+ "The Hunger Games": {
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Hunger%20Games%20%28Scholastic%20Inc.%20YA%20novel%20series%29%20logo.webp?width=640",
+  "from": "wikidata",
+  "page": "https://www.wikidata.org/wiki/Q11679",
+  "date": "2026-12-08"
+ },
+ "Godzilla": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gojira_%281954%29_-_Behind_Scenes_2.jpg/330px-Gojira_%281954%29_-_Behind_Scenes_2.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EC%A7%80%EB%9D%BC",
+  "date": "2026-12-14"
+ },
+ "Fortnite": {
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/FortniteLogo.svg?width=640",
+  "from": "wikidata",
+  "page": "https://www.wikidata.org/wiki/Q349375",
+  "date": "2026-12-14"
+ },
+ "PUBG": {
+  "src": "https://thumb.wikimedia.org/wikipedia/ko/thumb/0/05/Battlegrounds_Cover_Art.png/330px-Battlegrounds_Cover_Art.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/PUBG%3A_BATTLEGROUNDS",
+  "date": "2026-12-14"
+ },
+ "오버워치 X 저저샤 컬래버": {
+  "miss": "2026-12-14"
+ },
+ "눈길 미끄러우니 펭귄 걸음으로 걸어요": {
+  "miss": "2026-12-14"
+ },
+ "연말 친구 리포트, 너무 정확한 거 아냐": {
+  "miss": "2026-12-14"
+ },
+ "Roblox": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Roblox_%282025%29_%28App_Icon%29.svg/langko-330px-Roblox_%282025%29_%28App_Icon%29.svg.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%A1%9C%EB%B8%94%EB%A1%9D%EC%8A%A4",
+  "date": "2026-12-14"
+ },
+ "Dragon Quest": {
+  "src": "https://thumb.wikimedia.org/wikipedia/ja/thumb/5/51/Gyoda_Saitama_Paddy_Field_Art_Of_Gyoda_City_2016_1.jpg/330px-Gyoda_Saitama_Paddy_Field_Art_Of_Gyoda_City_2016_1.jpg?utm_source=ja.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88",
+  "date": "2026-12-14"
+ },
+ "Harry Potter": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Harry_Potter_wordmark.svg/langko-330px-Harry_Potter_wordmark.svg.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%A6%AC_%ED%8F%AC%ED%84%B0_(%EC%98%81%ED%99%94_%EC%8B%9C%EB%A6%AC%EC%A6%88)",
+  "date": "2026-12-14"
+ },
+ "Brawl Stars": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/a/a4/%EB%B8%8C%EB%A1%A4%EC%8A%A4%ED%83%80%EC%A6%88_%EB%A1%9C%EA%B3%A0.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A1%A4%EC%8A%A4%ED%83%80%EC%A6%88",
+  "date": "2026-12-14"
+ },
+ "Pokémon": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/langko-330px-International_Pok%C3%A9mon_logo.svg.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0",
+  "date": "2026-12-21"
+ },
+ "The Legend of Zelda": {
+  "miss": "2026-12-14"
+ },
+ "aespa": {
+  "src": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/34/51/3b34518c-b3bf-7e16-ba15-edae76800268/888735957666_Cover.jpg/600x600bb.jpg",
+  "from": "itunes",
+  "page": "https://music.apple.com/us/album/kiss-n-tell-english-version-single/6837406698?uo=4",
+  "date": "2026-12-14"
+ },
+ "주술회전": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/c/c4/%EC%A3%BC%EC%88%A0%ED%9A%8C%EC%A0%84_1%EA%B6%8C_%ED%91%9C%EC%A7%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%88%A0%ED%9A%8C%EC%A0%84",
+  "date": "2026-12-21"
+ },
+ "나루토": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_series_manga_ko.svg/langko-330px-Logo_series_manga_ko.svg.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%A3%A8%ED%86%A0",
+  "date": "2026-12-21"
+ },
+ "VALORANT": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/langko-330px-Valorant_logo_-_pink_color_version.svg.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%B0%9C%EB%A1%9C%EB%9E%80%ED%8A%B8",
+  "date": "2026-12-14"
+ },
+ "Genshin Impact": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/c/ce/%EC%9B%90%EC%8B%A0_%EB%A1%9C%EA%B3%A0.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EC%9B%90%EC%8B%A0",
+  "date": "2026-12-21"
+ },
+ "Zenless Zone Zero": {
+  "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d2/Zenless_Zone_Zero_curved_box_logo.svg/330px-Zenless_Zone_Zero_curved_box_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://en.wikipedia.org/wiki/Zenless_Zone_Zero",
+  "date": "2026-12-14"
+ },
+ "Honkai: Star Rail": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/4/4d/%EB%B6%95%EA%B4%B4_%EC%8A%A4%ED%83%80%EB%A0%88%EC%9D%BC_%EB%A1%9C%EA%B3%A0.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%B6%95%EA%B4%B4%3A_%EC%8A%A4%ED%83%80%EB%A0%88%EC%9D%BC",
+  "date": "2026-12-14"
+ },
+ "Garena Free Fire": {
+  "miss": "2026-12-21"
+ },
+ "Mobile Legends: Bang Bang": {
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/MobileIsLegends.png?width=640",
+  "from": "wikidata",
+  "page": "https://www.wikidata.org/wiki/Q29564198",
+  "date": "2026-12-21"
+ },
+ "League of Legends": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/330px-League_of_Legends_2019_vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://en.wikipedia.org/wiki/League_of_Legends",
+  "date": "2026-12-21"
+ },
+ "紅白歌合戦": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/NHK_Kouhaku_logo_2021.png/330px-NHK_Kouhaku_logo_2021.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/NHK_%ED%99%8D%EB%B0%B1%EA%B0%80%ED%95%A9%EC%A0%84",
+  "date": "2026-12-21"
+ },
+ "귀멸의 칼날": {
+  "src": "https://upload.wikimedia.org/wikipedia/ko/f/f7/%EA%B7%80%EB%A9%B8%EC%9D%98_%EC%B9%BC%EB%82%A0_1%EA%B6%8C_%ED%91%9C%EC%A7%80.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EA%B7%80%EB%A9%B8%EC%9D%98_%EC%B9%BC%EB%82%A0",
+  "date": "2026-12-21"
+ },
+ "Wuthering Waves": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Wuthering_Waves_logo.svg/langko-330px-Wuthering_Waves_logo.svg.png?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "from": "wikipedia",
+  "page": "https://ko.wikipedia.org/wiki/%EB%AA%85%EC%A1%B0%3A_%EC%9B%8C%EB%8D%94%EB%A7%81_%EC%9B%A8%EC%9D%B4%EB%B8%8C",
+  "date": "2026-12-21"
+ }
+}

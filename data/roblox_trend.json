@@ -1,0 +1,492 @@
+{
+ "source": "roblox_trend",
+ "label": "Roblox 게임 (우리 자료 기준)",
+ "kind": "ip",
+ "fetched_at": "2026-12-21T10:04:19+09:00",
+ "window": {
+  "current": [
+   "2026-12-15",
+   "2026-12-21"
+  ],
+  "previous": [
+   "2026-12-08",
+   "2026-12-14"
+  ]
+ },
+ "read_from": [
+  "trends.db",
+  "keyword_rank/history.json",
+  "roblox_tracker_rows.json"
+ ],
+ "inputs": {
+  "roblox_tracker_rows.json": "2026-12-20 · 영상 882개 · 사용"
+ },
+ "kept_previous": false,
+ "source_labels": {
+  "youtube_video": "YouTube 인기 영상",
+  "youtube_shorts": "YouTube 쇼츠 순위",
+  "youtube_keyword": "YouTube 인기 키워드",
+  "tiktok_hashtag": "TikTok 해시태그",
+  "tiktok_video": "TikTok 인기 영상",
+  "tracker_video": "추적 채널 영상"
+ },
+ "dictionary_size": 51,
+ "items": [
+  {
+   "name": "Blade Ball",
+   "mentions": 5,
+   "prev_mentions": 6,
+   "change": -1,
+   "trend": "down",
+   "regions": {
+    "US": 5
+   },
+   "sources": {
+    "tracker_video": 5
+   },
+   "videos": [
+    {
+     "title": "When doomsday coming #RobloxAnimation #shorts #short #memes #roblox",
+     "url": "https://www.youtube.com/shorts/82VevedRVaw",
+     "views": 2559804,
+     "channel": "Hawks RBX",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-16",
+     "thumb": null
+    },
+    {
+     "title": "When family doomsday #RobloxAnimation #shorts #short #memes #roblox",
+     "url": "https://www.youtube.com/shorts/mdQZhtDxoEM",
+     "views": 2072415,
+     "channel": "Hawks RBX",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-15",
+     "thumb": null
+    },
+    {
+     "title": "The true friend #RobloxAnimation #shorts #short #memes #roblox",
+     "url": "https://www.youtube.com/shorts/ZPgkn04Xfyo",
+     "views": 1992591,
+     "channel": "Hawks RBX",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-17",
+     "thumb": null
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "name": "Forsaken",
+   "mentions": 3,
+   "prev_mentions": 2,
+   "change": 1,
+   "trend": "up",
+   "regions": {
+    "US": 2,
+    "?": 1
+   },
+   "sources": {
+    "tracker_video": 3
+   },
+   "videos": [
+    {
+     "title": "That was close(Forsaken animation) #forsaken #animation #forsakenroblox",
+     "url": "https://www.youtube.com/shorts/jkRBtk5j3Q0",
+     "views": 375788,
+     "channel": "GeekBlud",
+     "region": "?",
+     "source": "tracker_video",
+     "date": "2026-12-19",
+     "thumb": null
+    },
+    {
+     "title": "hot plate but its waterpark #goldfishiess",
+     "url": "https://www.youtube.com/shorts/ckusK8KVqdw",
+     "views": 265861,
+     "channel": "OoferGuide",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-17",
+     "thumb": null
+    },
+    {
+     "title": "mhhhhhhhh #goldfishiess",
+     "url": "https://www.youtube.com/shorts/X0atL-ioUu8",
+     "views": 31801,
+     "channel": "OoferGuide",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-19",
+     "thumb": null
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "name": "Dandy's World",
+   "mentions": 3,
+   "prev_mentions": 3,
+   "change": 0,
+   "trend": "same",
+   "regions": {
+    "ID": 2,
+    "?": 1
+   },
+   "sources": {
+    "tracker_video": 3
+   },
+   "videos": [
+    {
+     "title": "Stylized 🪮 | Original | #dandysworld #art #edit",
+     "url": "https://www.youtube.com/shorts/Z_rFUxFFrrw",
+     "views": 2905082,
+     "channel": "PoeyPepto",
+     "region": "ID",
+     "source": "tracker_video",
+     "date": "2026-12-18",
+     "thumb": null
+    },
+    {
+     "title": "Sacrifice 🤧 | Original | #dandysworld #art #edit",
+     "url": "https://www.youtube.com/shorts/aEeZUfsqsso",
+     "views": 2265689,
+     "channel": "PoeyPepto",
+     "region": "ID",
+     "source": "tracker_video",
+     "date": "2026-12-16",
+     "thumb": null
+    },
+    {
+     "title": "Ice Skating in Labs ❄⛸ | Dandy's World Animation #dandysworld #roblox #shorts #fyp #viral #trending",
+     "url": "https://www.youtube.com/shorts/9bYxwor5xEg",
+     "views": 1222316,
+     "channel": "Qurez_apples52",
+     "region": "?",
+     "source": "tracker_video",
+     "date": "2026-12-17",
+     "thumb": null
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "name": "99 Nights in the Forest",
+   "mentions": 2,
+   "prev_mentions": 0,
+   "change": 2,
+   "trend": "new",
+   "regions": {
+    "KR": 1,
+    "US": 1
+   },
+   "sources": {
+    "tracker_video": 2
+   },
+   "videos": [
+    {
+     "title": "Cute 99 Nights in the Monkey Game",
+     "url": "https://www.youtube.com/watch?v=D9wbcf_dKD4",
+     "views": 316357,
+     "channel": "순록",
+     "region": "KR",
+     "source": "tracker_video",
+     "date": "2026-12-18",
+     "thumb": null
+    },
+    {
+     "title": "Can the Deer Kill Me?  #roblox #99nightintheforest #thaisunboy",
+     "url": "https://www.youtube.com/shorts/tCUKGsw6i9g",
+     "views": 1681,
+     "channel": "thái SunboY",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-19",
+     "thumb": null
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "name": "Grow a Garden",
+   "mentions": 2,
+   "prev_mentions": 2,
+   "change": 0,
+   "trend": "same",
+   "regions": {
+    "US": 2
+   },
+   "sources": {
+    "tracker_video": 2
+   },
+   "videos": [
+    {
+     "title": "hot plate but its waterpark #goldfishiess",
+     "url": "https://www.youtube.com/shorts/ckusK8KVqdw",
+     "views": 265861,
+     "channel": "OoferGuide",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-17",
+     "thumb": null
+    },
+    {
+     "title": "mhhhhhhhh #goldfishiess",
+     "url": "https://www.youtube.com/shorts/X0atL-ioUu8",
+     "views": 31801,
+     "channel": "OoferGuide",
+     "region": "US",
+     "source": "tracker_video",
+     "date": "2026-12-19",
+     "thumb": null
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "name": "Brookhaven",
+   "mentions": 1,
+   "prev_mentions": 0,
+   "change": 1,
+   "trend": "new",
+   "regions": {
+    "GB": 1
+   },
+   "sources": {
+    "youtube_keyword": 1
+   },
+   "videos": [
+    {
+     "title": "brookhaven",
+     "url": "https://www.youtube.com/results?search_query=brookhaven",
+     "views": 481317,
+     "channel": null,
+     "region": "GB",
+     "source": "youtube_keyword",
+     "date": "2026-12-17",
+     "thumb": null
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "name": "Speed Draw",
+   "mentions": 1,
+   "prev_mentions": 0,
+   "change": 1,
+   "trend": "new",
+   "regions": {
+    "GB": 1
+   },
+   "sources": {
+    "youtube_video": 1
+   },
+   "videos": [
+    {
+     "title": "Drawing Our CRUSHES In Roblox Speed Draw...",
+     "url": "https://www.youtube.com/watch?v=hwR22WirMqU",
+     "views": 213628,
+     "channel": "Techy Plays",
+     "region": "GB",
+     "source": "youtube_video",
+     "date": "2026-12-16",
+     "thumb": "https://i.ytimg.com/vi/hwR22WirMqU/mqdefault.jpg"
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "name": "Steal a Brainrot",
+   "mentions": 1,
+   "prev_mentions": 1,
+   "change": 0,
+   "trend": "same",
+   "regions": {
+    "GB": 1
+   },
+   "sources": {
+    "youtube_keyword": 1
+   },
+   "videos": [
+    {
+     "title": "Roblox steal a brainrot",
+     "url": "https://www.youtube.com/results?search_query=Roblox%20steal%20a%20brainrot",
+     "views": 1346677,
+     "channel": null,
+     "region": "GB",
+     "source": "youtube_keyword",
+     "date": "2026-12-21",
+     "thumb": null
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "name": "Blox Fruits",
+   "mentions": 0,
+   "prev_mentions": 1,
+   "change": -1,
+   "trend": "down",
+   "regions": {},
+   "sources": {},
+   "videos": [],
+   "rank": 9
+  }
+ ],
+ "new_candidates": [
+  {
+   "name": "robloxanimation",
+   "videos": 32,
+   "example": {
+    "title": "Every night our parents send us outside 🌙 #huss #inthistown #roblox #robloxstory #robloxanimation",
+    "url": "https://www.tiktok.com/@synelite1/video/7713680158716087591"
+   }
+  },
+  {
+   "name": "family",
+   "videos": 8,
+   "example": {
+    "title": "Family reactions when saw you walking with a girl #roblox #robloxanimation",
+    "url": "https://www.youtube.com/shorts/xsiz2wmCkDU"
+   }
+  },
+  {
+   "name": "pmdamiann",
+   "videos": 6,
+   "example": {
+    "title": "Spawn Effect Update.. #pmdamiann #roblox #robloxanimation",
+    "url": "https://www.youtube.com/shorts/LwgVMtTN5YM"
+   }
+  },
+  {
+   "name": "huhcat gaming",
+   "videos": 4,
+   "example": {
+    "title": "Everyone in Your Server When a Rare Egg Appears 💀| HuhCat Gaming #roblox #animation",
+    "url": "https://www.youtube.com/shorts/EPY579ADZvk"
+   }
+  },
+  {
+   "name": "robloxmemes",
+   "videos": 4,
+   "example": {
+    "title": "The dog overtook the car 🐕 #roblox #memes #robloxmemes",
+    "url": "https://www.youtube.com/shorts/A4qK6yw-6-o"
+   }
+  },
+  {
+   "name": "robloxedit",
+   "videos": 3,
+   "example": {
+    "title": "Roblox Construction Cranes #roblox #potemer #robloxedit",
+    "url": "https://www.youtube.com/shorts/qXbknEfWyrw"
+   }
+  },
+  {
+   "name": "christmas",
+   "videos": 3,
+   "example": {
+    "title": "When Christmas Peace #RobloxAnimation #shorts #short #memes #roblox",
+    "url": "https://www.youtube.com/shorts/3rLRJhWOWOQ"
+   }
+  },
+  {
+   "name": "meccajohn",
+   "videos": 3,
+   "example": {
+    "title": "Old enemy #MeccaJohn #roblox #funny #memes #robloxmemes #reels #robloxanimation",
+    "url": "https://www.youtube.com/shorts/jZ8gDpAauDY"
+   }
+  },
+  {
+   "name": "doomsday",
+   "videos": 3,
+   "example": {
+    "title": "When family doomsday #RobloxAnimation #shorts #short #memes #roblox",
+    "url": "https://www.youtube.com/shorts/mdQZhtDxoEM"
+   }
+  },
+  {
+   "name": "potemer",
+   "videos": 3,
+   "example": {
+    "title": "Roblox Construction Cranes #roblox #potemer #robloxedit",
+    "url": "https://www.youtube.com/shorts/qXbknEfWyrw"
+   }
+  },
+  {
+   "name": "world",
+   "videos": 3,
+   "example": {
+    "title": "Wild World...🐺 #shorts #roblox #viral",
+    "url": "https://www.youtube.com/shorts/fcMVcXyBdw0"
+   }
+  },
+  {
+   "name": "reels",
+   "videos": 3,
+   "example": {
+    "title": "Old enemy #MeccaJohn #roblox #funny #memes #robloxmemes #reels #robloxanimation",
+    "url": "https://www.youtube.com/shorts/jZ8gDpAauDY"
+   }
+  },
+  {
+   "name": "after",
+   "videos": 3,
+   "example": {
+    "title": "roblox youtubers after getting EXPOSED.. 💀",
+    "url": "https://www.youtube.com/shorts/q76PA6HyNNE"
+   }
+  },
+  {
+   "name": "peppas house",
+   "videos": 2,
+   "example": {
+    "title": "ROBLOX PEPPA'S HOUSE ANOMALY..",
+    "url": "https://www.youtube.com/watch?v=TbpZm7cMYL0"
+   }
+  },
+  {
+   "name": "steal an egg",
+   "videos": 2,
+   "example": {
+    "title": "Stealing the Kinder 🥚 Attempt #3 | Steal An Egg #roblox #shorts",
+    "url": "https://www.youtube.com/shorts/XZ-4i9Hf3g8"
+   }
+  },
+  {
+   "name": "inthistown",
+   "videos": 2,
+   "example": {
+    "title": "Every night our parents send us outside 🌙 #huss #inthistown #roblox #robloxstory #robloxanimation",
+    "url": "https://www.tiktok.com/@synelite1/video/7713680158716087591"
+   }
+  },
+  {
+   "name": "pretended",
+   "videos": 2,
+   "example": {
+    "title": "I Pretended To Be SICK In Roblox..",
+    "url": "https://www.youtube.com/watch?v=G3DaFSvt1EI"
+   }
+  },
+  {
+   "name": "player",
+   "videos": 2,
+   "example": {
+    "title": "Every New Player in Steal an Egg Be Like... 💀| HuhCat Gaming #roblox #animation",
+    "url": "https://www.youtube.com/shorts/MKke5ItAGYM"
+   }
+  },
+  {
+   "name": "father",
+   "videos": 2,
+   "example": {
+    "title": "Father Santa #MeccaJohn #roblox #funny #memes #robloxmemes #reels #robloxanimation",
+    "url": "https://www.youtube.com/shorts/m-p90HuGrIQ"
+   }
+  }
+ ]
+}

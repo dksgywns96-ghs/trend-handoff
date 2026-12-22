@@ -1,0 +1,132 @@
+name: merge-test
+
+# 사이트 묶기 시험 배포(수동 실행만). 수집 · 데이터 커밋은 하지 않고, 지금 저장소 데이터로 만든 사이트에
+# 월별 인기 영상(…/monthly/)과 댓글 분석 대신 불러오기(…/comments/)를 더해
+# Cloudflare Pages 미리보기 가지(merge-test)에만 올린다. 운영(main) 주소는 그대로.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "올릴 곳 - preview: 옛 프로젝트의 미리보기 가지(merge-test) / ghscontents: 새 무료 주소 ghscontents.pages.dev(없으면 만듦 · 이름을 못 받으면 멈춤)"
+        type: choice
+        options: [preview, ghscontents]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: merge-test
+  cancel-in-progress: true
+
+jobs:
+  merge-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: 정적 사이트 생성
+        env:
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: |
+          pip install --quiet cryptography==44.0.0
+          python3 build.py
+
+      # 월별 받기가 실패한 날을 위해 지난 성공본을 Actions cache 에 보관(무료)
+      - name: 월별 지난 성공본 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: .monthly-cache
+          key: monthly-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: monthly-
+
+      - name: 월별 인기 영상 받기 (공개 저장소 · 실패해도 계속)
+        run: git clone --quiet --depth 1 https://github.com/dksgywns96-ghs/youtube-monthly.git "$RUNNER_TEMP/ym" || echo "::warning::월별 저장소를 받지 못함"
+
+      - name: 키워드 랭킹 지난 성공본 불러오기
+        uses: actions/cache/restore@v4
+        with:
+          path: .keyword-cache
+          key: keyword-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: keyword-
+
+      - name: 키워드 랭킹 받기 (공개 저장소 · 실패해도 계속)
+        run: git clone --quiet --depth 1 https://github.com/dksgywns96-ghs/trend-keyword-rank.git "$RUNNER_TEMP/kw" || echo "::warning::키워드 랭킹 저장소를 받지 못함"
+
+      - name: 사이트 묶기 (월별 · 키워드 복사 · 댓글 함수 준비)
+        env:
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+        run: python3 merge_sites.py --monthly "$RUNNER_TEMP/ym" --cache .monthly-cache --keyword "$RUNNER_TEMP/kw" --kw-cache .keyword-cache --deploy-dir "$RUNNER_TEMP/deploy"
+
+      - name: 월별 성공본 보관
+        if: hashFiles('.monthly-cache/index.html') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .monthly-cache
+          key: monthly-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: 키워드 랭킹 성공본 보관
+        if: hashFiles('.keyword-cache/index.html') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .keyword-cache
+          key: keyword-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: 새 프로젝트 준비 (ghscontents · 없으면 만들고 주소 확인)
+        if: inputs.target == 'ghscontents'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          sub=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$api/ghscontents" | python3 -c "import sys,json;d=json.load(sys.stdin);print((d.get('result') or {}).get('subdomain',''))")
+          if [ -z "$sub" ]; then
+            echo "새 프로젝트 ghscontents 를 만들어요"
+            sub=$(curl -s -X POST -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
+              -d '{"name":"ghscontents","production_branch":"main"}' "$api" | python3 -c "import sys,json;d=json.load(sys.stdin);print((d.get('result') or {}).get('subdomain','') or 'ERR '+str(d.get('errors')))")
+          fi
+          echo "받은 주소: $sub"
+          if [ "$sub" != "ghscontents.pages.dev" ]; then
+            echo "::error::ghscontents.pages.dev 를 받지 못했어요($sub). 배포하지 않아요."
+            # 다른 이름(뒤에 글자가 붙은 것)으로 만들어졌다면 바로 지워서 남기지 않음
+            case "$sub" in ghscontents-*.pages.dev) curl -s -X DELETE -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$api/ghscontents" > /dev/null && echo "만들어진 프로젝트를 지웠어요";; esac
+            exit 1
+          fi
+
+      - name: Cloudflare Pages 배포
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: ${{ inputs.target == 'ghscontents' && 'ghscontents' || 'trend-dashboard' }}
+          BRANCH: ${{ inputs.target == 'ghscontents' && 'main' || 'merge-test' }}
+        working-directory: ${{ runner.temp }}/deploy
+        run: npx --yes wrangler@4.165.0 pages deploy "$GITHUB_WORKSPACE/site" --project-name="$PROJECT" --branch="$BRANCH" --commit-dirty=true
+
+      # 두 경로가 열리는지 확인(상태 코드만 출력 · 경로 값은 출력하지 않음)
+      - name: 시험 주소 확인
+        env:
+          ACCESS_PATH: ${{ secrets.ACCESS_PATH }}
+          HOST: ${{ inputs.target == 'ghscontents' && 'ghscontents.pages.dev' || 'merge-test.trend-dashboard-df3.pages.dev' }}
+        run: |
+          B="https://$HOST/$ACCESS_PATH"
+          echo "확인 주소: https://$HOST/…"
+          sleep 20
+          fail=0
+          check() { code=$(curl -s -o /tmp/body -w "%{http_code}" -m 120 "$B/$1"); echo "$2: $code"; [ "$code" = "$3" ] || fail=1; }
+          check "" "대시보드" 200
+          check "monthly/" "월별 화면" 200
+          check "monthly/data/meta.json" "월별 자료(meta.json)" 200
+          check "keyword/" "키워드 랭킹 화면" 200
+          check "keyword/data.json" "키워드 자료(data.json)" 200
+          check "comments/" "댓글 화면(Render 대신 불러오기 · 깨우는 데 최대 1분)" 200
+          check "comments/api/auth" "댓글 api/auth" 200
+          grep -q '"required"' /tmp/body && echo "댓글 api/auth 응답 형식 정상" || { echo "댓글 api/auth 응답이 JSON 이 아님"; fail=1; }
+          code=$(curl -s -o /dev/null -w "%{http_code}" "$B/comments"); echo "끝 슬래시 없는 주소 → $code (301 이면 정상)"
+          root=$(curl -s "https://$HOST/" | grep -c 'id="gate"'); echo "루트 잠금 화면: $([ "$root" -ge 1 ] && echo 정상 || echo 확인 필요)"
+          exit $fail

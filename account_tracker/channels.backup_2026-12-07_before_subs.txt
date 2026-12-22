@@ -1,0 +1,20 @@
+# 추적할 YouTube 채널 주소를 한 줄에 하나씩 적어요.
+# 예: https://www.youtube.com/@handle  또는  https://www.youtube.com/channel/UC...
+# 공개 브랜드 · 크리에이터 채널만 적어요(개인 계정은 적지 않아요).
+# '#' 으로 시작하는 줄은 메모라서 읽지 않아요.
+# 줄 앞에 '우리팀:' 을 붙이면 우리 팀 채널로 표시해요(맨 위 · 기본 선택).
+# 아래 경쟁 채널은 Roblox 애니 · 스토리형 쇼츠 예시예요(2026-12-07 · YouTube 검색에서 고름 · 최근 영상 대부분이 쇼츠인 곳). 바꿔 적고 '수집.command' 를 다시 눌러요.
+
+우리팀: https://www.youtube.com/@ghs707x
+
+# 경쟁 · 참고 채널
+# 순록 — 99 Nights in the Forest 귀여운 애니
+https://www.youtube.com/channel/UCOKUKJy0Su_Gn3iyEyiPU-w
+# 응차TV — 99 Nights in the Forest 쇼츠(한국)
+https://www.youtube.com/channel/UC_QE5100RN_jk2lzXb8SshQ
+# zalia_snowDuck — Forsaken 애니메이션 쇼츠
+https://www.youtube.com/channel/UCRvzzzKfsSBkmNNsXTXxP5A
+# Respawn Animation — 99 Nights 캐릭터 스토리
+https://www.youtube.com/channel/UCiVb6_WjtmfarYuxw5i57mw
+# Buapepo — Roblox 애니메이션
+https://www.youtube.com/channel/UC3mWd193-FxrlO1SVGgJJOQ

@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>댓글 분석</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22cmR%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23F23A30%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23D91E18%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22url%28%23cmR%29%22%2F%3E%3Cpath%20d%3D%22M150%20150h212a20%2020%200%200%201%2020%2020v138a20%2020%200%200%201-20%2020h-6l18%2050-62-50H150a20%2020%200%200%201-20-20V170a20%2020%200%200%201%2020-20z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M182%20205h148M182%20240h148M182%20275h148%22%20stroke%3D%22%23E0261E%22%20stroke-width%3D%2220%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<style>
+/* 트렌드 사이트 5곳 공통 디자인 (원본 · 총괄 세션 관리 · 2026-12-07)
+   각 사이트 index.html 의 <style> 맨 앞에 이 내용을 그대로 붙이고, 사이트만의 규칙은 그 아래에 둔다.
+   색은 아래 변수만 쓴다(직접 색 코드 금지). 다크 모드는 기기 설정을 따라 자동. */
+:root{
+  --bg:#f7f7f5; --card:#ffffff; --ink:#1d1d1f; --sub:#5f5f66; --muted:#6b6b72;
+  --line:#e6e6e1; --line2:#d4d4ce; --hover:#f1f1ee;
+  --accent:#2563eb; --accent-bg:#eaf1fe; --on-accent:#ffffff;
+  --up:#15803d; --down:#dc2626; --new:#8a5a00; --new-bg:#fbefcf;
+  --warn:#8a5a00; --warn-bg:#fbefcf; --err:#b42318; --err-bg:#fdecea;
+  --yt:#ff0033; --tt:#1d1d1f; --ig:#d62976;
+  --radius:10px; --radius-lg:14px;
+  --font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141416; --card:#1c1c1f; --ink:#f2f2f3; --sub:#a8a8ae; --muted:#8f8f96;
+  --line:#2c2c31; --line2:#3a3a40; --hover:#232327;
+  --accent:#6ea0ff; --accent-bg:#1c2740; --on-accent:#0b0b0c;
+  --up:#4ade80; --down:#f87171; --new:#f5c451; --new-bg:#3a2f10;
+  --warn:#f5c451; --warn-bg:#3a2f10; --err:#ff8a80; --err-bg:#3d1a18;
+  --tt:#f2f2f3;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.num,td.num,.n{font-variant-numeric:tabular-nums}
+a{color:var(--accent)}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px 48px} /* 2026-12-07 넓힘(960→1400 · 사용자 승인) */
+
+/* 1) 머리말: 제목 + 갱신 시각(필수) */
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:20px 0 12px}
+.ph h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-.01em}
+.ph .meta{font-size:13px;color:var(--muted);margin-top:4px}
+
+/* 2) 필터: 둥근 칩 한 줄 (선택 = 파란 연한 배경) */
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.chip{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--sub);cursor:pointer;white-space:nowrap}
+.chip:hover{background:var(--hover)}
+.chip.on,.chip[aria-pressed=true]{background:var(--accent-bg);color:var(--accent);border-color:transparent;font-weight:600}
+select,input[type=text],input[type=search],input[type=url],input[type=password]{font:inherit;font-size:14px;height:38px;padding:0 12px;border-radius:var(--radius);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* 3) 버튼: 주 버튼은 화면당 하나 */
+.btn{font:inherit;font-size:14px;height:38px;padding:0 14px;border-radius:var(--radius);border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer}
+.btn:hover{background:var(--hover)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+
+/* 4) 순위표: 카드 하나 안에 줄 구분선 (줄마다 카드 금지) */
+.board{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
+.board .head,.board .row{display:grid;align-items:center;gap:12px;padding:10px 16px}
+.board .head{font-size:12px;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--line)}
+.board .row{border-top:1px solid var(--line)}
+.board .head+.row{border-top:0}
+.board .row:hover{background:var(--hover)}
+.board .row.sel{background:var(--accent-bg)}
+.rank{font-weight:600;font-variant-numeric:tabular-nums;text-align:center}
+.thumb{border-radius:8px;background:var(--hover);object-fit:cover;display:block}
+/* 순위표 썸네일 크기(2026-12-07 · 사용자 승인): 가로 영상 160×90 · 쇼츠(세로) 72×128 · 휴대폰은 각각 112×63 · 54×96. 이미지는 loading="lazy" */
+.thumb.lg{width:160px;height:90px}.thumb.lg.v{width:72px;height:128px}
+.title{font-weight:500;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sub{font-size:12px;color:var(--muted)}
+.big{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.right{text-align:right}
+
+/* 5) 변화·표시 (색은 뜻이 있을 때만) */
+.up{color:var(--up)} .down{color:var(--down)} .same{color:var(--muted)}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:5px;vertical-align:1px}
+.badge.new,.badge.meme{background:var(--new-bg);color:var(--new)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.badge.gray{background:var(--hover);color:var(--sub)}
+.pdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.pdot.yt{background:var(--yt)} .pdot.tt{background:var(--tt)} .pdot.ig{background:var(--ig)} .pdot.dy{background:var(--tt)} .pdot.x{background:var(--tt)} .pdot.bl{background:#00a1d6}
+#extq{margin:0 0 14px}#extq .row{grid-template-columns:1fr auto}#extq .st{font-size:12px;color:var(--sub)}#extq .st.fail{color:var(--yt)}
+
+/* 6) 카드 · 안내 · 빈 화면 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:16px}
+.note{font-size:13px;padding:10px 12px;border-radius:var(--radius);background:var(--warn-bg);color:var(--warn)}
+.note.err{background:var(--err-bg);color:var(--err)}
+.empty{padding:40px 16px;text-align:center;color:var(--muted)}
+
+/* 7) 비밀번호 화면 */
+.lock{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.lock h1{font-size:20px;font-weight:600;margin:0}
+
+@media (max-width:640px){.wrap{padding:0 16px 48px}.ph h1{font-size:19px}.board .head,.board .row{padding:9px 12px;gap:8px}.thumb.lg{width:112px;height:63px}.thumb.lg.v{width:54px;height:96px}}
+
+/* 댓글 분석 전용 */
+h2{font-size:15px;font-weight:600;margin:28px 0 10px}
+.inrow{display:flex;gap:8px}
+.inrow input{flex:1 1 auto;min-width:0}
+.btn:disabled{opacity:.5;cursor:default}
+.opt{display:flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:var(--sub);cursor:pointer}
+.opt input{margin:0}
+.prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:12px}
+.prog i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+#err:empty{display:none}
+#err{margin-top:10px}
+#out{display:none}
+.notes .note{margin-top:10px}
+.vid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start}
+.vid>a{text-decoration:none;color:inherit}
+.vid .ph-tt{display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;font-size:13px;color:var(--sub)}
+.vid .title{font-size:16px}
+.vstats{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font-size:13px;color:var(--sub)}
+.vstats b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.vmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:10px;font-size:13px;color:var(--muted)}
+.vmeta .btn{height:30px;font-size:13px;padding:0 10px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.toolbar input{flex:1;min-width:140px}
+.board .head,.board .row{grid-template-columns:32px minmax(0,1fr) auto}
+.board .row{align-items:start}
+.ctext{white-space:pre-wrap;word-break:break-word}
+.tr{margin-top:3px;font-size:13px;color:var(--sub);white-space:pre-wrap;word-break:break-word}
+.row img{max-width:200px;max-height:200px;border-radius:8px;margin-top:6px;display:block}
+.row .big{line-height:1.3}
+.row .big .sub{font-weight:400;display:block}
+@media (max-width:640px){
+  .inrow{flex-direction:column}
+  .vid{gap:12px}
+  .board .head,.board .row{grid-template-columns:24px minmax(0,1fr) auto}
+}
+/* 최근 분석 기록(2026-12-08 · 이 브라우저에만 저장) */
+/* 제목 아이콘(2026-12-08 · design_mockup/comment_icon.svg 벡터 그대로) */
+.ph h1 .hic{display:inline-block;width:1.2em;height:1.2em;vertical-align:-.22em;margin-right:6px}
+/* 이미지 · 움짤 댓글 2열 카드(2026-12-08 · TikTok 댓글 모양) */
+/* 2026-12-08 사용자 지시: 왼쪽 = 댓글 TOP 20(원문 + 번역) · 오른쪽 = 그림 · 움짤 댓글 · 좁은 화면은 위아래 */
+.cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}
+.cols.one{grid-template-columns:minmax(0,1fr)}
+@media (max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.mhd{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mhd h2{min-width:0}
+.mhd .btn{flex:none;height:32px;padding:0 12px;font-size:13px;white-space:nowrap}
+.mhd .btn[hidden]{display:none}
+.mmenu{position:fixed;z-index:1001;display:flex;flex-direction:column;padding:4px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:0 4px 16px rgba(0,0,0,.14)}
+.mmenu button{padding:9px 12px;border:0;border-radius:6px;background:none;color:var(--ink);font:500 14px/1.2 inherit;text-align:left;white-space:nowrap;cursor:pointer}
+.mmenu button:hover{background:var(--hover)}
+.mbig{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.78);cursor:zoom-out}
+.mbig img{max-width:100%;max-height:100%;object-fit:contain;background:var(--card);border-radius:var(--radius)}
+.msay{position:fixed;z-index:1002;left:50%;bottom:24px;transform:translateX(-50%);max-width:calc(100vw - 32px);padding:10px 16px;border-radius:999px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.14);font-size:14px}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+.bmsec{margin:0 0 16px}.bmsec summary{cursor:pointer;list-style:none}.bmsec summary::-webkit-details-marker{display:none}.bmsec summary::before{content:'▸ ';color:var(--sub)}.bmsec[open] summary::before{content:'▾ '}
+.bmrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.bmbtn{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff!important;font-weight:600;text-decoration:none;cursor:grab;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.bmsteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0;margin:0 0 12px;list-style:none}
+@media (max-width:900px){.bmsteps{grid-template-columns:minmax(0,1fr)}}
+.bmsteps li{border:1px solid var(--line);border-radius:var(--radius-lg);padding:12px;min-width:0}
+.bmpic{height:118px;border-radius:var(--radius);background:var(--hover);margin-bottom:10px;padding:10px;position:relative;overflow:hidden;font-size:11px}
+.bmbar{display:flex;align-items:center;gap:4px;background:var(--card);border-radius:6px;padding:4px 6px}.bmbar .dot{width:7px;height:7px;border-radius:50%;background:var(--line)}.bmbar .addr{margin-left:6px;color:var(--sub);white-space:nowrap;overflow:hidden}
+.bmbook{display:flex;gap:6px;margin-top:6px}.bmchip{padding:3px 8px;border-radius:6px;background:var(--card);color:var(--sub);white-space:nowrap}.bmchip.on{background:var(--accent);color:#fff}.bmchip.press{outline:3px solid rgba(0,113,227,.35)}
+.bmdrag{position:absolute;left:14px;bottom:12px;color:var(--accent);font-weight:700}
+.bmpost{display:grid;grid-template-columns:1.2fr 1fr;gap:6px;height:100%}.bmvid{background:#2a2a2e;color:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center}
+.bmcm{border:2px solid var(--accent);border-radius:6px;background:var(--card);padding:6px;display:flex;flex-direction:column;gap:5px;position:relative}.bmcm i{display:block;height:8px;border-radius:4px;background:var(--line)}.bmcm span{position:absolute;bottom:4px;right:6px;color:var(--accent);font-weight:700}
+.bmnew{margin-top:10px;padding:10px;border-radius:6px;background:var(--card);border:1px dashed var(--accent);color:var(--text)}
+kbd{display:inline-block;min-width:18px;padding:0 4px;margin:0 1px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;font:12px/18px inherit;text-align:center;background:var(--card)}
+.bmok{margin-top:12px}
+.mgone{margin-top:8px;padding:14px;border-radius:var(--radius);background:var(--hover);color:var(--sub);font-size:13px;text-align:center}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:12px 14px;min-width:0}
+.mhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;margin-bottom:6px}
+.mrank{min-width:22px;height:22px;border-radius:999px;background:var(--hover);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.mwho{font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%}
+.mtag{font-size:12px;color:var(--accent);background:var(--accent-bg);border-radius:999px;padding:1px 8px}
+.morig{margin-top:4px;font-size:13px;color:var(--sub)}.morig summary{cursor:pointer;color:var(--muted)}
+.mimg{display:block;margin-top:8px;border-radius:var(--radius);overflow:hidden;background:var(--hover)}
+.mimg img{display:block;width:100%;height:auto;max-height:260px;object-fit:contain;margin:0;max-width:none;border-radius:0}
+.mact{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.btn.mb{height:30px;padding:0 10px;font-size:12px;width:auto}
+.mact .a-only{display:none}.mwrap.anim .mact .a-only{display:inline-flex;align-items:center}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--muted)}
+.mlike{font-size:13px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+
+#hist{margin-top:4px}
+.hhead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hhead .btn{height:30px;font-size:13px;padding:0 10px}
+.board.hist .row{grid-template-columns:96px minmax(0,1fr) auto;align-items:center;cursor:pointer}
+.board.hist .row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.hth{width:96px;height:54px;border-radius:8px;background:var(--hover);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hth img{width:100%;height:100%;object-fit:cover;display:block;margin:0;max-width:none;max-height:none;border-radius:0}
+.hth svg{width:28px;height:28px}
+.htitle,.hprev{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hprev{font-size:13px;color:var(--sub);margin-top:2px}
+.hdel{border:0;background:none;color:var(--muted);font-size:18px;line-height:1;padding:6px 8px;border-radius:8px;cursor:pointer}
+.hdel:hover{background:var(--line);color:var(--ink)}
+.ex{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.ex li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.ex code{font-size:12px;color:var(--sub);word-break:break-all}
+.empty.sm{padding:14px 8px;font-size:12px}
+@media (max-width:640px){.board.hist .row{grid-template-columns:72px minmax(0,1fr) auto}.hth{width:72px;height:41px}}
+.sitenav{position:relative;z-index:10;display:flex;gap:6px;max-width:1400px;margin:0 auto;padding:12px 24px 0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){.sitenav{padding:12px 16px 0}} /* 2026-12-07 넓힘: 본문(.wrap 1,400 · 좌우 24 · 휴대폰 16)과 맞춤 */
+.sitenav::-webkit-scrollbar{display:none}
+.sitenav a{flex:0 0 auto;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.sitenav a.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+/* 메뉴 갱신 10(2026-12-08 · 사용자 결정): 휴대폰(640 이하)은 켜진 탭만 이름 · 나머지는 아이콘만 → 375 폭 한 줄. 이름은 화면에서만 숨기고 읽기 프로그램에는 남김 */
+@media (max-width:640px){.sitenav{gap:4px}.sitenav a{padding:7px 11px}.sitenav a:not(.on) .lb{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}}
+/* 로고 아이콘(2026-12-08): 글자 크기에 맞춰 약 17px · 글자 줄 가운데 */
+.sitenav .ic{display:inline-block;width:1.2em;height:1.2em;vertical-align:-.24em}
+/* TikTok 검정 원이 검정 바탕(밝게 = 켜진 탭 · 어둡게 = 꺼진 탭)에서 묻히지 않게 가는 테두리 */
+.sitenav .ic .ring{fill:none;stroke:var(--sn-ring,transparent);stroke-width:1.3}
+.sitenav a.on{--sn-ring:rgba(255,255,255,.6)}
+@media (prefers-color-scheme:dark){.sitenav a{--sn-ring:rgba(255,255,255,.42)}.sitenav a.on{--sn-ring:transparent}}
+/* 🏠 · 🛠 이모지와 이름 사이가 붙어 보이던 것(디자인 제안) */
+.sitenav .lb{margin-left:2px}
+</style>
+</head>
+<body>
+<nav class="sitenav">
+<a href="https://ghscontents.pages.dev/" data-sub="home/" title="이번 주 요약 · 주간 기획 브리프 · 수집 상태">🏠<span class="lb"> 이번 주</span></a>
+<a href="https://ghscontents.pages.dev/" data-sub="youtube/" title="YouTube: 이번 달 TOP · 지금 뜨는 것 · 우리 취향 계정"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x=".5" y="4.25" width="23" height="15.5" rx="4.6" fill="#FF0000"/><path d="M9.6 8.4 16 12l-6.4 3.6z" fill="#fff"/></svg><span class="lb"> YouTube</span></a>
+<a href="https://ghscontents.pages.dev/" data-sub="tiktok/" title="TikTok: 이번 달 TOP · 지금 뜨는 것 · 우리 취향 계정"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#000"/><circle class="ring" cx="12" cy="12" r="11.35"/><g fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path stroke="#25F4EE" transform="translate(-.7 -.7)" d="M13.2 5.4v9.4a3 3 0 1 1-3-3M13.2 5.4c.3 2 1.8 3.4 3.9 3.6"/><path stroke="#FE2C55" transform="translate(.7 .7)" d="M13.2 5.4v9.4a3 3 0 1 1-3-3M13.2 5.4c.3 2 1.8 3.4 3.9 3.6"/><path stroke="#fff" d="M13.2 5.4v9.4a3 3 0 1 1-3-3M13.2 5.4c.3 2 1.8 3.4 3.9 3.6"/></g></svg><span class="lb"> TikTok</span></a>
+<a href="https://ghscontents.pages.dev/" data-sub="instagram/" title="Instagram: 이번 달 TOP · 지금 뜨는 것 · 우리 취향 계정"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><radialGradient id="snIg" cx=".3" cy="1.07" r="1.35"><stop offset="0" stop-color="#FDF497"/><stop offset=".08" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".62" stop-color="#D6249F"/><stop offset=".92" stop-color="#285AEB"/></radialGradient></defs><rect x=".5" y=".5" width="23" height="23" rx="6.4" fill="url(#snIg)"/><g fill="none" stroke="#fff" stroke-width="1.9"><rect x="5.6" y="5.6" width="12.8" height="12.8" rx="3.8"/><circle cx="12" cy="12" r="3.1"/></g><circle cx="16.2" cy="7.8" r="1.05" fill="#fff"/></svg><span class="lb"> Instagram</span></a>
+<a href="https://ghscontents.pages.dev/" data-sub="china/" title="빌리빌리 · 도우인(중국): 이번 달 TOP · 지금 뜨는 것 · 우리 취향 계정"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="#1E88E5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.4 2.6 9.6 5.3M16.6 2.6 14.4 5.3M7.2 10.2l2.4.9M16.8 10.2l-2.4.9M7.6 19.5v1.6M16.4 19.5v1.6" stroke-width="2"/><rect x="2.2" y="5.3" width="19.6" height="14.2" rx="3.6" stroke-width="2.2"/><path d="M9.2 14q1.4 1.5 2.8 0 1.4 1.5 2.8 0" stroke-width="1.6"/></g></svg><span class="lb"> 빌리·도우인</span></a>
+<a href="https://ghscontents.pages.dev/" data-sub="music/" title="음악: 인기 음원 · 우리 취향 추천 · 유행 × 취향"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="snAm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FA233B"/><stop offset="1" stop-color="#FB5C74"/></linearGradient></defs><rect x=".5" y=".5" width="23" height="23" rx="5.4" fill="url(#snAm)"/><g fill="#fff" transform="translate(1.2 0)"><path d="M8.5 7.3 16.8 5.4v2.3L8.5 9.6z"/><rect x="8.5" y="8" width="1.3" height="8.5"/><rect x="15.5" y="6" width="1.3" height="8.9"/><ellipse cx="7.3" cy="16.5" rx="2.6" ry="2" transform="rotate(-20 7.3 16.5)"/><ellipse cx="14.3" cy="14.9" rx="2.6" ry="2" transform="rotate(-20 14.3 14.9)"/></g></svg><span class="lb"> 음악</span></a>
+<a href="https://ghscontents.pages.dev/" data-sub="tools/" class="on" title="도구: 댓글 분석 · 영상 다운로더">🛠<span class="lb"> 도구</span></a>
+</nav>
+<script>
+(()=>{
+const KEYS={dashUrl:"https",dlUrl:"http",trackUrl:"http",trendPw:"pw"};
+const get=k=>{try{return localStorage.getItem(k)||""}catch(_){return""}};
+const set=(k,v)=>{try{localStorage.setItem(k,v)}catch(_){}};
+const ok=(k,u)=>typeof u==="string"&&(KEYS[k]==="pw"?u.length>0&&u.length<=200:KEYS[k]==="https"?/^https:\/\/\S+$/.test(u):/^https?:\/\/\S+$/.test(u));
+const m=location.hash.match(/^#sn=([^&]*)$/);
+// 보안(2026-12-07): # 뒤로 받은 값은 우리 사이트 주소일 때만 받고, 이미 저장된 링크는 덮어쓰지 않아요(낯선 링크로 비밀번호가 새지 않게).
+const TRUST=u=>{try{const h=new URL(u).hostname;return /^(ghscontents|trend-dashboard-df3)\.pages\.dev$/.test(h)||h==="dksgywns96-ghs.github.io"||h==="comment-analyzer-x6c3.onrender.com"||h==="macbook-pro.tail7096fd.ts.net"||h==="localhost"||h==="127.0.0.1"}catch(_){return false}};
+if(m){try{const d=JSON.parse(decodeURIComponent(m[1]));for(const k in KEYS)if(typeof d[k]==="string"&&ok(k,d[k])&&(KEYS[k]==="pw"||(TRUST(d[k])&&!get(k))))set(k,d[k])}catch(_){}
+  history.replaceState(null,"",location.pathname+location.search)}
+const me=document.querySelector(".sitenav .savedlink.on");
+if(me)set(me.dataset.key,location.origin+location.pathname);
+// 묶은 주소(2026-12-07 · *.pages.dev/<비공개 경로>/ 아래에 대시보드 · monthly/ · comments/ 가 함께 있음)
+const seg=location.pathname.split("/")[1]||"";
+const HERE=location.hostname.endsWith(".pages.dev")&&seg?location.origin+"/"+seg+"/":"";
+if(HERE&&!me)set("dashUrl",HERE);
+const base=()=>{if(HERE)return HERE;const b=get("dashUrl").match(/^(https:\/\/[^\/]+\.pages\.dev\/[^\/#?]+\/)/);return b?b[1]:""};
+const target=a=>{const b=base();return b&&a.dataset.sub!==undefined?b+a.dataset.sub:""};
+document.querySelectorAll(".sitenav a").forEach(a=>{const t=target(a);if(t)a.href=t});
+const pass=go=>{const d={};for(const k in KEYS){const v=get(k);if(v)d[k]=v}if(go)d.go=go;return Object.keys(d).length?"#sn="+encodeURIComponent(JSON.stringify(d)):""};
+document.querySelectorAll(".sitenav a, a[data-alive]").forEach(a=>a.onclick=e=>{
+  if(a.classList.contains("on"))return;
+  const nt=e.metaKey||e.ctrlKey||e.shiftKey; /* 2026-12-21 사용자 지시: ⌘(맥) · Ctrl · Shift 를 누른 채 클릭하면 새 탭 · 새 창으로 열기 */
+  if(nt&&target(a))return; /* 묶은 주소 안 탭은 진짜 링크(a.href)가 있어서 브라우저에 맡겨요 */
+  e.preventDefault();
+  let u=target(a)||a.getAttribute("href");
+  if(!target(a)&&a.classList.contains("savedlink")){
+    const k=a.dataset.key,name=a.dataset.name;
+    u=get(k);
+    if(!u||e.altKey){
+      u=(prompt(name+"의 링크를 붙여 넣으세요.\n(한 번만 넣으면 메뉴의 다른 사이트에도 같이 기억돼요. 바꾸려면 Alt(Option)를 누른 채 클릭)",u)||"").trim().replace(/#.*$/,"");
+      if(!ok(k,u)){if(u)alert((KEYS[k]==="https"?"https://":"http:// 또는 https://")+" 로 시작하는 링크를 넣어 주세요.");return}
+      set(k,u);
+    }
+  }
+  u=u.replace(/#.*$/,"");
+  const tgo=!target(a)&&a.dataset.sub?a.dataset.sub:"";
+  const go=()=>{const to=new URL(u,location.href).origin===location.origin||!TRUST(new URL(u,location.href).href)?u:u+pass(tgo);nt?window.open(to,"_blank"):location.href=to};
+  // 메뉴 갱신 7(2026-12-08): 맥에서 도는 사이트는 누르기 전에 맥이 깨어 있는지 작은 그림(alive.gif)으로 확인해요(4초).
+  if(!nt&&a.dataset.alive&&TRUST(a.dataset.alive)){const im=new Image();let done=false;
+    const end=ok=>{if(done)return;done=true;ok?go():alert("맥이 잠들어 있어서 지금은 열 수 없어요.\n맥을 깨우면(덮개 열기 · 전원 연결) 1분쯤 뒤에 다시 열려요.")};
+    im.onload=()=>end(true);im.onerror=()=>end(false);setTimeout(()=>end(false),4000);
+    im.src=a.dataset.alive+"?t="+Date.now();return}
+  go();
+});
+/* 메뉴 갱신 9: 좁은 화면에서 켜진 탭이 화면 밖에 있으면 보이게 옮김(디자인 최소안) */
+try{const on=document.querySelector(".sitenav a.on");on&&on.scrollIntoView({block:"nearest",inline:"center"})}catch(_){}
+})();
+</script>
+
+<!-- 공통 잠금(2026-12-07): 다섯 사이트가 같은 비밀번호 하나를 써요. 한 번 맞히면 이 브라우저에 기억(trendPw)하고,
+     메뉴로 다른 사이트에 갈 때 위 스크립트가 # 뒤로 함께 넘겨서 다시 묻지 않아요.
+     쓰는 법: 사이트 스크립트에서  const pw = await trendLock(verify)  — verify(pw) 는 맞으면 true 를 돌려주는 사이트별 확인 함수
+     (암호화 사이트 = 복호화 성공 여부, 서버 사이트 = 서버 확인 결과). 잠금 동안 body 에 locked 가 붙고, 메뉴와 잠금 화면만 보여요. -->
+<style>
+body.locked>*:not(.sitenav):not(#trendlock):not(script):not(style){display:none!important}
+#trendlock form{display:flex;gap:8px;width:min(340px,90vw)}#trendlock input{flex:1}
+#trendlock .msg{min-height:1.5em;color:var(--err)}
+</style>
+<script>
+window.trendLock=async function(verify){
+  const K="trendPw";
+  const get=()=>{try{return localStorage.getItem(K)||""}catch(_){return""}};
+  const set=v=>{try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(_){}};
+  const tryPw=async p=>{try{return !!(await verify(p))}catch(_){return false}};
+  const saved=get();
+  if(saved){if(await tryPw(saved))return saved;set("")}
+  document.body.classList.add("locked");
+  const box=document.createElement("div");box.id="trendlock";box.className="lock";
+  box.innerHTML='<h1>트렌드 사이트</h1><div class="sub">비밀번호를 한 번 넣으면 이 컴퓨터에서는 다시 묻지 않아요.</div>'
+   +'<form><input type="password" autocomplete="current-password" aria-label="비밀번호" placeholder="비밀번호"><button class="btn primary">열기</button></form><div class="msg" role="alert"></div>';
+  const nav=document.querySelector(".sitenav");nav?nav.after(box):document.body.prepend(box);
+  const inp=box.querySelector("input"),msg=box.querySelector(".msg");inp.focus();
+  return new Promise(res=>{box.querySelector("form").onsubmit=async e=>{e.preventDefault();
+    const p=inp.value;if(!p){msg.textContent="비밀번호를 넣어 주세요.";return}
+    msg.textContent="확인 중…";
+    if(await tryPw(p)){set(p);box.remove();document.body.classList.remove("locked");res(p)}
+    else{msg.textContent="비밀번호가 맞지 않아요.";inp.select()}}});
+};
+</script>
+<div class="wrap">
+  <div class="ph">
+    <div>
+      <h1><svg class="hic" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 512 512"><defs><linearGradient id="cmR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F23A30"/><stop offset="1" stop-color="#D91E18"/></linearGradient></defs><circle cx="256" cy="256" r="240" fill="url(#cmR)"/><path d="M150 150h212a20 20 0 0 1 20 20v138a20 20 0 0 1-20 20h-6l18 50-62-50H150a20 20 0 0 1-20-20V170a20 20 0 0 1 20-20z" fill="#fff"/><path d="M182 205h148M182 240h148M182 275h148" stroke="#E0261E" stroke-width="20" stroke-linecap="round"/></svg>댓글 분석</h1>
+      <div class="meta" id="phmeta">영상 댓글 좋아요 상위 20개 · 한국어 번역 · 분석할 때마다 새로 갱신</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="inrow">
+      <input type="url" id="url" placeholder="분석할 영상 주소를 붙여 넣으세요" autofocus>
+      <button class="btn primary" id="go">분석 시작</button>
+    </div>
+    <label class="opt"><input type="checkbox" id="full"> 정밀 모드 · 댓글 전체를 확인해요(몇 분 걸림). 끄면 빠른 모드예요.</label>
+    <div id="status" style="display:none">
+      <div class="prog"><i id="bar"></i></div>
+      <div class="sub" id="msg" style="margin-top:6px"></div>
+    </div>
+    <div class="note err" id="err"></div>
+    <div class="card bmok" id="bmok" style="display:none"></div>
+  </div>
+
+  <details class="card bmsec" id="bmsec">
+    <summary><b>⚡ 빠른 길: 버튼 설치</b> <span class="sub">인스타그램 · 도우인 · X · 빌리빌리 댓글을 바로 가져와요(컴퓨터 크롬 · 사파리)</span></summary>
+    <div class="bmrow"><a class="bmbtn" id="bmlink" href="#" title="즐겨찾기 줄로 끌어다 놓으세요">💬 댓글 분석으로 보내기</a><span class="sub">← 이 버튼을 <b>누르지 말고</b> 즐겨찾기 줄로 끌어다 놓으세요</span></div>
+    <ol class="bmsteps">
+      <li><div class="bmpic"><div class="bmbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="addr">ghscontents.pages.dev/comments/</span></div><div class="bmbook"><span class="bmchip on">💬 댓글 분석으로 보내기</span><span class="bmchip">즐겨찾기</span></div><div class="bmdrag">↑ 여기로 끌어다 놓기</div></div>
+        <b>① 버튼을 즐겨찾기 줄로 끌어다 놓기</b><div class="sub">즐겨찾기 줄이 안 보이면 크롬 <kbd>⌘</kbd><kbd>⇧</kbd><kbd>B</kbd> · 사파리 <kbd>⌘</kbd><kbd>⇧</kbd><kbd>B</kbd> 를 눌러 켜요. 한 번만 하면 돼요.</div></li>
+      <li><div class="bmpic"><div class="bmpost"><div class="bmvid">게시물 · 영상</div><div class="bmcm"><i></i><i></i><i></i><i></i><span>댓글 창</span></div></div></div>
+        <b>② 게시물을 열고 댓글이 보이게 하기</b><div class="sub">인스타그램은 게시물 오른쪽 댓글 목록 · 도우인은 영상 오른쪽 '评论'(댓글) · X 는 포스트 아래 답글 · 빌리빌리는 영상 아래 '评论' 까지 내려요.</div></li>
+      <li><div class="bmpic"><div class="bmbook"><span class="bmchip on press">💬 댓글 분석으로 보내기</span></div><div class="bmnew">새 창 → 댓글 TOP 20 + 번역 + 그림 댓글</div></div>
+        <b>③ 즐겨찾기 줄의 '💬 댓글 분석으로 보내기' 누르기</b><div class="sub">화면의 댓글을 몇 초 동안 읽은 뒤 새 창에 결과가 나와요. 좋아요 · 팔로우 · 댓글 쓰기는 하지 않아요(보기만).</div></li>
+    </ol>
+    <div class="sub">· 휴대폰에서는 안 돼요(컴퓨터 크롬 · 사파리용). · 화면에 보인 댓글만 가져와요. · '새 창이 막혔어요'가 나오면 주소창 오른쪽의 팝업 허용을 눌러 주세요. · 버튼이 안 맞으면 주소만 넣어도 돼요(비서가 읽어 와요 · 느림).</div>
+  </details>
+
+
+  <div id="extq" style="display:none"><div class="hhead"><h2>비서가 읽는 중</h2></div><div id="extbody"></div>
+    <div class="sub" style="margin-top:6px">인스타그램 · 도우인 · X · 빌리빌리는 비서가 앱 브라우저로 읽어 와요(보통 몇 분 ~ 몇 시간 · 맥이 켜져 있어야 해요). 이 화면을 닫아도 돼요. 다 읽으면 '최근 분석'에 저절로 들어와요.</div></div>
+
+  <div id="hist">
+    <div class="hhead"><h2>최근 분석</h2><button class="btn" id="hclear" style="display:none">모두 지우기</button></div>
+    <div id="hbody"></div>
+    <div class="sub" style="margin-top:8px">기록은 이 브라우저에만 남아요(최근 30건). 다른 컴퓨터 · 휴대폰과는 나눠지지 않아요.</div>
+  </div>
+
+  <div class="empty" id="empty">영상 주소를 넣고 <b>분석 시작</b>을 누르면, 좋아요가 많은 댓글 20개를 한국어 번역과 함께 보여 줘요.<br>빠른 모드는 보통 10~30초, 정밀 모드는 몇 분 걸려요.</div>
+
+  <div id="out">
+    <div class="notes"><div class="note" id="warnnote" style="display:none"></div></div>
+    <h2>영상</h2>
+    <div class="card vid" id="vid"></div>
+
+    <div class="cols" id="cols">
+    <div class="colL">
+    <h2>댓글 TOP 20</h2>
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="검색" oninput="render()">
+      <select id="lang" onchange="render()"><option value="">모든 언어</option></select>
+      <button class="btn" onclick="dl()">CSV 내려받기</button>
+    </div>
+    <div class="sub" id="trnote" style="margin:-4px 0 8px"></div>
+    <div class="board" id="list"></div>
+    </div>
+
+    <div class="colR" id="imgsec">
+      <div class="mhd"><h2 id="imgh">이미지·움짤 댓글</h2><button class="btn" id="mplay" type="button" onclick="mToggle()" hidden>⏸ 멈춤</button></div>
+      <div class="sub" id="imgnote" style="margin:-4px 0 10px"></div>
+      <div class="mgrid" id="imgs"></div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const LANG={en:'영어',es:'스페인어',id:'인도네시아어',pt:'포르투갈어',fr:'프랑스어',de:'독일어',it:'이탈리아어',ru:'러시아어',tr:'튀르키예어',th:'태국어',ms:'말레이어',pl:'폴란드어',ar:'아랍어',ja:'일본어',ko:'한국어',vi:'베트남어',my:'미얀마어',az:'아제르바이잔어',zh:'중국어','zh-cn':'중국어','zh-tw':'중국어',hi:'힌디어',tl:'필리핀어',fil:'필리핀어',nl:'네덜란드어',sv:'스웨덴어',uk:'우크라이나어',ro:'루마니아어',el:'그리스어',he:'히브리어',fa:'페르시아어',ur:'우르두어',bn:'벵골어',ta:'타밀어',sw:'스와힐리어',un:'미상'};
+const LN=k=>LANG[k]||(k?k.toUpperCase():'');
+const $=id=>document.getElementById(id);
+const fmt=n=>Number(n||0).toLocaleString('ko-KR');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function big(n){return n>=1e8?(n/1e8).toFixed(1)+'억':n>=1e4?(n/1e4).toFixed(n>=1e6?0:1)+'만':fmt(n)}
+let R=null,T0=0,PW='';
+const enc=p=>encodeURIComponent(p||'');
+const H=()=>(PW?{'X-Key':enc(PW)}:{});
+const ik=u=>u+(R&&R.imgt?'?t='+encodeURIComponent(R.imgt):'');
+const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(String(u||''))?u:'#';
+const when=t=>{const d=new Date(t*1000);return `${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`};
+try{localStorage.removeItem('akey')}catch(_){}
+const READY=(async()=>{
+  let need=false;
+  try{need=(await (await fetch('api/auth')).json()).required}catch(_){}
+  if(need)PW=await trendLock(async p=>(await (await fetch('api/auth',{headers:{'X-Key':enc(p)}})).json()).ok===true);
+})();
+$('go').onclick=()=>start();
+/* ⚡ 빠른 길 북마클릿(2026-12-08) — 사용자 브라우저가 화면의 댓글을 읽어 이 창으로 넘겨요. 서버는 그 플랫폼을 부르지 않아요. */
+const BM_SRC=String.raw`(async()=>{
+/* 💬 댓글 분석으로 보내기 — 화면에 보이는 댓글만 읽어요(보기만 · 좋아요 · 팔로우 · 댓글 쓰기 안 함) */
+const T='__TARGET__',O=new URL(T).origin;
+const h=location.hostname;
+const P=/(^|\.)instagram\.com$/.test(h)?'instagram':/(^|\.)douyin\.com$/.test(h)?'douyin':/(^|\.)(x|twitter)\.com$/.test(h)?'x':/(^|\.)bilibili\.com$/.test(h)?'bilibili':'';
+if(!P){alert('💬 댓글 분석\n\n인스타그램 · 도우인 · X · 빌리빌리 게시물(영상) 화면에서 눌러 주세요.');return}
+if(window.__caBusy)return;window.__caBusy=1;
+const W=ms=>new Promise(r=>setTimeout(r,ms)),R={},L=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean);
+const box=document.createElement('div');box.style.cssText='position:fixed;z-index:2147483647;top:16px;right:16px;max-width:320px;background:#1d1d1f;color:#fff;padding:12px 16px;border-radius:12px;font:14px/1.45 -apple-system,BlinkMacSystemFont,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)';
+box.textContent='💬 댓글을 읽는 중…';document.body.appendChild(box);
+const done=m=>{box.textContent=m;setTimeout(()=>box.remove(),4000);window.__caBusy=0};
+const pic=i=>/^https:/.test(i.src)&&!/^\[.+\]$/.test(i.alt||'')&&(i.naturalWidth||i.width)>=60;
+let info={};
+const F={
+instagram(){for(const t of document.querySelectorAll('time')){let c=t;for(let i=0;i<10;i++){c=c.parentElement;if(!c)break;if(/(좋아요|likes?)\s*[\d,.]+|[\d,.]+\s*likes?/i.test(c.innerText)&&c.querySelectorAll('time').length===1)break}
+ if(!c||c.querySelectorAll('time').length!==1)continue;const l=L(c.innerText),li=l.findIndex(s=>/^좋아요\s*[\d,.]+\s*개$|^[\d,.]+\s*likes?$/i.test(s));if(li<0)continue;
+ const user=(c.querySelector('a[href^="/"]')?.getAttribute('href')||'').replace(/\//g,'')||l[0],tt=t.innerText.trim(),ti=l.findIndex(s=>s.replace(/[\s·]*(수정됨|Edited)$/,'')===tt);
+ const text=l.slice(ti+1,li).filter(s=>!/^[\s·]*(작성자|수정됨|Author|Edited)?$/.test(s)).join('\n');
+ const imgs=[...c.querySelectorAll('img')].filter(i=>!/프로필|profile/i.test(i.alt||'')&&!/-19\//.test(i.src)&&pic(i)).map(i=>i.src);
+ const k=user+'|'+text.slice(0,60);if(!R[k])R[k]={user,text:text||'[움짤 댓글 · 웹에서는 그림이 안 보여요]',likes:+(l[li].replace(/[^\d]/g,''))||0,time:t.getAttribute('datetime'),imgs:[...new Set(imgs)].slice(0,4),gif:!text||imgs.some(s=>/giphy/.test(s))}}
+ const og=n=>document.querySelector('meta[property="og:'+n+'"]')?.content||'',sc=(location.pathname.match(/\/(?:p|reels?|tv)\/([\w-]+)/)||[])[1],d=og('description');
+ if(d&&sc&&og('url').includes(sc)){const i=d.indexOf(' - '),j=d.indexOf(' - ',i+3),q=d.indexOf(': "',j),ns=(i>0?d.slice(0,i):'').match(/\d[\d.,]*\s*[KMkm만천억]?/g)||[];
+  if(i>0&&j>i&&/^[\w.]{1,40}$/.test(d.slice(i+3,j).trim())){info.author=d.slice(i+3,j).trim();info.likes=(ns[0]||'').replace(/\s/g,'');info.comments=(ns[1]||'').replace(/\s/g,'')}
+  if(q>0)info.desc=d.slice(q+3).replace(/"\.?\s*$/,'').split('\n')[0].trim()}
+ if(!info.author){const a=document.querySelector('header a[href^="/"]');if(a)info.author=a.getAttribute('href').replace(/\//g,'')}},
+douyin(){for(const e of document.querySelectorAll('[data-e2e="comment-item"]')){if(e.parentElement.closest('[data-e2e="comment-item"]'))continue;const l=L(e.innerText);const user=l[0];
+ const ti=l.findIndex((s,j)=>j>0&&/前|·|\d{4}-\d|\d{1,2}-\d{1,2}/.test(s)&&s.length<30);if(ti<0)continue;
+ const text=l.slice(1,ti).filter(s=>!/^(\.\.\.|作者|作者赞过|作者回复过|置顶)$/.test(s)).join('\n'),likes=l[ti+1]&&/^[\d.]+[万wW]?$/.test(l[ti+1])?l[ti+1]:0,rep=(e.innerText.match(/展开(\d+)条回复/)||[])[1]||0;
+ const imgs=[...e.querySelectorAll('img')].filter(i=>i.closest('[data-e2e="comment-item"]')===e&&!i.closest('a[href*="/user/"]')&&!/emoji/i.test(i.src)&&pic(i)).map(i=>i.src);
+ const k=user+'|'+text.slice(0,60);if(!R[k]&&(text||imgs.length))R[k]={user,text,likes,replies:+rep,imgs:[...new Set(imgs)].slice(0,4)}}
+ info.author=(document.querySelector('[data-e2e="user-info"]')?.innerText||'').split('\n')[0].trim();info.desc=document.title.replace(/ - 抖音$/,'');const dg=k=>(document.querySelector('[data-e2e="'+k+'"]')?.innerText||'').trim().split('\n')[0];info.likes=dg('video-player-digg');info.comments=dg('feed-comment-icon');},
+x(){const id=(location.pathname.match(/status\/(\d+)/)||[])[1];for(const a of document.querySelectorAll('article[data-testid="tweet"]')){
+ const own=id&&[...a.querySelectorAll('a[href*="/status/"]')].some(x=>x.getAttribute('href').split('/status/')[1]?.split(/[/?]/)[0]===id&&x.querySelector('time'));
+ const user=(a.querySelector('[data-testid="User-Name"] a[href^="/"]')?.getAttribute('href')||'').replace(/\//g,'');
+ const text=a.querySelector('[data-testid="tweetText"]')?.innerText||'',g=a.querySelector('[role="group"]')?.getAttribute('aria-label')||'';
+ const likes=((g.match(/([\d,]+)\s*(마음에 들어요|likes?|いいね)/i)||[])[1]||'0').replace(/,/g,''),reps=((g.match(/([\d,]+)\s*(답글|repl)/i)||[])[1]||'0').replace(/,/g,'');
+ if(own){info={author:user,desc:text.slice(0,200),likes:+likes,comments:+reps};continue}
+ if(!a.querySelector('time'))continue;/* 시간이 없는 글 = 광고 */
+ const imgs=[...a.querySelectorAll('img[src*="pbs.twimg.com/media"]')].map(i=>i.src).concat([...a.querySelectorAll('video[poster*="tweet_video_thumb"]')].map(v=>v.poster));
+ const k=user+'|'+text.slice(0,60);if(!R[k]&&(text||imgs.length))R[k]={user,text,likes:+likes,replies:+reps,time:a.querySelector('time').getAttribute('datetime'),imgs:imgs.slice(0,4),gif:!!a.querySelector('video[poster*="tweet_video_thumb"]')}}},
+bilibili(){const sr=document.querySelector('bili-comments')?.shadowRoot;if(!sr)return;for(const t of sr.querySelectorAll('bili-comment-thread-renderer')){const r=t.shadowRoot?.querySelector('bili-comment-renderer')?.shadowRoot;if(!r)continue;
+ const user=r.querySelector('bili-comment-user-info')?.shadowRoot?.querySelector('#user-name')?.innerText.trim()||'',text=r.querySelector('bili-rich-text')?.shadowRoot?.querySelector('#contents')?.innerText.trim()||'';
+ const act=r.querySelector('bili-comment-action-buttons-renderer')?.shadowRoot,likes=act?.querySelector('#like #count')?.innerText.trim()||0,pub=act?.querySelector('#pubdate')?.innerText.trim()||'';
+ const ps=r.querySelector('bili-comment-pictures-renderer')?.shadowRoot,imgs=ps?[...ps.querySelectorAll('img')].map(i=>i.src.replace(/@.*$/,'')).filter(s=>/^https:/.test(s)):[];
+ const k=user+'|'+text.slice(0,60);if(!R[k]&&(text||imgs.length))R[k]={user,text,likes,time:/^\d{4}-\d\d-\d\d/.test(pub)?pub.slice(0,10):null,imgs:imgs.slice(0,4)}}
+ info.desc=(document.querySelector('h1')?.innerText||document.title.replace(/_哔哩哔哩.*$/,'')).trim();info.author=(document.querySelector('meta[name="author"]')?.content||document.querySelector('.up-name')?.innerText||'').trim();
+ info.plays=document.querySelector('.view-text')?.innerText.trim();info.likes=document.querySelector('.video-like-info')?.innerText.trim();}
+}[P];
+const pane=()=>{if(P==='instagram')return[...document.querySelectorAll('div')].filter(d=>d.scrollHeight>d.clientHeight+50&&getComputedStyle(d).overflowY!=='visible'&&d.querySelector('time')).sort((a,b)=>a.clientHeight-b.clientHeight)[0];
+ if(P==='douyin'){let c=document.querySelector('[data-e2e="comment-item"]');while(c&&c!==document.body){c=c.parentElement;if(c&&c.scrollHeight>c.clientHeight+50&&/(auto|scroll)/.test(getComputedStyle(c).overflowY))return c}}return null};
+try{F();const sc=pane();
+ for(let i=0;i<6;i++){if(sc)sc.scrollTop=sc.scrollHeight;else window.scrollBy(0,innerHeight*.9);await W(1500);F();box.textContent='💬 댓글을 읽는 중… '+Object.keys(R).length+'개'}
+}catch(e){}
+const list=Object.values(R).slice(0,300);
+if(!list.length){box.remove();window.__caBusy=0;alert('💬 댓글을 찾지 못했어요.\n\n게시물의 댓글 창을 열어 댓글이 보이게 한 뒤 다시 눌러 주세요.');return}
+const data={type:'ca-import',v:1,platform:P,url:location.href.slice(0,500),info,seen:list.length,comments:list};
+const s=JSON.stringify(data),u=T+'#bm'+(s.length<150000?'='+encodeURIComponent(s):'');
+const w=window.open(u,'_blank');
+if(!w){done('💬 새 창이 막혔어요. 주소창의 팝업 허용을 누른 뒤 다시 눌러 주세요.');return}
+let sent=0;const on=e=>{if(e.origin!==O||!e.data||e.data.type!=='ca-ready')return;try{w.postMessage(data,O);sent=1}catch(_){}};
+window.addEventListener('message',on);
+done('💬 '+list.length+'개를 댓글 분석 창으로 보냈어요');
+setTimeout(()=>window.removeEventListener('message',on),120000);
+})();`;
+{const T=location.origin+location.pathname;const a=$('bmlink');a.href='javascript:'+encodeURIComponent(BM_SRC.replace('__TARGET__',T));
+ a.addEventListener('click',e=>{e.preventDefault();alert('이 버튼은 누르지 말고, 마우스로 잡아 브라우저 위쪽 즐겨찾기 줄에 끌어다 놓아 주세요.')});}
+const BM_ORIG=['https://www.instagram.com','https://instagram.com','https://www.douyin.com','https://douyin.com','https://x.com','https://twitter.com','https://mobile.twitter.com','https://www.bilibili.com','https://bilibili.com'];
+const bmValid=d=>{try{return !!d&&d.type==='ca-import'&&!!PN[d.platform]&&d.platform!=='youtube'&&d.platform!=='tiktok'&&typeof d.url==='string'&&Array.isArray(d.comments)&&d.comments.length>0&&d.comments.length<=300&&JSON.stringify(d).length<1500000}catch(_){return false}};
+const bmPick=d=>({platform:d.platform,url:String(d.url).slice(0,500),seen:+d.seen||0,info:(d.info&&typeof d.info==='object')?d.info:{},comments:d.comments.slice(0,300)});
+async function bmWait(hd){
+  $('empty').style.display='none';$('hist').style.display='none';$('status').style.display='block';$('bar').style.width='5%';$('msg').textContent='⚡ 버튼에서 댓글을 받는 중…';
+  let got=null;const on=e=>{if(BM_ORIG.includes(e.origin)&&bmValid(e.data))got=e.data};
+  addEventListener('message',on);
+  await READY;
+  for(let i=0;i<8&&!got;i++){try{if(window.opener)window.opener.postMessage({type:'ca-ready'},'*')}catch(_){}await new Promise(r=>setTimeout(r,500))}
+  removeEventListener('message',on);
+  $('status').style.display='none';
+  if(got)return start(true,bmPick(got));
+  if(hd&&bmValid(hd)){   /* 창끼리 말이 막힌 경우: 주소에 담겨 온 것 · 사용자가 한 번 눌러야 시작 */
+    $('bmok').style.display='block';
+    $('bmok').innerHTML=`<b>⚡ ${esc(PN[hd.platform])}에서 받은 댓글 ${fmt(hd.comments.length)}개</b><div class="sub" style="margin:4px 0 10px;word-break:break-all">${esc(String(hd.url).slice(0,200))}</div><button class="btn primary" id="bmgo">이 댓글 분석하기</button>`;
+    $('bmgo').onclick=()=>{$('bmok').style.display='none';start(true,bmPick(hd))};return}
+  $('err').textContent='버튼에서 댓글을 받지 못했어요. 게시물 화면에서 즐겨찾기 줄의 버튼을 다시 눌러 주세요.';$('empty').style.display='block';$('hist').style.display='block';
+}
+if(location.hash.startsWith('#bm')){const raw=location.hash.startsWith('#bm=')?location.hash.slice(4):'';history.replaceState(null,'',location.pathname+location.search);
+  let hd=null;try{hd=raw?JSON.parse(decodeURIComponent(raw)):null}catch(_){}setTimeout(()=>bmWait(hd),0)}
+{const u=new URLSearchParams(location.search).get('url');if(u){$('url').value=u.slice(0,2000);history.replaceState(null,'',location.pathname);$('empty').innerHTML='받은 주소를 확인한 뒤 <b>분석 시작</b>을 눌러 주세요.'}}
+$('url').addEventListener('keydown',e=>{if(e.key==='Enter')start()});
+async function start(force,imp){force=force===true;
+  const url=imp?imp.url:$('url').value.trim(); if(!url)return;
+  $('err').textContent='';$('out').style.display='none';$('empty').style.display='none';$('hist').style.display='none';
+  $('status').style.display='block';$('bar').style.width='2%';$('msg').textContent='시작 중';$('go').disabled=true;
+  T0=Date.now();
+  try{
+    await READY;
+    const r=imp?await fetch('api/import',{method:'POST',headers:H(),body:JSON.stringify(imp)}):await fetch('api/start',{method:'POST',headers:H(),body:JSON.stringify({url,mode:$('full').checked?'full':'fast',force})});
+    if(r.status===413){throw new Error('보낸 댓글이 너무 많아요. 댓글 창을 조금만 내린 뒤 다시 눌러 주세요.')}
+    if(r.status===429){const j=await r.json().catch(()=>({}));throw new Error(j.msg||'지금은 분석이 몰려 있어요. 잠시 뒤 다시 눌러 주세요.')}
+    if(r.status===401){try{localStorage.removeItem('trendPw')}catch(_){}throw new Error('비밀번호가 바뀌었어요. 새로고침한 뒤 새 비밀번호를 넣어 주세요.')}
+    if(r.status===503||r.status===400){const j=await r.json().catch(()=>({}));throw new Error(j.msg||'요청을 받지 못했어요. 잠시 뒤 다시 눌러 주세요.')}
+    const j0=await r.json();
+    if(j0.ext){extAdd(j0);$('status').style.display='none';$('go').disabled=false;
+      if(j0.state==='done'){await extOpen(j0.rid,true);return}
+      $('hist').style.display='block';$('empty').style.display='none';extDraw();$('extq').scrollIntoView({behavior:'smooth'});return}
+    const {id}=j0;
+    let fails=0,t0=Date.now(),shown=false;
+    while(true){
+      if(Date.now()-t0>30*60*1000)throw new Error('30분이 지나도 끝나지 않았습니다. 다시 시도해 주세요.');
+      await new Promise(r=>setTimeout(r,1000));
+      let sr;try{sr=await fetch('api/status?id='+id,{headers:H()})}catch(_){if(++fails>10)throw new Error('서버와 연결이 끊겼습니다. 잠시 뒤 다시 시도해 주세요.');await new Promise(r=>setTimeout(r,2000));continue}
+      if(sr.status===404)throw new Error('서버가 다시 시작되어 진행 중이던 작업이 사라졌습니다. 잠시 뒤 다시 시도해 주세요.');
+      if(!sr.ok){if(++fails>10)throw new Error('서버와 연결이 끊겼습니다. 잠시 뒤 다시 시도해 주세요.');continue}fails=0;
+      const s=await sr.json();
+      const pct=s.total?Math.min(95,Math.round((s.collected||0)/Math.max(s.total,1)*100)):5;
+      $('bar').style.width=pct+'%';
+      $('msg').textContent=s.msg+(s.total?` · 수집 ${fmt(s.collected)} / 표시 댓글 ${fmt(s.total)}`:'');
+      if(s.state==='error'){throw new Error(s.msg)}
+      if(s.partial&&!shown&&s.state!=='done'){try{const pr=await fetch('api/result?partial=1&id='+id,{headers:H()});if(pr.ok){R=await pr.json();R._sec=Math.round((Date.now()-T0)/1000);shown=true;show()}}catch(_){}}
+      if(s.state==='done'){const rr=await fetch('api/result?id='+id,{headers:H()});if(!rr.ok)throw new Error('결과를 가져오지 못했습니다. 다시 시도해 주세요.');R=await rr.json();break}
+    }
+    $('bar').style.width='100%';
+    R._sec=Math.round((Date.now()-T0)/1000);
+    $('status').style.display='none';
+    show(shown);histSave(R);
+  }catch(e){$('err').textContent='오류: '+(e.message==='Failed to fetch'||e.message==='Load failed'?'서버에 연결하지 못했습니다. 잠시 뒤 다시 시도해 주세요.':e.message);if(R&&R.partial){R=null;$('out').style.display='none'}if(!R){$('empty').style.display='block';$('hist').style.display='block'}}
+  $('go').disabled=false;
+}
+const PN={youtube:'YouTube',tiktok:'TikTok',instagram:'Instagram',douyin:'도우인',x:'X',bilibili:'빌리빌리'};
+const PD={youtube:'yt',tiktok:'tt',instagram:'ig',douyin:'dy',x:'x',bilibili:'bl'};
+function show(quiet){
+  const i=R.info||{},yt=R.platform==='youtube';
+  $('phmeta').textContent=`좋아요 상위 20개 댓글 · ${when(R.at)} 분석${R.cached?'(저장된 결과)':''}`;
+  const thumb=yt?`<img class="thumb lg" src="https://i.ytimg.com/vi/${esc(R.vid)}/mqdefault.jpg" alt="" loading="lazy">`:`<div class="thumb lg v ph-tt"><span class="pdot ${PD[R.platform]||'tt'}"></span>${esc(PN[R.platform]||'')}</div>`;
+  const ago=R.cached?Math.max(1,Math.round((Date.now()/1000-R.at)/60)):0;
+  const took=R.partial?`원문 먼저 보여 드려요(${R._sec}초) · 번역 · 이미지 불러오는 중`:R.fromHist?`기록에서 열었어요(다시 분석하지 않음)`:R.cached?`저장된 결과(${ago>=60?Math.round(ago/60)+'시간':ago+'분'} 전)`:`걸린 시간 ${R._sec>=60?Math.floor(R._sec/60)+'분 '+(R._sec%60)+'초':R._sec+'초'}`;
+  const mode=R.mode==='bookmarklet'?'⚡ 버튼으로 가져옴':R.mode==='assist'?'비서가 읽음':R.mode==='full'?'정밀 모드':'빠른 모드';
+  const TRN={claude:'Claude','claude-mac':'Claude(맥)','claude-cli':'Claude',gemini:'Gemini',groq:'Groq',google:'Google'};
+  const trBy=R.partial?'':String(R.translator||'').split('+').map(k=>TRN[k]).filter(Boolean).join(' · ');
+  const btns=R.partial?'':`<button class="btn" onclick="histBack()">← 최근 분석</button>`+(R.fromHist?`<button class="btn" onclick="histRerun()">다시 분석</button>`:'')+(R.cached&&!R.fromHist?`<button class="btn" onclick="start(true)">새로 분석</button>`:'')+(R.mode==='fast'?`<button class="btn" onclick="$('url').value=R.url;$('full').checked=true;start(true)">정밀 모드로 다시 분석</button>`:'')+(R.mode==='assist'&&!R.partial?`<button class="btn" onclick="$('url').value=R.url;start(true)">비서에게 새로 읽기 요청</button>`:'');
+  $('vid').innerHTML=`<a href="${esc(safeUrl(R.url))}" target="_blank" rel="noopener">${thumb}</a><div style="min-width:0">
+    <div class="title">${esc(i.desc||'(제목 없음)')}</div>
+    <div class="sub" style="margin-top:2px"><span class="pdot ${PD[R.platform]||'tt'}"></span>${esc(i.author?'@'+String(i.author).replace(/^@+/,''):'?')} · <a href="${esc(safeUrl(R.url))}" target="_blank" rel="noopener">원본 ${R.platform==='x'||R.platform==='instagram'?'글':'영상'}</a></div>
+    <div class="vstats"><span>조회수 <b>${i.plays?big(i.plays):'정보 없음'}</b></span><span>좋아요 <b>${big(i.likes)}</b></span><span>댓글 <b>${fmt(i.comments)}</b></span><span>${R.early?'확인한 댓글':'수집한 댓글'} <b>${fmt(R.collected)}</b></span>${i.duration?`<span>길이 <b>${i.duration}초</b></span>`:''}</div>
+    <div class="vmeta"><span>${mode}</span><span>${took}</span>${trBy?`<span>번역 ${esc(trBy)}</span>`:''}${btns}</div>
+    ${trTemp()?`<div class="sub" style="margin-top:6px;color:var(--warn,#b26a00)">${esc(trTemp())}</div>`:''}
+    ${R.mode==='bookmarklet'?`<div class="sub" style="margin-top:6px">버튼으로 가져옴 · 화면에 보인 ${fmt(R.collected)}개 중 좋아요 순으로 다시 줄 세웠어요. 화면에 안 보인 댓글은 빠져요.</div>`:''}
+    ${R.mode==='assist'?`<div class="sub" style="margin-top:6px">비서가 앱 브라우저 화면에서 보이는 댓글 ${fmt(R.collected)}개를 읽어 좋아요 순으로 다시 줄 세웠어요. 화면에 다 안 보이는 댓글은 빠질 수 있어요.</div>`:''}
+    ${R.mode==='fast'?'<div class="sub" style="margin-top:6px">빠른 모드는 상위 댓글이 더 나오지 않으면 일찍 멈춰요. 아주 드물게 순위가 빠질 수 있어요.</div>':''}
+  </div>`;
+  drawMedia();
+  R.top.forEach(c=>{c.lang=c.lang||c.src||null});const langs=[...new Set(R.top.map(c=>c.lang).filter(Boolean))];
+  $('lang').innerHTML='<option value="">모든 언어</option>'+langs.map(k=>`<option value="${esc(k)}">${esc(LN(k))}</option>`).join('');
+  $('trnote').textContent=(R.translator||'google')!=='google'&&!(R.translator||'').includes('google')?'':(R.translator&&R.translator.includes('+google')?'AI 번역 무료 한도가 차서 일부 댓글은 기본 번역기(Google)로 번역했어요. 한도는 보통 하루 단위로 초기화돼요.':'기본 번역기(Google)로 번역했어요. 은어·밈은 어색할 수 있어요.');
+  if(R.partial)$('trnote').textContent='';
+  $('trnote').style.display=$('trnote').textContent?'block':'none';
+  const W=R.warnings||[];$('warnnote').innerHTML=W.length?'<b>결과가 완전하지 않을 수 있어요</b><br>'+W.map(esc).join('<br>')+(R.cached||R.fromHist?'':' <button class="btn" onclick="start(true)" style="height:30px;margin-left:6px">새로 분석</button>'):'';$('warnnote').style.display=W.length?'block':'none';
+  if(!quiet)$('q').value='';render();
+  $('out').style.display='block';
+  if(!quiet)$('out').scrollIntoView({behavior:'smooth'});
+  navPush();
+  retrMaybe();
+}
+/* 임시 번역(Gemini 등) → 맥이 돌아오면 Claude 로 다시 번역해 기록까지 바꿔요(2026-12-08 · 총괄 지시) */
+const RETR_TRIED=new Set();let RETR_ON='';
+const trIsTemp=()=>!!(R&&!R.partial&&R.translator&&!String(R.translator).includes('claude'));
+function trTemp(){if(!trIsTemp())return'';const k=navKey();if(RETR_ON&&RETR_ON===k)return'Claude 로 다시 번역하는 중이에요…';
+  return {mac_auth:'맥 번역 연결 설정이 맞지 않아 임시 번역이에요 · 고치면 Claude 로 바뀌어요',mac_limit:'맥 번역이 오늘 한도에 닿아 임시 번역이에요 · 내일 Claude 로 바뀌어요',mac_busy:'맥 번역이 잠깐 바빠 임시 번역이에요 · 다시 열면 Claude 로 바뀌어요'}[R.tr_note]||'맥이 꺼져 있어 임시 번역이에요 · 맥이 켜지면 Claude 로 바뀌어요'}
+async function retrMaybe(){
+  if(!trIsTemp())return;const k=navKey();if(!k||RETR_TRIED.has(k))return;RETR_TRIED.add(k);
+  const cs=[...(R.top||[]),...(R.media_top||[]).filter(c=>!c.rank)];
+  const items=cs.map((c,i)=>({i,t:String(c.text||'').slice(0,1500)})).filter(x=>x.t.trim()&&!/^\[움짤 댓글/.test(x.t)).slice(0,40);
+  if(!items.length)return;
+  RETR_ON=k;show(true);
+  try{const r=await fetch('api/retranslate',{method:'POST',headers:H(),body:JSON.stringify({items,title:(R.info||{}).desc||''})});
+    if(!r.ok)throw 0;const d=await r.json();if(navKey()!==k)return;
+    const got=new Map((d.out||[]).map(x=>[x.i,x]));if(got.size<items.length*0.8)throw 0;
+    cs.forEach((c,i)=>{const x=got.get(i);if(!x)return;c.ko=x.ko&&x.ko.trim()!==String(c.text||'').trim()?x.ko:null;if(x.lang)c.lang=x.lang});
+    const byRank=new Map((R.top||[]).map(c=>[c.rank,c]));(R.media_top||[]).forEach(c=>{const t=byRank.get(c.rank);if(t){c.ko=t.ko;c.lang=t.lang||c.lang}});
+    R.translator='claude-mac';R.tr_note=null;histSave(R);
+  }catch(_){}finally{if(RETR_ON===k)RETR_ON='';if(navKey()===k)show(true)}
+}
+/* 비서 읽기 요청(2026-12-08) — 요청 번호만 이 브라우저에 두고, 요청 · 결과는 맥에 남아요 */
+const EK='caExt';
+const extGet=()=>{try{const a=JSON.parse(localStorage.getItem(EK)||'[]');return Array.isArray(a)?a.filter(e=>e&&/^[0-9a-f]{12}$/.test(e.rid)):[]}catch(_){return[]}};
+const extPut=a=>{try{localStorage.setItem(EK,JSON.stringify(a.slice(0,20)))}catch(_){}};
+function extAdd(j){const a=extGet().filter(e=>e.rid!==j.rid);a.unshift({rid:j.rid,platform:String(j.platform||'').slice(0,12),url:String(j.url||'').slice(0,300),state:String(j.state||'pending').slice(0,10),msg:String(j.msg||'').slice(0,300),at:j.at||Math.floor(Date.now()/1000)});extPut(a)}
+function extDraw(){
+  const a=extGet().filter(e=>e.state!=='done');
+  $('extq').style.display=a.length?'block':'none';
+  $('extbody').innerHTML=a.length?'<div class="board">'+a.map(e=>`<div class="row"><div style="min-width:0"><div class="sub"><span class="pdot ${PD[e.platform]||'tt'}"></span>${esc(PN[e.platform]||'')} · ${when(e.at)}</div>
+    <div class="htitle" style="word-break:break-all"><a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${esc(e.url)}</a></div>
+    <div class="st ${e.state==='failed'?'fail':''}">${e.state==='failed'?'못 읽었어요 · ':e.state==='reading'?'읽는 중 · ':'기다리는 중 · '}${esc(e.msg||'')}</div></div>
+    <button class="hdel" data-xdel="${esc(e.rid)}" aria-label="이 요청 목록에서 지우기" title="목록에서 지우기">×</button></div>`).join('')+'</div>':'';
+}
+async function extOpen(rid,go){
+  const r=await fetch('api/ext/result?rid='+rid,{headers:H()});if(!r.ok)return false;
+  const res=await r.json();histSave(res);extPut(extGet().map(e=>e.rid===rid?{...e,state:'done'}:e));extDraw();
+  if(go){R=res;R._sec=0;R.cached=true;$('hist').style.display='none';$('empty').style.display='none';show()}
+  return true;
+}
+let extBusy=false;
+async function extPoll(){
+  if(extBusy)return;extBusy=true;
+  try{await READY;
+    for(const e of extGet().filter(e=>e.state==='pending'||e.state==='reading')){
+      const r=await fetch('api/ext/status?rid='+e.rid,{headers:H()}).catch(()=>null);
+      if(!r)break;
+      if(r.status===404){extPut(extGet().map(x=>x.rid===e.rid?{...x,state:'failed',msg:'요청을 찾지 못했어요. 다시 넣어 주세요.'}:x));continue}
+      if(!r.ok)continue;
+      const s=await r.json();
+      extPut(extGet().map(x=>x.rid===e.rid?{...x,state:String(s.state||x.state).slice(0,10),msg:String(s.msg||'').slice(0,300)}:x));
+      if(s.state==='done')await extOpen(e.rid,false);
+    }
+  }catch(_){}finally{extBusy=false;extDraw()}
+}
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-xdel]');if(!b)return;extPut(extGet().filter(e=>e.rid!==b.dataset.xdel));extDraw()});
+extDraw();extPoll();setInterval(()=>{if(!document.hidden)extPoll()},60000);
+/* 최근 분석 기록(2026-12-08) — 이 브라우저 localStorage 에만 · 서버 · 외부 저장 없음 · 최근 30건 */
+const HK='caHist',HMAX=30,HBYTES=60000;
+const LOGO={youtube:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x=".5" y="4.25" width="23" height="15.5" rx="4.6" fill="#FF0000"/><path d="M9.6 8.4 16 12l-6.4 3.6z" fill="#fff"/></svg>',
+ tiktok:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#000"/><g fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path stroke="#25F4EE" transform="translate(-.7 -.7)" d="M13.2 5.4v9.4a3 3 0 1 1-3-3M13.2 5.4c.3 2 1.8 3.4 3.9 3.6"/><path stroke="#FE2C55" transform="translate(.7 .7)" d="M13.2 5.4v9.4a3 3 0 1 1-3-3M13.2 5.4c.3 2 1.8 3.4 3.9 3.6"/><path stroke="#fff" d="M13.2 5.4v9.4a3 3 0 1 1-3-3M13.2 5.4c.3 2 1.8 3.4 3.9 3.6"/></g></svg>'};
+const histGet=()=>{try{const a=JSON.parse(localStorage.getItem(HK)||'[]');return Array.isArray(a)?a.filter(e=>e&&Array.isArray(e.top)&&/^(youtube|tiktok|instagram|douyin|x|bilibili)$/.test(e.platform)):[]}catch(_){return[]}};
+const histPut=a=>{while(true){try{localStorage.setItem(HK,JSON.stringify(a));return}catch(_){if(!a.length)return;a.pop()}}};
+function histSlim(r){
+  const cut=(s,n)=>String(s??'').slice(0,n);
+  const e={platform:r.platform,vid:cut(r.vid,64),url:cut(r.url,500),mode:r.mode,at:r.at||Math.floor(Date.now()/1000),collected:r.collected,early:!!r.early,translator:cut(r.translator,40),tr_note:cut(r.tr_note,20)||null,warnings:(r.warnings||[]).slice(0,5).map(w=>cut(w,300)),imgt:r.imgt||'',
+    info:{desc:cut((r.info||{}).desc,200),author:cut((r.info||{}).author,80),plays:(r.info||{}).plays,likes:(r.info||{}).likes,comments:(r.info||{}).comments,duration:(r.info||{}).duration},
+    top:(r.top||[]).slice(0,20).map(c=>({rank:c.rank,likes:c.likes,replies:c.replies,lang:c.lang||c.src||null,user:cut(c.user,80),text:cut(c.text,1500),ko:cut(c.ko,1500),media:(c.media||[]).slice(0,4).map(m=>({kind:m.kind,file:cut(m.file,80)}))}))};
+  if(Array.isArray(r.media_top))e.media_top=r.media_top.slice(0,20).map(c=>({mrank:c.mrank,rank:c.rank||null,likes:c.likes,replies:c.replies,time:c.time,user:cut(c.user,80),text:cut(c.text,600),ko:cut(c.ko,600),media:(c.media||[]).slice(0,4).map(m=>({kind:m.kind,file:cut(m.file,80)}))}));
+  // 한 건 크기 제한: 넘으면 긴 댓글부터 줄여요
+  for(let n=1500;JSON.stringify(e).length>HBYTES&&n>=100;n=Math.floor(n/2))[...e.top,...(e.media_top||[])].forEach(c=>{c.text=c.text.slice(0,n);c.ko=c.ko.slice(0,n)});
+  return e;
+}
+function histSave(r){try{
+  const e=histSlim(r),a=histGet().filter(x=>!(x.platform===e.platform&&x.vid===e.vid));
+  a.unshift(e);histPut(a.slice(0,HMAX));histDraw();idbPrune(new Set(a.slice(0,HMAX).map(x=>x.vid)));
+}catch(_){}}
+function histThumb(e){
+  const logo=`<div class="hth">${LOGO[e.platform]||''}</div>`;
+  if(e.platform==='youtube'&&/^[\w-]{6,20}$/.test(e.vid))return `<div class="hth"><img src="https://i.ytimg.com/vi/${esc(e.vid)}/mqdefault.jpg" alt="" loading="lazy" onerror="this.parentNode.innerHTML=LOGO.youtube" onload="if(this.naturalWidth<=120)this.parentNode.innerHTML=LOGO.youtube"></div>`;
+  return logo;
+}
+function histDraw(){
+  const a=histGet(),has=a.length>0;
+  $('hclear').style.display=has?'':'none';
+  $('empty').classList.toggle('sm',has);
+  $('hbody').innerHTML=has?'<div class="board hist">'+a.map((e,i)=>{
+    const yt=e.platform==='youtube',c=[...e.top].sort((x,y)=>(x.rank||99)-(y.rank||99))[0];
+    const d=new Date(e.at*1000),day=`${d.getFullYear()}.${d.getMonth()+1}.${d.getDate()}`;
+    const prev=c?`1위 ♥ ${fmt(c.likes)} · ${esc((c.ko||c.text||'').replace(/\s+/g,' '))}`:'댓글 없음';
+    return `<div class="row" role="button" tabindex="0" data-i="${i}" title="저장된 결과 펼치기">${histThumb(e)}<div style="min-width:0">
+      <div class="htitle">${esc(e.info.desc||'(제목 없음)')}</div>
+      <div class="sub"><span class="pdot ${PD[e.platform]||'tt'}"></span>${esc(PN[e.platform]||'')}${e.info.author?' · @'+esc(String(e.info.author).replace(/^@+/,'')):''} · ${day} · ${e.mode==='full'?'정밀':e.mode==='assist'?'비서':e.mode==='bookmarklet'?'버튼':'빠른'}</div>
+      <div class="hprev">${prev}</div></div>
+      <button class="hdel" data-del="${i}" aria-label="이 기록 지우기" title="이 기록 지우기">×</button></div>`}).join('')+'</div>'
+  :`<div class="card"><div class="sub" style="margin-bottom:10px">아직 분석 기록이 없어요. 이런 주소를 넣으면 돼요.</div><ul class="ex">
+      <li><span class="pdot tt" style="margin-top:7px"></span><div>TikTok 영상 주소<br><code>https://www.tiktok.com/@계정/video/숫자…</code><div class="sub">좋아요가 많은 댓글 20개 + 한국어 번역 · 답글 수</div></div></li>
+      <li><span class="pdot yt" style="margin-top:7px"></span><div>YouTube 영상 · 쇼츠 주소<br><code>https://www.youtube.com/watch?v=… · https://youtube.com/shorts/…</code><div class="sub">좋아요가 많은 댓글 20개 + 한국어 번역 · 조회수 · 좋아요</div></div></li>
+      <li><span class="pdot ig" style="margin-top:7px"></span><div>인스타그램 · 도우인 · X · 빌리빌리 주소<div class="sub">비서가 앱 브라우저로 읽어 와요(몇 분 ~ 몇 시간 · 맥이 켜져 있어야 해요) · 같은 화면으로 보여요</div></div></li>
+      <li><span class="pdot" style="margin-top:7px;background:var(--accent)"></span><div>분석이 끝나면 여기에 기록이 남아요<div class="sub">누르면 다시 분석하지 않고 바로 펼쳐요 · 검색 · 언어별 보기 · CSV 내려받기</div></div></li></ul></div>`;
+}
+function histOpen(i){const e=histGet()[i];if(!e)return;R=JSON.parse(JSON.stringify(e));R.fromHist=true;$('url').value=e.url||'';$('full').checked=e.mode==='full';$('err').textContent='';$('hist').style.display='none';$('empty').style.display='none';show()}
+function histBack(){const st=history.state;if(st&&st.ca==='res'&&st.d>0){history.back();return}homeUI();try{history.pushState({ca:'home',d:((st&&st.d)||0)+1},'',location.pathname)}catch(_){}}
+function homeUI(){$('out').style.display='none';$('empty').style.display='block';$('hist').style.display='block';$('phmeta').textContent='영상 댓글 좋아요 상위 20개 · 한국어 번역 · 분석할 때마다 새로 갱신';histDraw();window.scrollTo({top:0,behavior:'smooth'})}
+function histRerun(){$('url').value=R.url||'';$('full').checked=R.mode==='full';start(true)}
+/* 뒤로 가기(2026-12-08) — 결과 화면마다 기록(?v=플랫폼:영상)을 남겨 마우스 뒤로 버튼 · ⌘[ · ⌘← · ⌥← · 트랙패드로 바로 전 화면에 돌아가요.
+   처음 들어온 화면에서 뒤로 가면 원래 오던 페이지(도구 · 대시보드)로 가요(기록을 지우지 않음). */
+let NAV_POP=0;
+const navKey=()=>R&&R.vid&&R.platform?R.platform+':'+R.vid:'';
+function navPush(){try{if(NAV_POP||!R||R.partial)return;const k=navKey();if(!k)return;const st=history.state,u=location.pathname+'?v='+encodeURIComponent(k);
+  if(st&&st.ca==='res'&&st.k===k){history.replaceState(st,'',u);return}
+  history.pushState({ca:'res',k,d:((st&&st.d)||0)+1},'',u)}catch(_){}}
+function navOpen(k){const e=histGet().find(x=>x&&x.platform+':'+x.vid===k);if(!e)return false;
+  NAV_POP=1;try{R=JSON.parse(JSON.stringify(e));R.fromHist=true;$('url').value=e.url||'';$('full').checked=e.mode==='full';$('err').textContent='';$('hist').style.display='none';$('empty').style.display='none';show()}finally{NAV_POP=0}return true}
+addEventListener('popstate',e=>{const st=e.state;if(st&&st.ca==='res'&&navOpen(st.k))return;homeUI()});
+addEventListener('keydown',e=>{if(!e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||(e.key!=='ArrowLeft'&&e.key!=='ArrowRight'))return;
+  const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;   /* 글 쓰는 중에는 막지 않아요 */
+  e.preventDefault();e.key==='ArrowLeft'?history.back():history.forward()});
+$('hbody').addEventListener('click',ev=>{
+  const del=ev.target.closest('[data-del]');
+  if(del){ev.stopPropagation();const a=histGet();a.splice(+del.dataset.del,1);histPut(a);histDraw();return}
+  const row=ev.target.closest('.row[data-i]');if(row)histOpen(+row.dataset.i);
+});
+$('hbody').addEventListener('keydown',ev=>{const row=ev.target.closest('.row[data-i]');if(row&&ev.target===row&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();histOpen(+row.dataset.i)}});
+$('hclear').onclick=()=>{if(confirm('최근 분석 기록을 모두 지울까요? (이 브라우저에서만 지워져요)')){histPut([]);histDraw()}};
+histDraw();
+/* 이미지 · 움짤 댓글 TOP(2026-12-08) — TikTok 댓글 모양 2열 카드 · 휴대폰 1열 */
+let MSET=new Set();const mkey=c=>String(c.user||'')+'|'+String(c.text||'').slice(0,80);
+function drawMedia(){
+  const mt=Array.isArray(R.media_top)?R.media_top:R.top.filter(c=>c.media&&c.media.length).map(c=>({...c,mrank:c.rank}));
+  const media=mt.filter(c=>c.media&&c.media.length).sort((a,b)=>(a.mrank||a.rank||999)-(b.mrank||b.rank||999)).slice(0,10);   /* 12-08 사용자 지시: 그림 댓글은 좋아요순 TOP 10 까지만 */
+  MSET=new Set(media.map(mkey));
+  $('imgsec').style.display=media.length?'block':'none';$('cols').classList.toggle('one',!media.length);
+  $('mplay').hidden=!media.some(c=>c.media.some(m=>m.kind==='gif'));
+  if(!media.length){MSET=new Set();$('imgs').innerHTML='';return}
+  $('imgh').textContent=`이미지·움짤 댓글 TOP ${media.length}`;
+  $('imgnote').textContent=Array.isArray(R.media_top)?`모은 댓글 ${fmt(R.collected)}개 가운데 그림이 붙은 댓글만 좋아요순으로 골랐어요. 그림을 누르면 크게 보이고, 오른쪽 클릭하면 저장할 수 있어요.`:'좋아요 TOP 20 안에 든 그림 댓글이에요(예전 방식으로 분석한 결과). 그림을 누르면 크게 보이고, 오른쪽 클릭하면 저장할 수 있어요.';
+  const day=t=>{if(!t)return'';const d=new Date(typeof t==='number'?t*1000:t);if(isNaN(d))return'';return `${d.getFullYear()}.${d.getMonth()+1}.${d.getDate()}`};
+  $('imgs').innerHTML=media.map(c=>{
+    const ko=c.ko&&c.ko!==c.text?c.ko:'',kind=c.media.some(m=>m.kind==='gif')?'움짤':'정지 이미지';
+    const who=c.user?'@'+String(c.user).replace(/^@+/,''):'익명';
+    const imgs=c.media.map(m=>{const s=ik('img/'+R.vid+'/'+m.file);return `<div class="mwrap${m.kind==='gif'?' anim':''}"><a class="mimg" href="${s}" target="_blank" rel="noopener" title="크게 보기"><img data-k="${esc(R.vid+'/'+m.file)}" data-s="${s}" alt="${m.kind==='gif'?'움짤':'이미지'} 댓글"${m.kind==='gif'?' data-anim':''}></a>
+      <div class="mact"><button type="button" class="btn mb a-only" data-a="mp4">⬇ 영상</button><button type="button" class="btn mb a-only" data-a="gif">⬇ 움짤</button><button type="button" class="btn mb" data-a="orig">⬇ 원본</button></div></div>`}).join('');
+    return `<div class="mcard"><div class="mhead"><span class="mrank">${c.mrank}</span><b class="mwho">${esc(who)}</b><span class="mtag">${kind}</span>${c.rank?`<span class="sub">댓글 TOP ${c.rank}위</span>`:''}</div>
+      ${(c.text||'').trim()?`<div class="ctext">${esc(ko||c.text)}</div>`:''}${ko?`<details class="morig"><summary>원문 보기</summary><div class="ctext">${esc(c.text)}</div></details>`:''}
+      ${imgs}<div class="mfoot"><span>${day(c.time)}${c.replies?` · 답글 ${fmt(c.replies)}`:''}</span><span class="mlike">♡ ${fmt(c.likes)}</span></div></div>`}).join('');
+  imgLoad($('imgs'));
+}
+/* 움짤 일괄 멈춤 · 재생(2026-12-16): 멈출 때는 한 장짜리 그림으로 바꿔 두고, 재생할 때 원래 주소로 되돌려요. 늦게 불러온 움짤은 load 에서 멈춰요. */
+let MPAUSE=false;
+function mFreeze(img){
+  if(img.dataset.live||!img.complete||!img.naturalWidth)return;
+  try{const cv=document.createElement('canvas');cv.width=img.naturalWidth;cv.height=img.naturalHeight;cv.getContext('2d').drawImage(img,0,0);
+    const u=cv.toDataURL();img.dataset.live=img.src;img.src=u}catch(_){}
+}
+function mToggle(){
+  MPAUSE=!MPAUSE;$('mplay').textContent=MPAUSE?'▶ 재생':'⏸ 멈춤';
+  $('imgs').querySelectorAll('img[data-anim]').forEach(img=>{
+    if(MPAUSE)mFreeze(img);else if(img.dataset.live){img.src=img.dataset.live;delete img.dataset.live}
+  });
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest&&e.target.closest('#imgs .mact [data-a]');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  const img=b.closest('.mwrap').querySelector('img');
+  if(!img||!img._blob){mSay('그림을 아직 받는 중이에요. 잠시 뒤에 눌러 주세요.',2500);return}
+  const a=b.dataset.a;
+  if(a==='mp4')mSaveMp4(img);else if(a==='gif')mSaveGif(img);else mSave(img);   /* 재생 · 멈춤은 맨 위 버튼 하나(12/21 사용자 지시) */
+},true);
+document.addEventListener('load',e=>{const t=e.target;if(MPAUSE&&t.tagName==='IMG'&&t.hasAttribute('data-anim'))mFreeze(t)},true);
+/* 그림 사본(2026-12-08): Render 무료 서버는 잠들거나 다시 배포되면 저장한 그림이 지워져요.
+   그래서 처음 보여 줄 때 이 브라우저(IndexedDB)에 사본을 두고, 다음부터는 사본을 먼저 써요. 외부로 보내지 않아요. */
+const IDB=(()=>{let p;return()=>p||(p=new Promise((ok,no)=>{try{const r=indexedDB.open('caImg',1);r.onupgradeneeded=()=>r.result.createObjectStore('img');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}}))})();
+async function idbGet(k){try{const db=await IDB();return await new Promise(ok=>{const q=db.transaction('img').objectStore('img').get(k);q.onsuccess=()=>ok(q.result||null);q.onerror=()=>ok(null)})}catch(_){return null}}
+async function idbPut(k,v){try{const db=await IDB();await new Promise(ok=>{const t=db.transaction('img','readwrite');t.objectStore('img').put(v,k);t.oncomplete=ok;t.onerror=ok;t.onabort=ok})}catch(_){}}
+async function idbPrune(keep){try{const db=await IDB();const t=db.transaction('img','readwrite'),st=t.objectStore('img');st.openKeyCursor().onsuccess=e=>{const c=e.target.result;if(!c)return;if(!keep.has(String(c.key).split('/')[0]))st.delete(c.key);c.continue()}}catch(_){}}
+const IMG_MAX=8*1024*1024;
+function imgGone(img){const w=img.closest('.mwrap'),ma=w&&w.querySelector('.mact');if(ma)ma.remove();const a=img.closest('a');const d=document.createElement('div');d.className='mgone';d.textContent='그림 사본이 지워졌어요 · 위 \'다시 분석\'을 누르면 다시 보여요';(a||img).replaceWith(d)}
+/* 받은 bytes 를 blob 주소로 보여 줘요(2026-12-16): 서버 주소 그대로 두면 저장할 때 브라우저가 다시 요청해서,
+   서버에서 그림이 지워졌거나 토큰이 안 맞으면 .json 오류 파일이 받아졌어요. 크게 보기도 같은 사본을 써요. */
+function imgLoad(box){
+  box.querySelectorAll('img[data-k]').forEach(async img=>{
+    const k=img.dataset.k,s=img.dataset.s,a=img.closest('a');
+    let b=await idbGet(k);
+    if(!(b instanceof Blob)){
+      try{const r=await fetch(s);b=r.ok?await r.blob():null}catch(_){b=null}
+      if(!b||!/^image\//.test(b.type)){imgGone(img);return}
+      if(b.size<=IMG_MAX)idbPut(k,b);
+    }
+    let hd='';try{hd=String.fromCharCode(...new Uint8Array(await b.slice(0,64).arrayBuffer()))}catch(_){}
+    img._anim=img.hasAttribute('data-anim')&&(b.type==='image/gif'||(b.type==='image/webp'&&hd.includes('ANIM')));
+    const u=URL.createObjectURL(b);img._blob=b;if(a)a.href=u;img.src=u;
+    const w=img.closest('.mwrap');if(w)w.classList.toggle('anim',!!img._anim);
+  });
+}
+/* 오른쪽 클릭 → 저장 메뉴(움짤 = MP4 + 원본 · 정지 그림 = 저장). 멈춘 동안에도 원본 움짤(img._blob)에서 만들어요. */
+const IMG_EXT={'image/gif':'gif','image/webp':'webp','image/jpeg':'jpg','image/png':'png'};
+let MMENU=null,MBIG=null,MBUSY=false;
+function mMenuOff(){if(MMENU){MMENU.remove();MMENU=null}}
+function mDown(b,name){
+  const l=document.createElement('a'),u=URL.createObjectURL(b);
+  l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+}
+const mStem=img=>img.dataset.k.split('/').pop().replace(/\.\w+$/,'')||'image';
+function mSave(img){mDown(img._blob,mStem(img)+'.'+(IMG_EXT[img._blob.type]||'png'))}
+function mSay(t,ms){
+  let d=document.querySelector('.msay');
+  if(!d){d=document.createElement('div');d.className='msay';d.setAttribute('role','status');document.body.appendChild(d)}
+  d.textContent=t;clearTimeout(d._t);if(ms)d._t=setTimeout(()=>d.remove(),ms);
+}
+/* 작은 MP4 묶개: H.264 조각(avc) 한 트랙 · 소리 없음 · 시간 단위 1ms */
+function mp4Make(w,h,avcC,S){
+  const u16=n=>[n>>8&255,n&255],u32=n=>[n>>>24&255,n>>>16&255,n>>>8&255,n&255],str=t=>[...t].map(c=>c.charCodeAt(0)),z=n=>Array(n).fill(0);
+  const box=(t,...p)=>{const b=p.flat();return [...u32(b.length+8),...str(t),...b]};
+  const full=(t,f,...p)=>box(t,u32(f),...p);
+  const mat=[...u32(65536),...z(12),...u32(65536),...z(12),...u32(0x40000000)];
+  const dur=S.reduce((a,x)=>a+x.ms,0),n=S.length,keys=S.map((x,i)=>x.key?i+1:0).filter(Boolean);
+  const ftyp=box('ftyp',str('isom'),u32(512),str('isomiso2avc1mp41'));
+  const moov=off=>box('moov',
+    full('mvhd',0,u32(0),u32(0),u32(1000),u32(dur),u32(65536),u16(256),z(10),mat,z(24),u32(2)),
+    box('trak',full('tkhd',3,u32(0),u32(0),u32(1),u32(0),u32(dur),z(8),u16(0),u16(0),u16(0),u16(0),mat,u32(w*65536),u32(h*65536)),
+      box('mdia',full('mdhd',0,u32(0),u32(0),u32(1000),u32(dur),u16(0x55c4),u16(0)),
+        full('hdlr',0,u32(0),str('vide'),z(12),str('VideoHandler'),[0]),
+        box('minf',full('vmhd',1,z(8)),box('dinf',full('dref',0,u32(1),full('url ',1))),
+          box('stbl',
+            full('stsd',0,u32(1),box('avc1',z(6),u16(1),z(16),u16(w),u16(h),u32(0x480000),u32(0x480000),u32(0),u16(1),z(32),u16(24),u16(0xffff),box('avcC',[...avcC]))),
+            full('stts',0,u32(n),S.map(x=>[...u32(1),...u32(x.ms)]).flat()),
+            full('stss',0,u32(keys.length),keys.map(u32).flat()),
+            full('stsc',0,u32(1),u32(1),u32(n),u32(1)),
+            full('stsz',0,u32(0),u32(n),S.map(x=>u32(x.data.length)).flat()),
+            full('stco',0,u32(1),u32(off)))))));
+  const size=S.reduce((a,x)=>a+x.data.length,0),m=moov(ftyp.length+moov(0).length+8);
+  return new Blob([new Uint8Array(ftyp),new Uint8Array(m),new Uint8Array([...u32(size+8),...str('mdat')]),...S.map(x=>x.data)],{type:'video/mp4'});
+}
+async function mToMp4(blob){
+  const dec=new ImageDecoder({data:await blob.arrayBuffer(),type:blob.type});
+  let enc=null;
+  try{
+    await dec.tracks.ready;await dec.completed;
+    const n=dec.tracks.selectedTrack.frameCount;
+    let cv,cx,w,h,t=0,avcC=null,err=null;const out=[],ms=[];
+    for(let i=0;i<n;i++){
+      const {image}=await dec.decode({frameIndex:i});
+      let d=Math.round((image.duration||100000)/1000);if(d<=10)d=100;   /* 브라우저가 보여 주는 속도와 같게 */
+      if(!enc){
+        w=image.displayWidth+(image.displayWidth&1);h=image.displayHeight+(image.displayHeight&1);
+        cv=new OffscreenCanvas(w,h);cx=cv.getContext('2d');
+        let cfg=null;
+        for(const codec of ['avc1.640034','avc1.4d0034','avc1.42e034']){
+          const c={codec,width:w,height:h,bitrate:Math.min(20e6,Math.max(2e6,w*h*8)),framerate:30,avc:{format:'avc'}};
+          if((await VideoEncoder.isConfigSupported(c)).supported){cfg=c;break}
+        }
+        if(!cfg)throw new Error('H.264 미지원');
+        enc=new VideoEncoder({output:(c,m)=>{
+          if(m&&m.decoderConfig&&m.decoderConfig.description){const x=m.decoderConfig.description;avcC=new Uint8Array(ArrayBuffer.isView(x)?x.buffer.slice(x.byteOffset,x.byteOffset+x.byteLength):x.slice(0))}
+          const b=new Uint8Array(c.byteLength);c.copyTo(b);out.push({data:b,key:c.type==='key',ts:c.timestamp});
+        },error:e=>{err=e}});
+        enc.configure(cfg);
+      }
+      cx.fillStyle='#fff';cx.fillRect(0,0,w,h);cx.drawImage(image,0,0);image.close();
+      const f=new VideoFrame(cv,{timestamp:t*1000,duration:d*1000});
+      enc.encode(f,{keyFrame:i%60===0});f.close();
+      ms.push(d);t+=d;
+      while(enc.encodeQueueSize>8&&!err)await new Promise(r=>setTimeout(r,15));
+      if(err)throw err;
+    }
+    await enc.flush();
+    if(err)throw err;
+    if(!avcC||out.length!==n||out.some((x,i)=>i&&x.ts<=out[i-1].ts))throw new Error('변환 결과가 맞지 않음');
+    out.forEach((x,i)=>x.ms=ms[i]);
+    return mp4Make(w,h,avcC,out);
+  }finally{try{dec.close()}catch(_){}try{if(enc&&enc.state!=='closed')enc.close()}catch(_){}}
+}
+async function mSaveMp4(img){
+  if(!('ImageDecoder' in window&&'VideoEncoder' in window)){mSay('이 브라우저에서는 영상으로 못 바꿔요. 크롬에서 열어 주세요.',5000);return}
+  if(MBUSY){mSay('앞의 파일을 만드는 중이에요…',2500);return}
+  MBUSY=true;mSay('영상 만드는 중…');
+  try{mDown(await mToMp4(img._blob),mStem(img)+'.mp4');mSay('영상(MP4)을 저장했어요.',2500)}
+  catch(e){mSay('이 움짤은 영상으로 못 바꿨어요. 크롬에서 다시 해 보거나 원본 저장을 써 주세요.',6000)}
+  MBUSY=false;
+}
+/* 작은 GIF 인코더: 프레임마다 색 255개(중앙값 나누기) + 투명 1칸 · 반복 재생 · LZW */
+function gifPal(px){
+  const n=new Uint32Array(32768),R_=new Float64Array(32768),G_=new Float64Array(32768),B_=new Float64Array(32768);
+  for(let i=0;i<px.length;i+=4){if(px[i+3]<128)continue;const q=(px[i]>>3)<<10|(px[i+1]>>3)<<5|px[i+2]>>3;n[q]++;R_[q]+=px[i];G_[q]+=px[i+1];B_[q]+=px[i+2]}
+  const all=[];for(let q=0;q<32768;q++)if(n[q])all.push(q);
+  const info=bins=>{let lo=[31,31,31],hi=[0,0,0],c=0;for(const q of bins){const v=[q>>10,q>>5&31,q&31];for(let j=0;j<3;j++){if(v[j]<lo[j])lo[j]=v[j];if(v[j]>hi[j])hi[j]=v[j]}c+=n[q]}
+    let ax=0;for(let j=1;j<3;j++)if(hi[j]-lo[j]>hi[ax]-lo[ax])ax=j;return{bins,c,ax,score:bins.length>1?(hi[ax]-lo[ax]+1)*Math.sqrt(c):-1}};
+  const boxes=all.length?[info(all)]:[];
+  while(boxes.length&&boxes.length<255){
+    let k=0;for(let j=1;j<boxes.length;j++)if(boxes[j].score>boxes[k].score)k=j;
+    const b=boxes[k];if(b.score<0)break;
+    const sh=[10,5,0][b.ax];b.bins.sort((x,y)=>(x>>sh&31)-(y>>sh&31));
+    let acc=0,cut=1;for(let j=0;j<b.bins.length-1;j++){acc+=n[b.bins[j]];cut=j+1;if(acc>=b.c/2)break}
+    boxes[k]=info(b.bins.slice(0,cut));boxes.push(info(b.bins.slice(cut)));
+  }
+  const pal=new Uint8Array(768),lut=new Uint8Array(32768);
+  boxes.forEach((b,x)=>{let r=0,g=0,bl=0;for(const q of b.bins){r+=R_[q];g+=G_[q];bl+=B_[q];lut[q]=x}pal[x*3]=Math.round(r/b.c);pal[x*3+1]=Math.round(g/b.c);pal[x*3+2]=Math.round(bl/b.c)});
+  const idx=new Uint8Array(px.length/4);let clear=false;
+  for(let i=0,p=0;i<px.length;i+=4,p++){if(px[i+3]<128){idx[p]=255;clear=true}else idx[p]=lut[(px[i]>>3)<<10|(px[i+1]>>3)<<5|px[i+2]>>3]}
+  return{pal,idx,clear};
+}
+function gifLzw(idx){
+  const out=new Uint8Array(idx.length*2+1024),CLR=256,EOI=257;let o=0,acc=0,nb=0,size=9,next=258;
+  const put=c=>{acc|=c<<nb;nb+=size;while(nb>=8){out[o++]=acc&255;acc>>>=8;nb-=8}};
+  let dict=new Map();put(CLR);
+  let cur=idx[0];
+  for(let i=1;i<idx.length;i++){
+    const k=idx[i],key=cur<<8|k,f=dict.get(key);
+    if(f!==undefined){cur=f;continue}
+    put(cur);
+    if(next<4096){dict.set(key,next++);if(next>(1<<size)&&size<12)size++}
+    else{put(CLR);dict=new Map();size=9;next=258}
+    cur=k;
+  }
+  put(cur);if(next<4096){next++;if(next>(1<<size)&&size<12)size++}
+  put(EOI);if(nb>0)out[o++]=acc&255;
+  const sub=new Uint8Array(o+Math.ceil(o/255)+2);let p=0;sub[p++]=8;
+  for(let i=0;i<o;i+=255){const L=Math.min(255,o-i);sub[p++]=L;sub.set(out.subarray(i,i+L),p);p+=L}
+  sub[p++]=0;return sub.subarray(0,p);
+}
+async function mToGif(blob){
+  const dec=new ImageDecoder({data:await blob.arrayBuffer(),type:blob.type});
+  try{
+    await dec.tracks.ready;await dec.completed;
+    const n=dec.tracks.selectedTrack.frameCount,parts=[];let cx,w,h,t=0;
+    const u16=v=>[v&255,v>>8&255];
+    for(let i=0;i<n;i++){
+      const {image}=await dec.decode({frameIndex:i});
+      let d=Math.round((image.duration||100000)/1000);if(d<=10)d=100;
+      if(!cx){w=image.displayWidth;h=image.displayHeight;cx=new OffscreenCanvas(w,h).getContext('2d',{willReadFrequently:true});
+        parts.push(new Uint8Array([71,73,70,56,57,97,...u16(w),...u16(h),0,0,0, 33,255,11,...[...'NETSCAPE2.0'].map(c=>c.charCodeAt(0)),3,1,0,0,0]))}
+      cx.clearRect(0,0,w,h);cx.drawImage(image,0,0);image.close();
+      const {pal,idx,clear}=gifPal(cx.getImageData(0,0,w,h).data);
+      const cs=Math.max(2,Math.round((t+d)/10)-Math.round(t/10));t+=d;
+      parts.push(new Uint8Array([33,249,4,(2<<2)|(clear?1:0),...u16(cs),clear?255:0,0, 44,0,0,0,0,...u16(w),...u16(h),0x87]),pal,gifLzw(idx));
+      await new Promise(r=>setTimeout(r));
+    }
+    parts.push(new Uint8Array([59]));
+    return new Blob(parts,{type:'image/gif'});
+  }finally{try{dec.close()}catch(_){}}
+}
+async function mSaveGif(img){
+  if(img._blob.type==='image/gif'){mSave(img);return}
+  if(!('ImageDecoder' in window)){mSay('이 브라우저에서는 GIF로 못 바꿔요. 크롬에서 열어 주세요.',5000);return}
+  if(MBUSY){mSay('앞의 파일을 만드는 중이에요…',2500);return}
+  MBUSY=true;mSay('GIF 만드는 중…');
+  try{mDown(await mToGif(img._blob),mStem(img)+'.gif');mSay('GIF를 저장했어요.',2500)}
+  catch(e){mSay('이 움짤은 GIF로 못 바꿨어요. 원본 저장을 써 주세요.',6000)}
+  MBUSY=false;
+}
+function mSrcOf(t){
+  if(!t.closest)return null;
+  if(MBIG&&t.closest('.mbig'))return MBIG._src;
+  return t.closest('#imgs .mimg')?.querySelector('img')||null;
+}
+document.addEventListener('contextmenu',e=>{
+  mMenuOff();
+  const img=mSrcOf(e.target);
+  if(!img||!img._blob)return;
+  e.preventDefault();
+  const m=document.createElement('div');m.className='mmenu';
+  const add=(t,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=ev=>{ev.stopPropagation();mMenuOff();fn(img)};m.appendChild(b)};
+  if(img._anim){add('⬇ GIF로 저장',mSaveGif);add('⬇ 영상으로 저장 (MP4)',mSaveMp4);add('⬇ 원본 저장',mSave)}else add('⬇ 저장',mSave);
+  document.body.appendChild(m);MMENU=m;
+  m.style.left=Math.max(4,Math.min(e.clientX,innerWidth-m.offsetWidth-4))+'px';
+  m.style.top=Math.max(4,Math.min(e.clientY,innerHeight-m.offsetHeight-4))+'px';
+});
+/* 크게 보기: 같은 화면 위에 띄워서 오른쪽 클릭 메뉴가 똑같이 되게(⌘·Ctrl 클릭은 새 탭 그대로) */
+function mBigOff(){if(MBIG){MBIG.remove();MBIG=null}}
+document.addEventListener('click',e=>{
+  if(MBIG&&e.target.closest('.mbig')){mBigOff();return}
+  const img=e.target.closest&&e.target.closest('#imgs .mimg')?.querySelector('img');
+  if(!img||!img._blob||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  e.preventDefault();
+  const o=document.createElement('div');o.className='mbig';o.title='누르면 닫혀요';
+  const v=document.createElement('img');v.alt=img.alt;v.src=img.closest('a').href;
+  o.appendChild(v);o._src=img;document.body.appendChild(o);MBIG=o;
+});
+document.addEventListener('pointerdown',e=>{if(MMENU&&!MMENU.contains(e.target)){mMenuOff();if(MBIG&&e.button===0){const o=MBIG;MBIG=null;setTimeout(()=>{MBIG=o})}}},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(MMENU)mMenuOff();else mBigOff()}});
+addEventListener('popstate',()=>{mMenuOff();mBigOff()});
+addEventListener('scroll',mMenuOff,true);addEventListener('blur',mMenuOff);
+function render(){
+  const q=$('q').value.toLowerCase(),l=$('lang').value;
+  const f=R.top.filter(c=>(!q||((c.text||'')+' '+(c.ko||'')).toLowerCase().includes(q))&&(!l||c.lang===l));
+  const head='<div class="head"><div class="rank">순위</div><div>댓글 · 번역</div><div class="right">좋아요</div></div>';
+  $('list').innerHTML=head+(f.length?f.map(c=>{
+    const lg=/^\[움짤 댓글/.test(c.text||'')?'':(c.lang||c.src), who=c.user?'@'+String(c.user).replace(/^@+/,''):'';
+    const tags=[c.ko&&lg?LN(lg):(!c.ko&&lg?'언어: '+LN(lg):''),who].filter(Boolean).map(esc).join(' · ');
+    return `<div class="row"><div class="rank">${c.rank}</div><div style="min-width:0"><div class="ctext">${esc(c.text||'')}</div>${c.ko&&c.ko!==c.text?`<div class="tr">${esc(c.ko)}</div>`:''}${(c.media||[]).length&&MSET.has(mkey(c))?`<div style="margin-top:4px"><span class="mtag">${c.media.some(m=>m.kind==='gif')?'움짤':'그림'} 댓글 · 그림 댓글 목록에 있어요</span></div>`:''}${tags?`<div class="sub" style="margin-top:3px">${tags}</div>`:''}</div><div class="big">${fmt(c.likes)}${R.platform==='tiktok'?`<span class="sub">답글 ${fmt(c.replies)}</span>`:''}</div></div>`}).join(''):'<div class="empty">조건에 맞는 댓글이 없어요</div>');
+}
+function dl(){
+  const h='순위,좋아요,답글,언어,미디어,한국어 번역,원문';
+  const b=R.top.map(c=>[c.rank,c.likes,c.replies,c.lang,(c.media||[]).map(m=>m.file).join(' '),'"'+(c.ko||c.text||'').replace(/"/g,'""').replace(/\n/g,' ')+'"','"'+(c.text||'').replace(/"/g,'""').replace(/\n/g,' ')+'"'].join(','));
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+h+'\n'+b.join('\n')],{type:'text/csv;charset=utf-8'}));a.download=`comments_${R.vid}.csv`;a.click();
+}
+/* 주소의 ?v= 로 바로 펼치기 — 아래쪽 let · const 가 준비된 뒤에 돌아야 해요 */
+{const v=new URLSearchParams(location.search).get('v');
+ if(v&&!history.state&&!location.hash){if(navOpen(v))history.replaceState({ca:'res',k:v,d:0},'',location.pathname+'?v='+encodeURIComponent(v));else history.replaceState({ca:'home',d:0},'',location.pathname)}
+ else if(!history.state)try{history.replaceState({ca:'home',d:0},'',location.href)}catch(_){}}
+</script>
+</body>
+</html>

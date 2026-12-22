@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-19",
+ "from": "총괄 비서 2",
+ "note": "로그인 뒤 읽으면 instagram_personal_2026-12-19.json 을 그때 만듦",
+ "blocked": [
+  {
+   "site": "instagram",
+   "account": "",
+   "seen": "instagram.com 로그인 화면(로그인된 계정 없음)",
+   "action": "아무것도 누르지 않음 · 총괄에 ❓ 막힘 · IG 개인 계정 읽기 · 이식 4일째 멈춤",
+   "at": "2026-12-19T09:07+09:00"
+  },
+  {
+   "site": "instagram",
+   "account": "",
+   "seen": "13시 회차에도 로그인 화면",
+   "action": "아무것도 누르지 않음 · IG 개인 계정 읽기 멈춤",
+   "at": "2026-12-19T13:02+09:00"
+  }
+ ]
+}

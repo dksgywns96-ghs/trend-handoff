@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-21",
+ "from": "총괄 비서 2",
+ "note": "로그인 뒤 읽으면 instagram_personal_2026-12-21.json 을 그때 만듦",
+ "blocked": [
+  {
+   "site": "instagram",
+   "account": "",
+   "seen": "instagram.com 로그인 화면(로그인된 계정 없음) · 사흘째",
+   "action": "아무것도 누르지 않음 · IG 개인 계정 읽기 · 추천 릴스 · 알고리즘 이식 멈춤",
+   "at": "2026-12-21T10:20+09:00"
+  }
+ ]
+}

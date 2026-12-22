@@ -1,0 +1,82 @@
+/* 트렌드 사이트 5곳 공통 디자인 (원본 · 총괄 세션 관리 · 2026-12-07)
+   각 사이트 index.html 의 <style> 맨 앞에 이 내용을 그대로 붙이고, 사이트만의 규칙은 그 아래에 둔다.
+   색은 아래 변수만 쓴다(직접 색 코드 금지). 다크 모드는 기기 설정을 따라 자동. */
+:root{
+  --bg:#f7f7f5; --card:#ffffff; --ink:#1d1d1f; --sub:#5f5f66; --muted:#6b6b72;
+  --line:#e6e6e1; --line2:#d4d4ce; --hover:#f1f1ee;
+  --accent:#2563eb; --accent-bg:#eaf1fe; --on-accent:#ffffff;
+  --up:#15803d; --down:#dc2626; --new:#8a5a00; --new-bg:#fbefcf;
+  --warn:#8a5a00; --warn-bg:#fbefcf; --err:#b42318; --err-bg:#fdecea;
+  --yt:#ff0033; --tt:#1d1d1f; --ig:#d62976;
+  --radius:10px; --radius-lg:14px;
+  --font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141416; --card:#1c1c1f; --ink:#f2f2f3; --sub:#a8a8ae; --muted:#8f8f96;
+  --line:#2c2c31; --line2:#3a3a40; --hover:#232327;
+  --accent:#6ea0ff; --accent-bg:#1c2740; --on-accent:#0b0b0c;
+  --up:#4ade80; --down:#f87171; --new:#f5c451; --new-bg:#3a2f10;
+  --warn:#f5c451; --warn-bg:#3a2f10; --err:#ff8a80; --err-bg:#3d1a18;
+  --tt:#f2f2f3;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.num,td.num,.n{font-variant-numeric:tabular-nums}
+a{color:var(--accent)}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px 48px} /* 2026-12-07 넓힘(960→1400 · 사용자 승인) */
+
+/* 1) 머리말: 제목 + 갱신 시각(필수) */
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:20px 0 12px}
+.ph h1{font-size:22px;font-weight:600;margin:0;letter-spacing:-.01em}
+.ph .meta{font-size:13px;color:var(--muted);margin-top:4px}
+
+/* 2) 필터: 둥근 칩 한 줄 (선택 = 파란 연한 배경) */
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.chip{font:inherit;font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--card);color:var(--sub);cursor:pointer;white-space:nowrap}
+.chip:hover{background:var(--hover)}
+.chip.on,.chip[aria-pressed=true]{background:var(--accent-bg);color:var(--accent);border-color:transparent;font-weight:600}
+select,input[type=text],input[type=search],input[type=url],input[type=password]{font:inherit;font-size:14px;height:38px;padding:0 12px;border-radius:var(--radius);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+/* 3) 버튼: 주 버튼은 화면당 하나 */
+.btn{font:inherit;font-size:14px;height:38px;padding:0 14px;border-radius:var(--radius);border:1px solid var(--line2);background:var(--card);color:var(--ink);cursor:pointer}
+.btn:hover{background:var(--hover)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+
+/* 4) 순위표: 카드 하나 안에 줄 구분선 (줄마다 카드 금지) */
+.board{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
+.board .head,.board .row{display:grid;align-items:center;gap:12px;padding:10px 16px}
+.board .head{font-size:12px;color:var(--muted);background:var(--bg);border-bottom:1px solid var(--line)}
+.board .row{border-top:1px solid var(--line)}
+.board .head+.row{border-top:0}
+.board .row:hover{background:var(--hover)}
+.board .row.sel{background:var(--accent-bg)}
+.rank{font-weight:600;font-variant-numeric:tabular-nums;text-align:center}
+.thumb{border-radius:8px;background:var(--hover);object-fit:cover;display:block}
+/* 순위표 썸네일 크기(2026-12-07 · 사용자 승인): 가로 영상 160×90 · 쇼츠(세로) 72×128 · 휴대폰은 각각 112×63 · 54×96. 이미지는 loading="lazy" */
+.thumb.lg{width:160px;height:90px}.thumb.lg.v{width:72px;height:128px}
+.title{font-weight:500;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sub{font-size:12px;color:var(--muted)}
+.big{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.right{text-align:right}
+
+/* 5) 변화·표시 (색은 뜻이 있을 때만) */
+.up{color:var(--up)} .down{color:var(--down)} .same{color:var(--muted)}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:5px;vertical-align:1px}
+.badge.new,.badge.meme{background:var(--new-bg);color:var(--new)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.badge.gray{background:var(--hover);color:var(--sub)}
+.pdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.pdot.yt{background:var(--yt)} .pdot.tt{background:var(--tt)} .pdot.ig{background:var(--ig)}
+
+/* 6) 카드 · 안내 · 빈 화면 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:16px}
+.note{font-size:13px;padding:10px 12px;border-radius:var(--radius);background:var(--warn-bg);color:var(--warn)}
+.note.err{background:var(--err-bg);color:var(--err)}
+.empty{padding:40px 16px;text-align:center;color:var(--muted)}
+
+/* 7) 비밀번호 화면 */
+.lock{min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.lock h1{font-size:20px;font-weight:600;margin:0}
+
+@media (max-width:640px){.wrap{padding:0 16px 48px}.ph h1{font-size:19px}.board .head,.board .row{padding:9px 12px;gap:8px}.thumb.lg{width:112px;height:63px}.thumb.lg.v{width:54px;height:96px}}

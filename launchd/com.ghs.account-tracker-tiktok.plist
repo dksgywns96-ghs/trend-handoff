@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+		<key>PYTHONUNBUFFERED</key>
+		<string>1</string>
+	</dict>
+	<key>Label</key>
+	<string>com.ghs.account-tracker-tiktok</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/opt/homebrew/bin/python3</string>
+		<string>-B</string>
+		<string>/Users/anhyojun/Downloads/트렌드 분석/ops_check/catchup.py</string>
+		<string>--name</string>
+		<string>tracker-tiktok</string>
+		<string>--slots</string>
+		<string>08:40,14:40,19:40,23:40</string>
+		<string>--</string>
+		<string>/opt/homebrew/bin/python3</string>
+		<string>-B</string>
+		<string>/Users/anhyojun/Downloads/트렌드 분석/account_tracker/collect.py</string>
+		<string>--tiktok-only</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/anhyojun/Downloads/트렌드 분석/account_tracker/logs/tiktok.err.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/anhyojun/Downloads/트렌드 분석/account_tracker/logs/tiktok.out.log</string>
+	<key>StartCalendarInterval</key>
+	<array>
+		<dict>
+			<key>Hour</key>
+			<integer>8</integer>
+			<key>Minute</key>
+			<integer>40</integer>
+		</dict>
+		<dict>
+			<key>Hour</key>
+			<integer>14</integer>
+			<key>Minute</key>
+			<integer>40</integer>
+		</dict>
+		<dict>
+			<key>Hour</key>
+			<integer>19</integer>
+			<key>Minute</key>
+			<integer>40</integer>
+		</dict>
+		<dict>
+			<key>Hour</key>
+			<integer>23</integer>
+			<key>Minute</key>
+			<integer>40</integer>
+		</dict>
+	</array>
+	<key>StartInterval</key>
+	<integer>900</integer>
+	<key>WorkingDirectory</key>
+	<string>/Users/anhyojun/Downloads/트렌드 분석/account_tracker</string>
+</dict>
+</plist>

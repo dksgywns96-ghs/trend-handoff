@@ -1,0 +1,1432 @@
+{
+ "source": "anilist",
+ "label": "AniList 방영 중 트렌딩",
+ "url": "https://anilist.co/search/anime/trending",
+ "fetched_at": "2026-12-21T10:04:17+09:00",
+ "kind": "ip",
+ "origin": "AniList GraphQL (trending · releasing)",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Black Clover Season 2",
+   "url": "https://anilist.co/anime/195604",
+   "aliases": [
+    "Black Clover 2nd Season",
+    "ブラッククローバー 第2期"
+   ],
+   "extra": {
+    "id": 195604,
+    "romaji": "Black Clover 2nd Season",
+    "native": "ブラッククローバー 第2期",
+    "trending": 295,
+    "popularity": 122092,
+    "score": 88,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Full Clearing Another World under a Goddess with Zero Believers",
+   "url": "https://anilist.co/anime/205896",
+   "aliases": [
+    "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "信者ゼロの女神サマと始める異世界攻略",
+    "Clear the World Like a Game with the Zero Believer Goddess",
+    "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
+   ],
+   "extra": {
+    "id": 205896,
+    "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "native": "信者ゼロの女神サマと始める異世界攻略",
+    "trending": 240,
+    "popularity": 31045,
+    "score": 65,
+    "format": "TV",
+    "genres": [
+     "Adventure",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Blue Box Season 2",
+   "url": "https://anilist.co/anime/189123",
+   "aliases": [
+    "Ao no Hako Season 2",
+    "アオのハコ Season２",
+    "Ao no Hako 2nd Season",
+    "アオのハコ 第2期"
+   ],
+   "extra": {
+    "id": 189123,
+    "romaji": "Ao no Hako Season 2",
+    "native": "アオのハコ Season２",
+    "trending": 228,
+    "popularity": 58762,
+    "score": 83,
+    "format": "TV",
+    "genres": [
+     "Romance",
+     "Slice of Life",
+     "Sports"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "url": "https://anilist.co/anime/186541",
+   "aliases": [
+    "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+    "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "Saikyosoubi",
+    "めざめざ",
+    "ตื่นมาพร้อมอุปกรณ์ขั้นเทพกับยานอวกาศรอบนี้ พี่ขอเป็นทหารรับจ้างเสรี หาที่ซื้อบ้านเดี่ยวสักหลัง"
+   ],
+   "extra": {
+    "id": 186541,
+    "romaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+    "native": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "trending": 225,
+    "popularity": 36846,
+    "score": 68,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Mecha",
+     "Romance",
+     "Sci-Fi"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Dragon Ball Super: Beerus",
+   "url": "https://anilist.co/anime/206814",
+   "aliases": [
+    "ドラゴンボール超 ビルス",
+    "DBS Beerus",
+    "ดราก้อนบอล ซูเปอร์: บีรุส"
+   ],
+   "extra": {
+    "id": 206814,
+    "romaji": "Dragon Ball Super: Beerus",
+    "native": "ドラゴンボール超 ビルス",
+    "trending": 208,
+    "popularity": 35414,
+    "score": 80,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Even the Student Council Has Its Holes!",
+   "url": "https://anilist.co/anime/191656",
+   "aliases": [
+    "Seitokai ni mo Ana wa Aru!",
+    "生徒会にも穴はある！",
+    "生穴る",
+    "NamaAnaru",
+    "สภานักเรียนฉบับรั่ว!"
+   ],
+   "extra": {
+    "id": 191656,
+    "romaji": "Seitokai ni mo Ana wa Aru!",
+    "native": "生徒会にも穴はある！",
+    "trending": 162,
+    "popularity": 66729,
+    "score": 75,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Slice of Life"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 7,
+   "name": "ONE PIECE",
+   "url": "https://anilist.co/anime/21",
+   "aliases": [
+    "ワンピース",
+    "海贼王",
+    "וואן פיס",
+    "ون بيس",
+    "วันพีซ",
+    "Vua Hải Tặc",
+    "All'arrembaggio!",
+    "Tutti all'arrembaggio!"
+   ],
+   "extra": {
+    "id": 21,
+    "romaji": "ONE PIECE",
+    "native": "ONE PIECE",
+    "trending": 148,
+    "popularity": 779001,
+    "score": 87,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 1181,
+    "season": "FALL 1999"
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Firefly Wedding",
+   "url": "https://anilist.co/anime/205909",
+   "aliases": [
+    "Hotaru no Yomeiri",
+    "ホタルの嫁入り",
+    "Les Noces des Lucioles",
+    "วิวาห์แห่งหิ่งห้อย"
+   ],
+   "extra": {
+    "id": 205909,
+    "romaji": "Hotaru no Yomeiri",
+    "native": "ホタルの嫁入り",
+    "trending": 113,
+    "popularity": 70638,
+    "score": 77,
+    "format": "TV",
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "The Ramparts of Ice Season 2",
+   "url": "https://anilist.co/anime/213805",
+   "aliases": [
+    "Koori no Jouheki 2nd Season",
+    "氷の城壁 第2期",
+    "ปราการน้ำแข็งแห่งหัวใจ ซีซั่น 2"
+   ],
+   "extra": {
+    "id": 213805,
+    "romaji": "Koori no Jouheki 2nd Season",
+    "native": "氷の城壁 第2期",
+    "trending": 81,
+    "popularity": 47666,
+    "score": 84,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Exiled Heavy Knight Knows How to Game the System",
+   "url": "https://anilist.co/anime/180136",
+   "aliases": [
+    "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+    "追放された転生重騎士はゲーム知識で無双する",
+    "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+    "Juukishi",
+    "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan Jadi Tanpa Tanding Dengan Pengetahuan Gimnya",
+    "เกิดใหม่เป็นอัศวินเกราะหนักผู้ถูกขับไล่แต่ใช้ความรู้จากเกมจนไร้เทียมทาน",
+    "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры"
+   ],
+   "extra": {
+    "id": 180136,
+    "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+    "native": "追放された転生重騎士はゲーム知識で無双する",
+    "trending": 65,
+    "popularity": 83406,
+    "score": 68,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 26,
+    "season": "SUMMER 2026"
+   }
+  },
+  {
+   "rank": 11,
+   "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+   "url": "https://anilist.co/anime/207329",
+   "aliases": [
+    "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+    "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
+    "Chii-Fuyo",
+    "チー付与",
+    "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+    "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข",
+    "Изгнанный читер-чародей наслаждается беззаботной второй жизнью"
+   ],
+   "extra": {
+    "id": 207329,
+    "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+    "trending": 64,
+    "popularity": 64109,
+    "score": 73,
+    "format": "TV",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Slice of Life"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 12,
+   "name": "Tokyo Revengers: War of the Three Titans Arc",
+   "url": "https://anilist.co/anime/178083",
+   "aliases": [
+    "Tokyo Revengers: Santen Sensou-hen",
+    "東京リベンジャーズ 三天戦争編",
+    "Tokyo Revengers (Sequel)",
+    "Tokyo Revengers: Wojna trzech tytanów"
+   ],
+   "extra": {
+    "id": 178083,
+    "romaji": "Tokyo Revengers: Santen Sensou-hen",
+    "native": "東京リベンジャーズ 三天戦争編",
+    "trending": 57,
+    "popularity": 44183,
+    "score": 78,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Drama",
+     "Romance",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 13,
+   "name": "Mission: Yozakura Family Season 2 Part 2",
+   "url": "https://anilist.co/anime/213657",
+   "aliases": [
+    "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "夜桜さんちの大作戦 第2期 第2クール"
+   ],
+   "extra": {
+    "id": 213657,
+    "romaji": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "native": "夜桜さんちの大作戦 第2期 第2クール",
+    "trending": 49,
+    "popularity": 12265,
+    "score": 74,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 14,
+   "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+   "url": "https://anilist.co/anime/207191",
+   "aliases": [
+    "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+    "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
+    "I'm a witch who's crush requested a love potion",
+    "惚れ魔女",
+    "Horemajo",
+    "Love Potion, la sorcière mal-aimée",
+    "สวัสดีค่ะ ฉันคือแม่มดที่ถูกคนที่แอบชอบขอร้องให้ทำยาเสน่ห์"
+   ],
+   "extra": {
+    "id": 207191,
+    "romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+    "native": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "trending": 42,
+    "popularity": 41558,
+    "score": 77,
+    "format": "TV",
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 15,
+   "name": "Ace of the Diamond act II -Second Season-",
+   "url": "https://anilist.co/anime/213658",
+   "aliases": [
+    "Diamond no Ace act II: Second Season Part 2",
+    "ダイヤのA actⅡ -Second Season- 第2クール"
+   ],
+   "extra": {
+    "id": 213658,
+    "romaji": "Diamond no Ace act II: Second Season Part 2",
+    "native": "ダイヤのA actⅡ -Second Season- 第2クール",
+    "trending": 35,
+    "popularity": 5515,
+    "score": 83,
+    "format": "TV",
+    "genres": [
+     "Sports"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 16,
+   "name": "A Returner's Magic Should be Special Season 2",
+   "url": "https://anilist.co/anime/172192",
+   "aliases": [
+    "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+    "帰還者の魔法は特別です 第2期",
+    "Gwihwanjaui Mabeobeun",
+    "Teukbyeolhaeya Hamnida",
+    "귀환자의 마법은 특별해야 합니다",
+    "พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2"
+   ],
+   "extra": {
+    "id": 172192,
+    "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+    "native": "帰還者の魔法は特別です 第2期",
+    "trending": 34,
+    "popularity": 40305,
+    "score": 69,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 17,
+   "name": "The Vermilion Mask",
+   "url": "https://anilist.co/anime/195571",
+   "aliases": [
+    "Shuiro no Kamen",
+    "朱色の仮面",
+    "หน้ากากสีชาด"
+   ],
+   "extra": {
+    "id": 195571,
+    "romaji": "Shuiro no Kamen",
+    "native": "朱色の仮面",
+    "trending": 34,
+    "popularity": 21375,
+    "score": 67,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Drama",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 18,
+   "name": "From Far Away",
+   "url": "https://anilist.co/anime/209463",
+   "aliases": [
+    "Kanata Kara",
+    "彼方から"
+   ],
+   "extra": {
+    "id": 209463,
+    "romaji": "Kanata Kara",
+    "native": "彼方から",
+    "trending": 33,
+    "popularity": 7113,
+    "score": 70,
+    "format": "TV",
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 19,
+   "name": "The World's Strongest Witch",
+   "url": "https://anilist.co/anime/211778",
+   "aliases": [
+    "Sekai Saikyou no Majo, Hajimemashita",
+    "世界最強の魔女、始めました",
+    "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
+    "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
+    "Sekamajo",
+    "せかまじょ",
+    "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
+   ],
+   "extra": {
+    "id": 211778,
+    "romaji": "Sekai Saikyou no Majo, Hajimemashita",
+    "native": "世界最強の魔女、始めました",
+    "trending": 32,
+    "popularity": 27980,
+    "score": 71,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 20,
+   "name": "Nia Liston: The Merciless Maiden",
+   "url": "https://anilist.co/anime/206949",
+   "aliases": [
+    "Kyouran Reijou Nia Liston",
+    "凶乱令嬢ニア・リストン",
+    "คุณหนูจอมคลั่ง เนีย ลิสตัน"
+   ],
+   "extra": {
+    "id": 206949,
+    "romaji": "Kyouran Reijou Nia Liston",
+    "native": "凶乱令嬢ニア・リストン",
+    "trending": 28,
+    "popularity": 38170,
+    "score": 73,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 21,
+   "name": "So What's Wrong with Getting Reborn as a Goblin?",
+   "url": "https://anilist.co/anime/209219",
+   "aliases": [
+    "Tensei Goblin Dakedo Shitsumon Aru?",
+    "転生ゴブリンだけど質問ある？",
+    "転ゴブ",
+    "เกิดใหม่เป็นก็อบลินแล้วไง มีคำถามอะไรไหม?",
+    "Tengobu"
+   ],
+   "extra": {
+    "id": 209219,
+    "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+    "native": "転生ゴブリンだけど質問ある？",
+    "trending": 24,
+    "popularity": 27944,
+    "score": 64,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 22,
+   "name": "Devils' Crest",
+   "url": "https://anilist.co/anime/203275",
+   "aliases": [
+    "Demons' Crest",
+    "デモンズ・クレスト",
+    "デモクレ",
+    "DemoKure",
+    "Diabelska pieczęć",
+    "ปริศนาตราปีศาจ"
+   ],
+   "extra": {
+    "id": 203275,
+    "romaji": "Demons' Crest",
+    "native": "デモンズ・クレスト",
+    "trending": 22,
+    "popularity": 15622,
+    "score": 52,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 9,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 23,
+   "name": "A Certain Dark Item",
+   "url": "https://anilist.co/anime/186742",
+   "aliases": [
+    "Toaru Anbu no ITEM",
+    "とある暗部の少女共棲",
+    "A Certain Dark Side's Item",
+    "ไอเทม ปฏิบัติการลับด้านมืด"
+   ],
+   "extra": {
+    "id": 186742,
+    "romaji": "Toaru Anbu no ITEM",
+    "native": "とある暗部の少女共棲",
+    "trending": 21,
+    "popularity": 20146,
+    "score": 66,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ],
+    "airing": true,
+    "next_episode": 11,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 24,
+   "name": "Sasaki and Peeps Season 2",
+   "url": "https://anilist.co/anime/176314",
+   "aliases": [
+    "Sasaki to Pii-chan Season 2",
+    "佐々木とピーちゃん シーズン２",
+    "佐々木とピーちゃん 第２期",
+    "Sasaki to Pii-chan 2nd Season",
+    "ささピー 2",
+    "SasaPii 2",
+    "ซาซากิกับพีจัง ซีซั่น 2"
+   ],
+   "extra": {
+    "id": 176314,
+    "romaji": "Sasaki to Pii-chan Season 2",
+    "native": "佐々木とピーちゃん シーズン２",
+    "trending": 20,
+    "popularity": 18113,
+    "score": 70,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Mahou Shoujo"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 25,
+   "name": "The Cold Sato-san is Only Sweet to Me",
+   "url": "https://anilist.co/anime/209502",
+   "aliases": [
+    "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "塩対応の佐藤さんが俺にだけ甘い",
+    "しおあま",
+    "ShioAma",
+    "The Salty Koharu Has a Soft Spot for Me",
+    "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว",
+    "Не слишком ли ты сладкая, Бог соли Сато?"
+   ],
+   "extra": {
+    "id": 209502,
+    "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "native": "塩対応の佐藤さんが俺にだけ甘い",
+    "trending": 18,
+    "popularity": 27676,
+    "score": 65,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 26,
+   "name": "#I'm Looking For a Zombie",
+   "url": "https://anilist.co/anime/199007",
+   "aliases": [
+    "#Zombie Sagashitemasu",
+    "#ゾンビさがしてます",
+    "Zommasu",
+    "ゾンます",
+    "#ตามหาซอมบี้",
+    "В поисках зомби"
+   ],
+   "extra": {
+    "id": 199007,
+    "romaji": "#Zombie Sagashitemasu",
+    "native": "#ゾンビさがしてます",
+    "trending": 17,
+    "popularity": 13753,
+    "score": 58,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Horror",
+     "Mystery",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 27,
+   "name": "The Iceblade Sorcerer Shall Rule the World II",
+   "url": "https://anilist.co/anime/212503",
+   "aliases": [
+    "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "冰剣の魔術師が世界を統べるⅡ",
+    "The Iceblade Sorcerer Shall Rule the World Season 2",
+    "เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์ ภาคที่ 2"
+   ],
+   "extra": {
+    "id": 212503,
+    "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "native": "冰剣の魔術師が世界を統べるⅡ",
+    "trending": 17,
+    "popularity": 27239,
+    "score": 66,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 28,
+   "name": "Star Detective Precure!",
+   "url": "https://anilist.co/anime/202957",
+   "aliases": [
+    "Meitantei Precure!",
+    "名探偵プリキュア！",
+    "TanPre",
+    "たんプリ"
+   ],
+   "extra": {
+    "id": 202957,
+    "romaji": "Meitantei Precure!",
+    "native": "名探偵プリキュア！",
+    "trending": 15,
+    "popularity": 7230,
+    "score": 76,
+    "format": "TV",
+    "genres": [
+     "Mahou Shoujo",
+     "Mystery"
+    ],
+    "airing": true,
+    "next_episode": 47,
+    "season": "WINTER 2026"
+   }
+  },
+  {
+   "rank": 29,
+   "name": "Umayuru: Full Gate!",
+   "url": "https://anilist.co/anime/215835",
+   "aliases": [
+    "うまゆるふるげ〜と!"
+   ],
+   "extra": {
+    "id": 215835,
+    "romaji": "Umayuru: Full Gate!",
+    "native": "うまゆるふるげ〜と!",
+    "trending": 15,
+    "popularity": 3403,
+    "score": 71,
+    "format": "ONA",
+    "genres": [
+     "Comedy",
+     "Slice of Life"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 30,
+   "name": "HOTEL INHUMANS Season 2",
+   "url": "https://anilist.co/anime/199426",
+   "aliases": [
+    "Hotel Inhumans 2nd Season",
+    "ホテル・インヒューマンズ 第2期",
+    "โรงแรมเพชฌฆาต ซีซัน 2"
+   ],
+   "extra": {
+    "id": 199426,
+    "romaji": "Hotel Inhumans 2nd Season",
+    "native": "ホテル・インヒューマンズ 第2期",
+    "trending": 14,
+    "popularity": 4299,
+    "score": 61,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Drama"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 31,
+   "name": "PSYREN",
+   "url": "https://anilist.co/anime/204011",
+   "aliases": [
+    "PSYЯEN",
+    "PSYREN -サイレン-",
+    "САЙРЕН"
+   ],
+   "extra": {
+    "id": 204011,
+    "romaji": "PSYЯEN",
+    "native": "PSYREN -サイレン-",
+    "trending": 14,
+    "popularity": 27472,
+    "score": 69,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ],
+    "airing": true,
+    "next_episode": 9,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 32,
+   "name": "Detective Conan",
+   "url": "https://anilist.co/anime/235",
+   "aliases": [
+    "Meitantei Conan",
+    "名探偵コナン",
+    "Case Closed",
+    "Detectiu Conan",
+    "הבלש קונאן",
+    "Detektyw Conan",
+    "المحقق كونان",
+    "名侦探柯南"
+   ],
+   "extra": {
+    "id": 235,
+    "romaji": "Meitantei Conan",
+    "native": "名探偵コナン",
+    "trending": 12,
+    "popularity": 82510,
+    "score": 82,
+    "format": "TV",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Mystery",
+     "Psychological"
+    ],
+    "airing": true,
+    "next_episode": 1225,
+    "season": "WINTER 1996"
+   }
+  },
+  {
+   "rank": 33,
+   "name": "Chitose Is in the Ramune Bottle 2nd Cour",
+   "url": "https://anilist.co/anime/198727",
+   "aliases": [
+    "Chitose-kun wa Ramune Bin no Naka Part 2",
+    "千歳くんはラムネ瓶のなか 2クール",
+    "Chiramune",
+    "チラムネ",
+    "Chitose Is in the Ramune Bottle Part 2",
+    "ชีวิตรสโซดาของจิโตเสะคุง 2"
+   ],
+   "extra": {
+    "id": 198727,
+    "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
+    "native": "千歳くんはラムネ瓶のなか 2クール",
+    "trending": 11,
+    "popularity": 19232,
+    "score": 78,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 11,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 34,
+   "name": "The Seven Knights of the Marronnier Kingdom",
+   "url": "https://anilist.co/anime/212799",
+   "aliases": [
+    "Marronnier Oukoku no Shichinin no Kishi",
+    "マロニエ王国の七人の騎士",
+    "Siedmiu Rycerzy Królestwa Marronnier",
+    "Os Sete Cavaleiros do Reino Marronnier",
+    "Los siete caballeros del Reino Marronnier",
+    "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+   ],
+   "extra": {
+    "id": 212799,
+    "romaji": "Marronnier Oukoku no Shichinin no Kishi",
+    "native": "マロニエ王国の七人の騎士",
+    "trending": 10,
+    "popularity": 8797,
+    "score": 71,
+    "format": "TV",
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 35,
+   "name": "The Detective Is Already Dead Season 2",
+   "url": "https://anilist.co/anime/152677",
+   "aliases": [
+    "Tantei wa Mou, Shindeiru. Season 2",
+    "探偵はもう、死んでいる。Season2",
+    "La detective esta muerta. 2",
+    "Tanmoshi 2",
+    "นักสืบตายเเล้ว ภาค 2",
+    "たんもし 2"
+   ],
+   "extra": {
+    "id": 152677,
+    "romaji": "Tantei wa Mou, Shindeiru. Season 2",
+    "native": "探偵はもう、死んでいる。Season2",
+    "trending": 9,
+    "popularity": 28922,
+    "score": 69,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Mystery",
+     "Romance",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 36,
+   "name": "Chiikawa",
+   "url": "https://anilist.co/anime/140842",
+   "aliases": [
+    "ちいかわ",
+    "Nanka Chiisakute Kawaii Yatsu",
+    "なんか小さくてかわいいやつ",
+    "吉伊卡哇"
+   ],
+   "extra": {
+    "id": 140842,
+    "romaji": "Chiikawa",
+    "native": "ちいかわ",
+    "trending": 7,
+    "popularity": 13503,
+    "score": 85,
+    "format": "TV_SHORT",
+    "genres": [
+     "Comedy",
+     "Slice of Life"
+    ],
+    "airing": true,
+    "next_episode": null,
+    "season": "SPRING 2022"
+   }
+  },
+  {
+   "rank": 37,
+   "name": "Magic Knight Rayearth (2026)",
+   "url": "https://anilist.co/anime/178868",
+   "aliases": [
+    "魔法騎士レイアース (2026)",
+    "Magical Knight Rayearth New Project",
+    "เมจิกไนต์ เรย์เอิร์ธ"
+   ],
+   "extra": {
+    "id": 178868,
+    "romaji": "Magic Knight Rayearth (2026)",
+    "native": "魔法騎士レイアース (2026)",
+    "trending": 6,
+    "popularity": 13595,
+    "score": 69,
+    "format": "TV",
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Mahou Shoujo",
+     "Mecha"
+    ],
+    "airing": true,
+    "next_episode": 11,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 38,
+   "name": "DemVAMPS",
+   "url": "https://anilist.co/anime/218039",
+   "aliases": [
+    "デヴァンプス"
+   ],
+   "extra": {
+    "id": 218039,
+    "romaji": "DemVAMPS",
+    "native": "デヴァンプス",
+    "trending": 6,
+    "popularity": 8932,
+    "score": 66,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": null,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 39,
+   "name": "Holo no Graffiti",
+   "url": "https://anilist.co/anime/118123",
+   "aliases": [
+    "ホロのぐらふぃてぃ",
+    "Hologra 3D Short Animation",
+    "Hologra",
+    "ホロぐら",
+    "Hololive",
+    "הולולייב"
+   ],
+   "extra": {
+    "id": 118123,
+    "romaji": "Holo no Graffiti",
+    "native": "ホロのぐらふぃてぃ",
+    "trending": 5,
+    "popularity": 15005,
+    "score": 78,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ],
+    "airing": true,
+    "next_episode": 398,
+    "season": "SPRING 2019"
+   }
+  },
+  {
+   "rank": 40,
+   "name": "Super Psychic Policeman Chojo",
+   "url": "https://anilist.co/anime/200294",
+   "aliases": [
+    "Choujun! Choujou Senpai",
+    "超巡！超条先輩",
+    "ตำรวจคู่หูพลังจิต",
+    "Патрульный-экстрасенс Тёдзё"
+   ],
+   "extra": {
+    "id": 200294,
+    "romaji": "Choujun! Choujou Senpai",
+    "native": "超巡！超条先輩",
+    "trending": 5,
+    "popularity": 8695,
+    "score": 65,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Slice of Life"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 41,
+   "name": "HORROR COLLECTOR",
+   "url": "https://anilist.co/anime/203473",
+   "aliases": [
+    "Kyoufu Collector",
+    "恐怖コレクター",
+    "Horror Collector"
+   ],
+   "extra": {
+    "id": 203473,
+    "romaji": "Kyoufu Collector",
+    "native": "恐怖コレクター",
+    "trending": 5,
+    "popularity": 8358,
+    "score": 52,
+    "format": "TV",
+    "genres": [
+     "Horror",
+     "Mystery",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 42,
+   "name": "Renegade Immortal",
+   "url": "https://anilist.co/anime/137653",
+   "aliases": [
+    "Xian Ni",
+    "仙逆",
+    "Pemberontak Abadi"
+   ],
+   "extra": {
+    "id": 137653,
+    "romaji": "Xian Ni",
+    "native": "仙逆",
+    "trending": 4,
+    "popularity": 7078,
+    "score": 83,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 172,
+    "season": "FALL 2023"
+   }
+  },
+  {
+   "rank": 43,
+   "name": "Suikoden",
+   "url": "https://anilist.co/anime/187316",
+   "aliases": [
+    "Gensou Suikoden",
+    "幻想水滸伝",
+    "Suikoden: The Anime"
+   ],
+   "extra": {
+    "id": 187316,
+    "romaji": "Gensou Suikoden",
+    "native": "幻想水滸伝",
+    "trending": 4,
+    "popularity": 8708,
+    "score": 57,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 44,
+   "name": "Huo Wang",
+   "url": "https://anilist.co/anime/205907",
+   "aliases": [
+    "火旺",
+    "Dao of the Bizarre Immortal ",
+    "Dao Gui Yi Xian",
+    "道诡异仙"
+   ],
+   "extra": {
+    "id": 205907,
+    "romaji": "Huo Wang",
+    "native": "火旺",
+    "trending": 4,
+    "popularity": 885,
+    "score": null,
+    "format": "ONA",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Horror",
+     "Psychological",
+     "Supernatural"
+    ],
+    "airing": true,
+    "next_episode": 6,
+    "season": "WINTER 2027"
+   }
+  },
+  {
+   "rank": 45,
+   "name": "KERORO☆",
+   "url": "https://anilist.co/anime/216557",
+   "aliases": [
+    "Keroro Gunsou☆",
+    "ケロロ軍曹☆",
+    "Sgt. Frog☆"
+   ],
+   "extra": {
+    "id": 216557,
+    "romaji": "Keroro Gunsou☆",
+    "native": "ケロロ軍曹☆",
+    "trending": 4,
+    "popularity": 2158,
+    "score": 59,
+    "format": "TV",
+    "genres": [
+     "Comedy",
+     "Sci-Fi"
+    ],
+    "airing": true,
+    "next_episode": 13,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 46,
+   "name": "MAGICAL GIRL RAISING PROJECT restart",
+   "url": "https://anilist.co/anime/160803",
+   "aliases": [
+    "Mahou Shoujo Ikusei Keikaku: restart",
+    "魔法少女育成計画 restart",
+    "まほいく",
+    "MahoIku"
+   ],
+   "extra": {
+    "id": 160803,
+    "romaji": "Mahou Shoujo Ikusei Keikaku: restart",
+    "native": "魔法少女育成計画 restart",
+    "trending": 3,
+    "popularity": 8421,
+    "score": 63,
+    "format": "TV",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Mahou Shoujo",
+     "Thriller"
+    ],
+    "airing": true,
+    "next_episode": 12,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 47,
+   "name": "I’m Dating a Dark Summoner Omake Shorts",
+   "url": "https://anilist.co/anime/218217",
+   "aliases": [
+    "JK Dark Summoner to Deki......Dei Nai!?",
+    "JKダークサモナーとデキ。。。。。。でいない!?",
+    "Dark Summoner to Dekiteiru Mini Anime Gekijou",
+    "ダークサモナーとできているミニアニメ劇場"
+   ],
+   "extra": {
+    "id": 218217,
+    "romaji": "JK Dark Summoner to Deki......Dei Nai!?",
+    "native": "JKダークサモナーとデキ。。。。。。でいない!?",
+    "trending": 3,
+    "popularity": 569,
+    "score": null,
+    "format": "TV_SHORT",
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": null,
+    "season": "FALL 2026"
+   }
+  },
+  {
+   "rank": 48,
+   "name": "Warriors Brisk in Snow",
+   "url": "https://anilist.co/anime/122510",
+   "aliases": [
+    "Xue Zhong Han Dao Xíng",
+    "雪中悍刀行",
+    "Fierce Sabre in the Snow"
+   ],
+   "extra": {
+    "id": 122510,
+    "romaji": "Xue Zhong Han Dao Xíng",
+    "native": "雪中悍刀行",
+    "trending": 2,
+    "popularity": 169,
+    "score": null,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "airing": true,
+    "next_episode": 5,
+    "season": "WINTER 2027"
+   }
+  },
+  {
+   "rank": 49,
+   "name": "Soul Land 2: The Peerless Tang Clan",
+   "url": "https://anilist.co/anime/137683",
+   "aliases": [
+    "Douluo Dalu 2: Jueshi Tangmen",
+    "斗罗大陆2绝世唐门",
+    "Soul Land 2: The Unrivaled Tang Sect",
+    "斗罗大陆Ⅱ绝世唐门",
+    "Soul Land 2: Peerless Tang Sect"
+   ],
+   "extra": {
+    "id": 137683,
+    "romaji": "Douluo Dalu 2: Jueshi Tangmen",
+    "native": "斗罗大陆2绝世唐门",
+    "trending": 2,
+    "popularity": 3213,
+    "score": 78,
+    "format": "ONA",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "airing": true,
+    "next_episode": 185,
+    "season": "SUMMER 2023"
+   }
+  },
+  {
+   "rank": 50,
+   "name": "DARK MACHINE THE ANIMATION",
+   "url": "https://anilist.co/anime/179876",
+   "aliases": [
+    "DARK MACHINE: The Animation",
+    "DARK MACHINE -The Animation-"
+   ],
+   "extra": {
+    "id": 179876,
+    "romaji": "DARK MACHINE: The Animation",
+    "native": "DARK MACHINE -The Animation-",
+    "trending": 2,
+    "popularity": 3958,
+    "score": 52,
+    "format": "TV",
+    "genres": [
+     "Mecha",
+     "Sci-Fi"
+    ],
+    "airing": true,
+    "next_episode": 11,
+    "season": "FALL 2026"
+   }
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>댓글 분석 도구, 인터넷에 올리기</title>
+<style>
+:root{--bg:#faf9f6;--ink:#1f1f22;--sub:#6a6a70;--line:#e6e4dd;--card:#fff;--acc:#2a6df4;--warn:#fff4dc;--warnb:#f0b84a;--ok:#e8f6ec;--okb:#58b774}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--ink:#f1f1f2;--sub:#a0a0a8;--line:#2e2e33;--card:#1e1e21;--acc:#7aa5ff;--warn:#3a2f18;--warnb:#b98a2e;--ok:#17301f;--okb:#3f8f58}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 100px}
+h1{font-size:30px;line-height:1.3;margin:0 0 8px}
+.lead{color:var(--sub);margin:0 0 28px}
+h2{font-size:23px;margin:56px 0 4px;padding-top:8px}
+.step{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;font-size:13px;padding:2px 12px;margin-bottom:6px}
+h3{font-size:18px;margin:28px 0 4px}
+p{margin:10px 0}
+code{background:var(--line);padding:1px 7px;border-radius:5px;font-size:.88em}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:7px;padding:0 10px;font-size:.88em;font-weight:600;white-space:nowrap}
+.btn.g{background:#1f883d;border-color:#1f883d;color:#fff}
+.btn.k{background:#111;border-color:#111;color:#fff}
+.box{border-radius:10px;padding:12px 16px;margin:16px 0;border:1px solid}
+.warn{background:var(--warn);border-color:var(--warnb)}
+.ok{background:var(--ok);border-color:var(--okb)}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0;font-size:15px;line-height:1.7}
+.mock .t{font-size:12px;color:var(--sub);margin-bottom:6px;letter-spacing:.04em}
+.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:6px 0}
+.row:first-of-type{border-top:none}
+.row b{font-weight:600}.row span{color:var(--sub)}
+.x{color:#d33}
+ol,ul{padding-left:22px}li{margin:6px 0}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin:20px 0}
+.toc a{color:var(--acc);text-decoration:none}
+.note{color:var(--sub);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>내 댓글 분석 도구, 링크 하나로 언제든 열게 만들기</h1>
+<p class="lead">컴퓨터를 꺼도 접속되는 "상시 링크"를 만드는 과정을 처음부터 끝까지 따라 하기 쉽게 정리했어요. 걸리는 시간은 대략 10~15분입니다.</p>
+
+<div class="box warn">
+<b>먼저 알아 두세요</b>
+<ul style="margin:6px 0 0">
+<li>이 안내에는 실제 화면 캡처 대신, 버튼 이름을 그대로 적어 두었습니다. 이 단계의 화면은 로그인한 뒤에만 보여서 제가 미리 캡처할 수 없었고, 사이트 화면은 자주 바뀌기 때문에 글자가 조금 다를 수 있어요. 비슷한 이름을 찾아 누르시면 됩니다.</li>
+<li>중간에 <b>결제 정보 입력을 요구하는 화면</b>이 나오면 멈추고 알려 주세요.</li>
+<li>올려 보기 전에는 모르는 위험이 있어요. 클라우드 서버는 TikTok·YouTube가 막을 수 있습니다(맨 아래 참고).</li>
+</ul>
+</div>
+
+<div class="toc">
+<b>목차</b><br>
+<a href="#s0">0. 준비물 체크</a><br>
+<a href="#s1">1. GitHub에 파일 올리기</a><br>
+<a href="#s2">2. Render 가입하고 배포 시작</a><br>
+<a href="#s3">3. 두 가지 값 입력하기</a><br>
+<a href="#s4">4. 주소 받아서 열어 보기</a><br>
+<a href="#s5">5. 막혔을 때</a>
+</div>
+
+<h2 id="s0"><span class="step">STEP 0</span><br>준비물 체크</h2>
+<p>올릴 파일은 <code>tiktok_tool</code> 폴더 안에 이미 다 있어요. 아래 4개만 있으면 됩니다.</p>
+<div class="mock"><div class="t">올릴 파일</div>
+<div class="row"><b>server.py</b><span>서버 프로그램</span></div>
+<div class="row"><b>index.html</b><span>웹 화면</span></div>
+<div class="row"><b>Dockerfile</b><span>서버를 만드는 설명서</span></div>
+<div class="row"><b>render.yaml</b><span>Render용 설정 (여기에 키 입력 칸이 정의돼 있음)</span></div>
+</div>
+<p><code>.gitignore</code>, <code>.dockerignore</code>도 있지만 필수는 아니에요. 점(.)으로 시작하는 파일은 Finder에서 기본적으로 안 보이는데, <code>⌘ + Shift + .</code>(점)을 누르면 보입니다.</p>
+<div class="box warn">
+<b>이 파일들은 절대 올리지 마세요</b>
+<ul style="margin:6px 0 0">
+<li><code>gemini_key.txt</code> : Gemini API 키가 들어 있습니다. 올리면 키가 노출됩니다.</li>
+<li><code>results</code> 폴더 : 수집한 댓글과 이미지입니다.</li>
+<li><code>.venv</code> 폴더 : 이 컴퓨터 전용 프로그램이라 올릴 필요가 없습니다.</li>
+</ul></div>
+<p class="note">Dockerfile은 4개 파일만 서버에 복사하도록 짜여 있어서, 실수로 다른 파일을 올려도 서버에 들어가진 않아요. 다만 GitHub에 올라간 키는 공개 위험이 있으니 처음부터 올리지 않는 게 안전합니다.</p>
+
+<h2 id="s1"><span class="step">STEP 1</span><br>GitHub에 파일 올리기</h2>
+<p>GitHub는 파일을 보관하는 사이트예요. Render가 여기서 파일을 가져가서 서버를 만듭니다.</p>
+
+<h3>1-1. 가입 또는 로그인</h3>
+<p><a href="https://github.com/signup" style="color:var(--acc)">github.com</a>에서 가입하거나 이미 계정이 있으면 로그인하세요. 이메일 인증 코드가 오면 직접 입력하시면 됩니다.</p>
+
+<h3>1-2. 새 저장소(Repository) 만들기</h3>
+<ol>
+<li>로그인한 화면 오른쪽 위의 <span class="btn">+</span> 를 누르고 <span class="btn">New repository</span> 를 고릅니다. 주소창에 <code>github.com/new</code>를 직접 입력해도 같은 화면이에요.</li>
+<li><b>Repository name</b>에는 <code>comment-analyzer</code>처럼 알아보기 쉬운 영어 이름을 적습니다.</li>
+<li><b>Private</b>(비공개)을 선택합니다. 이게 제일 중요해요. Public으로 두면 코드가 누구에게나 보입니다.</li>
+<li>나머지(README 추가 등)는 건드리지 말고, 초록색 <span class="btn g">Create repository</span> 를 누릅니다.</li>
+</ol>
+
+<h3>1-3. 파일 올리기</h3>
+<p>만들어진 빈 저장소 화면에 여러 안내가 나오는데, 그중 <b>"uploading an existing file"</b> 이라는 파란 글씨 링크를 누르세요.</p>
+<ol>
+<li>Finder에서 <code>tiktok_tool</code> 폴더를 열고, 위의 <b>4개 파일만</b> 선택(⌘ 누른 채 클릭)합니다.</li>
+<li>선택한 파일을 브라우저의 <b>"Drag files here"</b> 영역으로 끌어다 놓습니다.</li>
+<li>파일 목록에 4개가 보이는지, <code>gemini_key.txt</code>가 <b>없는지</b> 꼭 확인하세요.</li>
+<li>아래 초록색 <span class="btn g">Commit changes</span> 를 누르면 올라갑니다.</li>
+</ol>
+<div class="box ok">저장소 화면에 4개 파일 이름이 보이면 STEP 1 끝이에요.</div>
+
+<h2 id="s2"><span class="step">STEP 2</span><br>Render 가입하고 배포 시작</h2>
+<p>Render는 파일을 받아서 24시간 켜져 있는 서버를 대신 돌려 주는 서비스예요. 무료 플랜이 있습니다.</p>
+
+<h3>2-1. 가입</h3>
+<p><a href="https://dashboard.render.com/register" style="color:var(--acc)">dashboard.render.com/register</a>에서 <b>GitHub 계정으로 가입</b>하는 걸 추천해요. 그래야 다음 단계에서 저장소를 바로 연결할 수 있습니다. 중간에 GitHub이 "Render에게 접근을 허용할까요?"라고 물으면, 저장소를 골라서 허용하세요(전체 저장소가 아니라 방금 만든 것만 허용하면 더 안전합니다).</p>
+
+<h3>2-2. Blueprint로 배포 시작</h3>
+<ol>
+<li>대시보드 오른쪽 위 <span class="btn k">+ New</span> 를 누릅니다.</li>
+<li>목록에서 <span class="btn">Blueprint</span> 를 고릅니다.</li>
+<li>저장소 목록에서 방금 만든 <code>comment-analyzer</code>를 선택하고 <span class="btn">Connect</span> 를 누릅니다.</li>
+</ol>
+<p>저장소의 <code>render.yaml</code>을 Render가 읽고, 필요한 설정을 알아서 채워 줍니다. 이어서 값을 입력하는 화면이 나옵니다.</p>
+
+<h2 id="s3"><span class="step">STEP 3</span><br>두 가지 값 입력하기</h2>
+<p>여기가 이 과정의 핵심입니다. 입력 칸이 두 개 나옵니다.</p>
+<div class="mock"><div class="t">입력 화면 (예시)</div>
+<div class="row"><b>ACCESS_KEY</b><span>내가 정하는 접속 키</span></div>
+<div class="row"><b>GEMINI_API_KEY</b><span>gemini_key.txt 안의 값</span></div>
+</div>
+
+<h3>3-1. ACCESS_KEY : 접속 키 정하기</h3>
+<p>링크를 아는 사람만 쓰도록 거는 비밀번호예요. <b>꼭 정하세요.</b> 비워 두면 링크를 아는 누구나 내 Gemini 무료 한도를 써 버립니다. 길고 추측하기 어려운 글자(영문+숫자 12자 이상)로 정하고, 어딘가 적어 두세요. 나중에 사이트에서 이 값을 물어봅니다.</p>
+
+<h3>3-2. GEMINI_API_KEY : 번역용 키 붙여 넣기</h3>
+<ol>
+<li>Finder에서 <code>tiktok_tool/gemini_key.txt</code>를 더블클릭해 텍스트 편집기로 엽니다.</li>
+<li>안의 글자 전체(한 줄)를 복사합니다.</li>
+<li>Render의 <code>GEMINI_API_KEY</code> 칸에 붙여 넣습니다.</li>
+</ol>
+<p>이 키는 저에게 보내지 마시고 Render 입력 칸에만 넣으세요.</p>
+
+<h3>3-3. 배포 시작</h3>
+<p>두 칸을 채우고 <span class="btn k">Deploy Blueprint</span> (또는 <span class="btn">Apply</span>) 비슷한 이름의 버튼을 누르면 배포가 시작됩니다. 처음엔 서버를 만드느라 3~7분쯤 걸려요. 화면의 로그가 흐르고, 마지막에 <b>Live</b> 표시가 뜨면 성공입니다.</p>
+<div class="box warn">화면이 <b>카드 번호(결제 정보) 입력</b>을 요구하면 멈추세요. 무료 플랜 선택이 맞는지 다시 확인하고, 그래도 요구하면 저에게 알려 주세요.</div>
+
+<h2 id="s4"><span class="step">STEP 4</span><br>주소 받아서 열어 보기</h2>
+<ol>
+<li>배포된 서비스 화면 왼쪽 위에 <code>https://comment-analyzer-xxxx.onrender.com</code> 비슷한 주소가 보입니다. 이게 평생 쓸 링크예요.</li>
+<li>주소를 눌러 열면 지금 쓰던 화면이 똑같이 나옵니다.</li>
+<li>TikTok 주소를 넣고 <b>분석 시작</b>을 누르면 <b>"접속 키를 입력하세요"</b> 창이 뜹니다. STEP 3에서 정한 ACCESS_KEY를 넣으세요. 한 번 넣으면 이 브라우저에서는 기억합니다.</li>
+<li>결과가 나오고, 목록 위에 "기본 번역기로 번역했습니다" 문구가 <b>없으면</b> Gemini 번역이 적용된 거예요.</li>
+</ol>
+<div class="box ok">이 주소를 북마크해 두면 컴퓨터가 꺼져 있어도, 휴대폰에서도 언제든 열 수 있습니다.</div>
+
+<h3>무료 플랜의 특징</h3>
+<ul>
+<li><b>잠을 잡니다.</b> 한동안 아무도 안 쓰면 서버가 꺼져서, 다음 첫 접속은 30초~1분쯤 느릴 수 있어요. 한 번 뜨면 정상 속도입니다.</li>
+<li><b>결과가 저장되지 않아요.</b> 서버가 다시 켜지면 수집한 파일이 사라집니다. 화면에서 보는 것과 CSV 내려받기는 문제없으니, 필요한 결과는 CSV로 받아 두세요.</li>
+</ul>
+
+<h2 id="s5"><span class="step">STEP 5</span><br>막혔을 때</h2>
+<h3>"영상 정보를 가져오지 못했습니다" 같은 오류가 나요</h3>
+<p>TikTok·YouTube는 클라우드 서버를 자동 접속으로 의심해 막는 경우가 있어요. 개인 컴퓨터에서는 되는데 Render에서만 안 되면 이 경우일 수 있습니다. 이건 올려 보기 전에는 알 수 없는 문제예요. 그때는 알려 주세요. 다른 호스팅을 시도하거나, 이 컴퓨터를 켜 둔 채 임시 링크로 여는 방법으로 돌아갈 수 있습니다.</p>
+<h3>번역이 구글 번역 수준이에요</h3>
+<p><code>GEMINI_API_KEY</code>가 비어 있거나 잘못 붙어 있을 수 있어요. Render 서비스 화면의 <b>Environment</b> 메뉴에서 값을 다시 확인하세요. 키 앞뒤에 공백이 들어가지 않았는지도 보세요. 무료 한도를 넘긴 날에도 이렇게 보입니다.</p>
+<h3>접속 키가 계속 틀렸다고 나와요</h3>
+<p>Render의 Environment에서 <code>ACCESS_KEY</code> 값을 확인하세요. 그리고 브라우저에서 처음 입력한 값이 틀렸다면 개발자 도구나 다른 브라우저(시크릿 창)에서 다시 열면 새로 물어봅니다.</p>
+<h3>코드를 고치고 싶어요</h3>
+<p>수정된 파일을 GitHub 저장소에 다시 올리면(같은 이름으로 덮어쓰기) Render가 자동으로 새로 배포합니다.</p>
+
+</div>
+</body>
+</html>

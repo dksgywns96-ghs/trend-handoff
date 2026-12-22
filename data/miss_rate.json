@@ -1,0 +1,2318 @@
+{
+ "updated": "2026-12-21T01:30:09Z",
+ "rule": "YouTube: vosscore 주간 + buzzlytics 주간 + chartslist 그 나라(있을 때) 합집합 위 20(같은 시각 다시 읽은 조회수 · 올린 지 7일 · 3분 이하)을 나라별 쇼츠 20위 바닥과 견줌 · TikTok: 같은 두 출처 합집합 위 20(사이트 값 그대로)이 우리 TikTok 영상 목록에 있는지 · vosscore 오늘은 주간과 같아 안 씀 · Spytrend 는 Instagram 만이라 여기 없음",
+ "rows": [
+  {
+   "date": "2026-12-09",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 1,
+   "missing": 1,
+   "by_source": {
+    "vosscore": {
+     "in_top": 1,
+     "missing": 1
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    }
+   },
+   "examples": [
+    "7715132668161166631"
+   ],
+   "reread_at": "2026-12-09T08:53+09:00"
+  },
+  {
+   "date": "2026-12-09",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 15,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10937859,
+   "over_floor": 16,
+   "missing": 0,
+   "missing_other_lang": 5,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-09",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 15,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 15640255,
+   "over_floor": 7,
+   "missing": 0,
+   "missing_other_lang": 0,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "wI77qI_QkT4",
+    "A4qK6yw-6-o"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 6994362,
+   "over_floor": 20,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 4,
+   "examples": [],
+   "examples_search": [
+    "WrOzWuUHlYo",
+    "K5p0gTiuxLw",
+    "iibt6IGUsHI",
+    "34zsuyQn_W0"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 7076538,
+   "over_floor": 20,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "HVB491EItlg"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 4,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 16,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 16619717,
+   "over_floor": 8,
+   "missing": 0,
+   "missing_other_lang": 0,
+   "missing_search": 3,
+   "examples": [],
+   "examples_search": [
+    "wI77qI_QkT4",
+    "ABK87epD4KQ",
+    "A4qK6yw-6-o"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 20,
+   "missing": 19,
+   "by_source": {
+    "vosscore": {
+     "in_top": 13,
+     "missing": 13
+    },
+    "buzzlytics": {
+     "in_top": 7,
+     "missing": 6
+    }
+   },
+   "examples": [
+    "7714392424071630094",
+    "7716815110840323342",
+    "7716624797169405214",
+    "7716682371386379553",
+    "7716789259524476173"
+   ],
+   "reread_at": "2026-12-09T08:53+09:00"
+  },
+  {
+   "date": "2026-12-10",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 6,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 12025292,
+   "over_floor": 15,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-10",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 14,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 17588600,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 4,
+   "examples": [],
+   "examples_search": [
+    "giL9van8idE",
+    "4zqIF7zX4gk",
+    "EuOvHh3rUIw",
+    "7BKZZsnzNdY"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 8017940,
+   "over_floor": 18,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "AxFCxLuRB7U"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 6,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 8956086,
+   "over_floor": 19,
+   "missing": 0,
+   "missing_other_lang": 8,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-10",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 4,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 15,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 17588600,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 4,
+   "examples": [],
+   "examples_search": [
+    "giL9van8idE",
+    "4zqIF7zX4gk",
+    "EuOvHh3rUIw",
+    "7BKZZsnzNdY"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 20,
+   "missing": 19,
+   "by_source": {
+    "vosscore": {
+     "in_top": 14,
+     "missing": 14
+    },
+    "buzzlytics": {
+     "in_top": 6,
+     "missing": 5
+    }
+   },
+   "examples": [
+    "7716815110840323342",
+    "7716624797169405214",
+    "7716789259524476173",
+    "7716682371386379553",
+    "7716812549202709778"
+   ],
+   "reread_at": "2026-12-09T08:53+09:00"
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 13114921,
+   "over_floor": 13,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 18194424,
+   "over_floor": 7,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 11,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 9386360,
+   "over_floor": 17,
+   "missing": 0,
+   "missing_other_lang": 8,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "D2DBQju4uuQ"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 11,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 9596377,
+   "over_floor": 19,
+   "missing": 0,
+   "missing_other_lang": 9,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-11",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 18194424,
+   "over_floor": 7,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 5,
+   "missing": 4,
+   "by_source": {
+    "vosscore": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 5,
+     "missing": 4
+    }
+   },
+   "examples": [
+    "7715053184212798772",
+    "7715492935944441118",
+    "7715507678621158669",
+    "7715493566721854759"
+   ],
+   "reread_at": "2026-12-10T14:38+09:00"
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 11,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 7,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 11271399,
+   "over_floor": 11,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 12,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 6,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 18467902,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "suRQx3QM7t8"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 11,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 7,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 8840333,
+   "over_floor": 15,
+   "missing": 0,
+   "missing_other_lang": 9,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 12,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 6,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 9050712,
+   "over_floor": 16,
+   "missing": 0,
+   "missing_other_lang": 10,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-12",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 8,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 18142037,
+   "over_floor": 7,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "suRQx3QM7t8"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 6,
+   "missing": 5,
+   "by_source": {
+    "vosscore": {
+     "in_top": 1,
+     "missing": 1
+    },
+    "buzzlytics": {
+     "in_top": 5,
+     "missing": 4
+    }
+   },
+   "examples": [
+    "7717017535589190942",
+    "7715535365276192013",
+    "7716589286035901709",
+    "7715492935944441118",
+    "7715507678621158669"
+   ],
+   "reread_at": "2026-12-12T13:41+09:00"
+  },
+  {
+   "date": "2026-12-13",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 17,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 2,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 12933889,
+   "over_floor": 7,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-13",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 17,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 2,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 16687568,
+   "over_floor": 5,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-13",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 15,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 4,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 8649318,
+   "over_floor": 12,
+   "missing": 0,
+   "missing_other_lang": 10,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-13",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 15,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 4,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10515992,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 8,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-13",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 15,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 4,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 17430479,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "WnfNW3xzMZ0"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 3,
+   "missing": 3,
+   "by_source": {
+    "vosscore": {
+     "in_top": 2,
+     "missing": 2
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 1
+    }
+   },
+   "examples": [
+    "7717898549123403022",
+    "7716096535406120214",
+    "7717194402111753486"
+   ],
+   "reread_at": "2026-12-14T09:56+09:00"
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 10,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 15865278,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 5,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 19830283,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 2,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "tjdtOu4aKpM"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 11,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 8,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10320966,
+   "over_floor": 17,
+   "missing": 0,
+   "missing_other_lang": 10,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 11,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 8,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 12039065,
+   "over_floor": 13,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-14",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 19830283,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 2,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "tjdtOu4aKpM"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 11,
+   "missing": 11,
+   "by_source": {
+    "vosscore": {
+     "in_top": 1,
+     "missing": 1
+    },
+    "buzzlytics": {
+     "in_top": 10,
+     "missing": 10
+    }
+   },
+   "examples": [
+    "7717950604244438285",
+    "7716741415232916750",
+    "7717239183030357278",
+    "7717916996804939038",
+    "7716689847393504542"
+   ],
+   "in_db": 0,
+   "in_view": 11,
+   "missing_in_view": 0,
+   "reread_at": "2026-12-14T23:44+09:00"
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 11,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 17000725,
+   "over_floor": 12,
+   "missing": 0,
+   "missing_other_lang": 5,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 20417945,
+   "over_floor": 11,
+   "missing": 0,
+   "missing_other_lang": 3,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10248705,
+   "over_floor": 20,
+   "missing": 0,
+   "missing_other_lang": 10,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 12,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 7,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 12478723,
+   "over_floor": 14,
+   "missing": 0,
+   "missing_other_lang": 8,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 20443708,
+   "over_floor": 11,
+   "missing": 0,
+   "missing_other_lang": 3,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 13,
+   "missing": 13,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 5
+    },
+    "buzzlytics": {
+     "in_top": 9,
+     "missing": 9
+    }
+   },
+   "examples": [
+    "7718858441019673886",
+    "7718066614389755157",
+    "7717950604244438285",
+    "7718052789556907272",
+    "7717239183030357278"
+   ],
+   "in_db": 0,
+   "in_view": 9,
+   "missing_in_view": 4,
+   "reread_at": "2026-12-15T15:27+09:00"
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 15353374,
+   "over_floor": 12,
+   "missing": 0,
+   "missing_other_lang": 5,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 30065715,
+   "over_floor": 1,
+   "missing": 0,
+   "missing_other_lang": 0,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "IAyncI0zb4I"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 11,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 12744750,
+   "over_floor": 13,
+   "missing": 0,
+   "missing_other_lang": 8,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 14414950,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 5,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 15,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 30065715,
+   "over_floor": 4,
+   "missing": 0,
+   "missing_other_lang": 0,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "IAyncI0zb4I"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 20,
+   "missing": 20,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 8
+    },
+    "buzzlytics": {
+     "in_top": 12,
+     "missing": 12
+    }
+   },
+   "examples": [
+    "7717667717792271646",
+    "7718858441019673886",
+    "7718066614389755157",
+    "7717950604244438285",
+    "7718052789556907272"
+   ],
+   "in_db": 0,
+   "in_view": 14,
+   "missing_in_view": 6,
+   "reread_at": "2026-12-16T14:47+09:00"
+  },
+  {
+   "date": "2026-12-17",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 12888041,
+   "over_floor": 15,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-17",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 26860809,
+   "over_floor": 5,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "jbgD-2zTFRI",
+    "jV-fTHgKU6Y"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 13743311,
+   "over_floor": 10,
+   "missing": 0,
+   "missing_other_lang": 5,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-17",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 11859856,
+   "over_floor": 12,
+   "missing": 0,
+   "missing_other_lang": 8,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-17",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 15,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 26860809,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "jbgD-2zTFRI",
+    "jV-fTHgKU6Y"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 20,
+   "missing": 20,
+   "by_source": {
+    "vosscore": {
+     "in_top": 6,
+     "missing": 6
+    },
+    "buzzlytics": {
+     "in_top": 14,
+     "missing": 14
+    }
+   },
+   "examples": [
+    "7717667717792271646",
+    "7718858441019673886",
+    "7718052614205656334",
+    "7718066614389755157",
+    "7719186725997743382"
+   ],
+   "in_db": 0,
+   "in_view": 18,
+   "missing_in_view": 2,
+   "reread_at": "2026-12-17T14:46+09:00"
+  },
+  {
+   "date": "2026-12-18",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 11,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 11332454,
+   "over_floor": 19,
+   "missing": 0,
+   "missing_other_lang": 9,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-18",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 24570925,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-18",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 9,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 11,
+     "missing": 0,
+     "listed": 38
+    }
+   },
+   "outside_top": 20,
+   "floor": 11697207,
+   "over_floor": 19,
+   "missing": 0,
+   "missing_other_lang": 9,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-18",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 12,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 8,
+     "missing": 0,
+     "listed": 38
+    }
+   },
+   "outside_top": 20,
+   "floor": 8197483,
+   "over_floor": 20,
+   "missing": 0,
+   "missing_other_lang": 12,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-18",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 22500577,
+   "over_floor": 7,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 20,
+   "missing": 20,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 10
+    },
+    "buzzlytics": {
+     "in_top": 10,
+     "missing": 10
+    }
+   },
+   "examples": [
+    "7718858441019673886",
+    "7718052614205656334",
+    "7719186725997743382",
+    "7718066614389755157",
+    "7718052789556907272"
+   ],
+   "in_db": 0,
+   "in_view": 14,
+   "missing_in_view": 6,
+   "reread_at": "2026-12-18T14:46+09:00"
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 11,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 8,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 11650272,
+   "over_floor": 16,
+   "missing": 0,
+   "missing_other_lang": 10,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 22906676,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 9,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 11650272,
+   "over_floor": 19,
+   "missing": 0,
+   "missing_other_lang": 10,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 12,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 6,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 10053992,
+   "over_floor": 20,
+   "missing": 0,
+   "missing_other_lang": 13,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 18,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 2,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 0,
+     "missing": 0,
+     "listed": 39
+    }
+   },
+   "outside_top": 20,
+   "floor": 22580360,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-07",
+   "outside_top": 20,
+   "missing": 20,
+   "by_source": {
+    "vosscore": {
+     "in_top": 17,
+     "missing": 17
+    },
+    "buzzlytics": {
+     "in_top": 3,
+     "missing": 3
+    }
+   },
+   "examples": [
+    "7718858441019673886",
+    "7719186725997743382",
+    "7718453789123988766",
+    "7719325295668514055",
+    "7718597889546669333"
+   ],
+   "in_db": 0,
+   "in_view": 7,
+   "missing_in_view": 13,
+   "reread_at": "2026-12-18T14:46+09:00"
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 11190256,
+   "over_floor": 15,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 5,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 15,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 23572580,
+   "over_floor": 5,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "9OnOhoGfhMQ",
+    "9M5XRvU0jQ4"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 7,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 13,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10829189,
+   "over_floor": 19,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 11182941,
+   "over_floor": 15,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 6,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 0,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 14,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 23535037,
+   "over_floor": 5,
+   "missing": 0,
+   "missing_other_lang": 1,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "9OnOhoGfhMQ",
+    "9M5XRvU0jQ4"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "platform": "tiktok",
+   "country": "ALL",
+   "reread": true,
+   "our_list_date": "2026-12-21",
+   "outside_top": 10,
+   "missing": 10,
+   "by_source": {
+    "vosscore": {
+     "in_top": 3,
+     "missing": 3
+    },
+    "buzzlytics": {
+     "in_top": 7,
+     "missing": 7
+    }
+   },
+   "examples": [
+    "7718858441019673886",
+    "7719349158196317454",
+    "7718848390032936206",
+    "7719005145698143502",
+    "7719977536175787278"
+   ],
+   "in_db": 0,
+   "in_view": 8,
+   "missing_in_view": 2,
+   "reread_at": "2026-12-20T14:46+09:00"
+  },
+  {
+   "date": "2026-12-21",
+   "platform": "youtube",
+   "country": "BR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10926686,
+   "over_floor": 13,
+   "missing": 0,
+   "missing_other_lang": 6,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-21",
+   "platform": "youtube",
+   "country": "GB",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 6,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 14,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 30573551,
+   "over_floor": 6,
+   "missing": 0,
+   "missing_other_lang": 0,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "_ZUqEla8nko",
+    "xHuuJJHtJeA"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "platform": "youtube",
+   "country": "JP",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 8,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 12,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 10322580,
+   "over_floor": 14,
+   "missing": 0,
+   "missing_other_lang": 7,
+   "missing_search": 0,
+   "examples": [],
+   "examples_search": []
+  },
+  {
+   "date": "2026-12-21",
+   "platform": "youtube",
+   "country": "KR",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 10,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 10,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 13474867,
+   "over_floor": 9,
+   "missing": 0,
+   "missing_other_lang": 4,
+   "missing_search": 1,
+   "examples": [],
+   "examples_search": [
+    "0ZUW4Hy0ZSs"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "platform": "youtube",
+   "country": "US",
+   "reread": true,
+   "by_source": {
+    "vosscore": {
+     "in_top": 6,
+     "missing": 0
+    },
+    "buzzlytics": {
+     "in_top": 1,
+     "missing": 0
+    },
+    "chartslist": {
+     "in_top": 14,
+     "missing": 0,
+     "listed": 40
+    }
+   },
+   "outside_top": 20,
+   "floor": 30573551,
+   "over_floor": 5,
+   "missing": 0,
+   "missing_other_lang": 0,
+   "missing_search": 2,
+   "examples": [],
+   "examples_search": [
+    "_ZUqEla8nko",
+    "xHuuJJHtJeA"
+   ]
+  }
+ ]
+}

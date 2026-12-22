@@ -1,0 +1,114 @@
+{
+ "2026-12-07": {
+  "units": 705,
+  "calls": {
+   "videos": 205,
+   "search": 500
+  }
+ },
+ "2026-12-08": {
+  "units": 1000,
+  "calls": {
+   "videos": 500,
+   "search": 500
+  }
+ },
+ "2026-12-09": {
+  "units": 524,
+  "calls": {
+   "videos": 24,
+   "search": 500
+  }
+ },
+ "2026-12-10": {
+  "units": 528,
+  "calls": {
+   "videos": 28,
+   "search": 500
+  }
+ },
+ "2026-12-11": {
+  "units": 529,
+  "calls": {
+   "videos": 29,
+   "search": 500
+  }
+ },
+ "2026-12-12": {
+  "units": 531,
+  "calls": {
+   "videos": 31,
+   "search": 500
+  }
+ },
+ "2026-12-13": {
+  "units": 533,
+  "calls": {
+   "videos": 33,
+   "search": 500
+  }
+ },
+ "2026-12-14": {
+  "units": 533,
+  "calls": {
+   "videos": 33,
+   "search": 500
+  }
+ },
+ "2026-12-15": {
+  "units": 546,
+  "calls": {
+   "videos": 46,
+   "search": 500
+  },
+  "shorts_reread": true
+ },
+ "2026-12-16": {
+  "units": 547,
+  "calls": {
+   "videos": 47,
+   "search": 500
+  },
+  "shorts_reread": true
+ },
+ "2026-12-17": {
+  "units": 549,
+  "calls": {
+   "videos": 49,
+   "search": 500
+  },
+  "shorts_reread": true
+ },
+ "2026-12-18": {
+  "units": 550,
+  "calls": {
+   "videos": 50,
+   "search": 500
+  },
+  "shorts_reread": true
+ },
+ "2026-12-19": {
+  "units": 554,
+  "calls": {
+   "videos": 54,
+   "search": 500
+  },
+  "shorts_reread": true
+ },
+ "2026-12-20": {
+  "units": 552,
+  "calls": {
+   "videos": 52,
+   "search": 500
+  },
+  "shorts_reread": true
+ },
+ "2026-12-21": {
+  "units": 555,
+  "calls": {
+   "videos": 55,
+   "search": 500
+  },
+  "shorts_reread": true
+ }
+}

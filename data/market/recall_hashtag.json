@@ -1,0 +1,383 @@
+{
+ "version": 1,
+ "updated": "2026-12-22T09:59",
+ "kind": "hashtag",
+ "our_tags": 137,
+ "note": "바깥 영상 제목의 해시태그(일반 태그 뺌) 중 2개 이상 영상에 나온 것 · in_ours = 우리 키워드 랭킹(최근 수집 5개국 TikTok + IG)에 있음",
+ "tiktok": {
+  "tags": 108,
+  "top50_in_ours": 0,
+  "top50_total": 50,
+  "recall_pct": 0.0,
+  "missed_top": [
+   {
+    "tag": "edit",
+    "videos": 9,
+    "views": 64258200,
+    "in_ours": false
+   },
+   {
+    "tag": "lovestory",
+    "videos": 7,
+    "views": 2433100,
+    "in_ours": false
+   },
+   {
+    "tag": "movieclips",
+    "videos": 7,
+    "views": 1188900,
+    "in_ours": false
+   },
+   {
+    "tag": "growmyaccount",
+    "videos": 6,
+    "views": 24809700,
+    "in_ours": false
+   },
+   {
+    "tag": "1v1",
+    "videos": 6,
+    "views": 15881800,
+    "in_ours": false
+   },
+   {
+    "tag": "1millionaudition",
+    "videos": 6,
+    "views": 7806800,
+    "in_ours": false
+   },
+   {
+    "tag": "bestscene",
+    "videos": 6,
+    "views": 2154500,
+    "in_ours": false
+   },
+   {
+    "tag": "cinematicedits",
+    "videos": 6,
+    "views": 1003300,
+    "in_ours": false
+   },
+   {
+    "tag": "eşrefrüya",
+    "videos": 5,
+    "views": 4891500,
+    "in_ours": false
+   },
+   {
+    "tag": "çağatayulusoy",
+    "videos": 5,
+    "views": 4172800,
+    "in_ours": false
+   },
+   {
+    "tag": "eşreftek",
+    "videos": 5,
+    "views": 4172800,
+    "in_ours": false
+   },
+   {
+    "tag": "fight",
+    "videos": 4,
+    "views": 56734700,
+    "in_ours": false
+   },
+   {
+    "tag": "fruitstory",
+    "videos": 4,
+    "views": 26300000,
+    "in_ours": false
+   },
+   {
+    "tag": "school",
+    "videos": 4,
+    "views": 22200000,
+    "in_ours": false
+   },
+   {
+    "tag": "travel",
+    "videos": 4,
+    "views": 5151100,
+    "in_ours": false
+   },
+   {
+    "tag": "dance",
+    "videos": 4,
+    "views": 2837600,
+    "in_ours": false
+   },
+   {
+    "tag": "lovefamily",
+    "videos": 4,
+    "views": 1480300,
+    "in_ours": false
+   },
+   {
+    "tag": "srilankan_tik_tok",
+    "videos": 4,
+    "views": 783500,
+    "in_ours": false
+   },
+   {
+    "tag": "vexedits",
+    "videos": 4,
+    "views": 672000,
+    "in_ours": false
+   },
+   {
+    "tag": "movieedits",
+    "videos": 4,
+    "views": 672000,
+    "in_ours": false
+   },
+   {
+    "tag": "ishowspeed",
+    "videos": 3,
+    "views": 143100000,
+    "in_ours": false
+   },
+   {
+    "tag": "hairstyle",
+    "videos": 3,
+    "views": 70600000,
+    "in_ours": false
+   },
+   {
+    "tag": "fighting",
+    "videos": 3,
+    "views": 44400000,
+    "in_ours": false
+   },
+   {
+    "tag": "fights",
+    "videos": 3,
+    "views": 16000000,
+    "in_ours": false
+   },
+   {
+    "tag": "fake",
+    "videos": 3,
+    "views": 10554200,
+    "in_ours": false
+   },
+   {
+    "tag": "storytime",
+    "videos": 3,
+    "views": 9500000,
+    "in_ours": false
+   },
+   {
+    "tag": "news",
+    "videos": 3,
+    "views": 6204300,
+    "in_ours": false
+   },
+   {
+    "tag": "turkishseries",
+    "videos": 3,
+    "views": 4855600,
+    "in_ours": false
+   },
+   {
+    "tag": "fruitai",
+    "videos": 3,
+    "views": 3566700,
+    "in_ours": false
+   },
+   {
+    "tag": "ai",
+    "videos": 3,
+    "views": 3271800,
+    "in_ours": false
+   }
+  ]
+ },
+ "instagram": {
+  "tags": 126,
+  "top50_in_ours": 2,
+  "top50_total": 50,
+  "recall_pct": 4.0,
+  "missed_top": [
+   {
+    "tag": "オギーとコキブリたち",
+    "videos": 29,
+    "views": 132768027,
+    "in_ours": false
+   },
+   {
+    "tag": "オギー",
+    "videos": 21,
+    "views": 116487165,
+    "in_ours": false
+   },
+   {
+    "tag": "ogg",
+    "videos": 14,
+    "views": 95651401,
+    "in_ours": false
+   },
+   {
+    "tag": "オギーとゴキブリたち",
+    "videos": 13,
+    "views": 96412416,
+    "in_ours": false
+   },
+   {
+    "tag": "relatable",
+    "videos": 12,
+    "views": 259750532,
+    "in_ours": false
+   },
+   {
+    "tag": "gta6",
+    "videos": 10,
+    "views": 27273220,
+    "in_ours": false
+   },
+   {
+    "tag": "cat",
+    "videos": 9,
+    "views": 299900796,
+    "in_ours": false
+   },
+   {
+    "tag": "オギーとコギブリたち",
+    "videos": 9,
+    "views": 41892998,
+    "in_ours": false
+   },
+   {
+    "tag": "aivideo",
+    "videos": 8,
+    "views": 193424342,
+    "in_ours": false
+   },
+   {
+    "tag": "oggy",
+    "videos": 8,
+    "views": 31208384,
+    "in_ours": false
+   },
+   {
+    "tag": "higgsfield",
+    "videos": 7,
+    "views": 215339806,
+    "in_ours": false
+   },
+   {
+    "tag": "christmas",
+    "videos": 7,
+    "views": 133952560,
+    "in_ours": false
+   },
+   {
+    "tag": "humor",
+    "videos": 7,
+    "views": 71872513,
+    "in_ours": false
+   },
+   {
+    "tag": "dogsofinstagram",
+    "videos": 7,
+    "views": 52288187,
+    "in_ours": false
+   },
+   {
+    "tag": "animation",
+    "videos": 6,
+    "views": 354347668,
+    "in_ours": false
+   },
+   {
+    "tag": "anime",
+    "videos": 6,
+    "views": 73202516,
+    "in_ours": false
+   },
+   {
+    "tag": "keşfet",
+    "videos": 6,
+    "views": 20225895,
+    "in_ours": false
+   },
+   {
+    "tag": "streamer",
+    "videos": 6,
+    "views": 18481022,
+    "in_ours": false
+   },
+   {
+    "tag": "galatasaray",
+    "videos": 6,
+    "views": 7281864,
+    "in_ours": false
+   },
+   {
+    "tag": "travel",
+    "videos": 5,
+    "views": 244710048,
+    "in_ours": false
+   },
+   {
+    "tag": "catlover",
+    "videos": 5,
+    "views": 203461351,
+    "in_ours": false
+   },
+   {
+    "tag": "prank",
+    "videos": 5,
+    "views": 121283655,
+    "in_ours": false
+   },
+   {
+    "tag": "higgsfieldcreator",
+    "videos": 5,
+    "views": 67944109,
+    "in_ours": false
+   },
+   {
+    "tag": "kling45",
+    "videos": 5,
+    "views": 67944109,
+    "in_ours": false
+   },
+   {
+    "tag": "food",
+    "videos": 5,
+    "views": 37246780,
+    "in_ours": false
+   },
+   {
+    "tag": "lamput",
+    "videos": 5,
+    "views": 35080087,
+    "in_ours": false
+   },
+   {
+    "tag": "sprinkles",
+    "videos": 5,
+    "views": 27844213,
+    "in_ours": false
+   },
+   {
+    "tag": "funnydogs",
+    "videos": 5,
+    "views": 27739520,
+    "in_ours": false
+   },
+   {
+    "tag": "rek",
+    "videos": 4,
+    "views": 161755889,
+    "in_ours": false
+   },
+   {
+    "tag": "pov",
+    "videos": 4,
+    "views": 121337779,
+    "in_ours": false
+   }
+  ]
+ }
+}

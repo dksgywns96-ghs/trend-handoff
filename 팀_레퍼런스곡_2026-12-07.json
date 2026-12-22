@@ -1,0 +1,3254 @@
+{
+ "설명": "팀 계향쓰 영상에 실제로 쓴(맞는) 레퍼런스 곡. 음원 순위의 '분위기 꼬리표'와 '우리 팀 곡 순위 진입 알림'에 씀. 분위기는 재생목록·제목 규칙으로 나눈 초안(사람이 고쳐도 됨).",
+ "만든날": "2026-12-07",
+ "출처": "사용자 YouTube 재생목록 10개(읽기만) + 인스타 저장 '사운드' 컬렉션",
+ "moods": {
+  "creepy": {
+   "name": "공포·기괴(올디스 반전 포함)",
+   "desc": "옛 노래·자장가를 느리게·뒤틀어 쓰는 반전, 드림코어·리미널, slowed+reverb 공포 브금"
+  },
+  "phonk": {
+   "name": "펑크·폰크·비트",
+   "desc": "브라질 펑크(montagem)·폰크·저지클럽·타입비트 — 쇼츠 템포용"
+  },
+  "jpop": {
+   "name": "보컬로이드·J-pop·게임/애니 OST",
+   "desc": "하츠네 미쿠·테토, 시티팝, Snail's House, OMORI·게임 OST"
+  },
+  "indie": {
+   "name": "감성 인디·발라드",
+   "desc": "베드룸팝·인디·재즈 발라드(Laufey, Mitski, Rex Orange County, Love Me Not 등) — 감성·반전 스토리"
+  },
+  "meme": {
+   "name": "힙합·밈 사운드",
+   "desc": "Slickback, Shooting Stars, Big Guy 같은 밈·힙합"
+  }
+ },
+ "mood_counts": {
+  "creepy": 80,
+  "phonk": 39,
+  "jpop": 37,
+  "indie": 127,
+  "meme": 9
+ },
+ "songs": [
+  {
+   "videoId": "5-I1lT6Jbdo",
+   "title": "Yaelokre - Harpy Hare 𓆱 (Illustrated Song)",
+   "channel": "Yaelokre",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Yt5-aNnDvBE",
+   "title": "【初音ミク】　エンゼル92　【オリジナル】",
+   "channel": "MARETU",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Z_jbvUnQOqs",
+   "title": "[한글자막] 프로포즈 (propose) - 9Lana",
+   "channel": "쿠이누",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "z19D4CBMI5c",
+   "title": "forgive me (Slowed Down)",
+   "channel": "d2s1",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "8Bu3N-2tA_0",
+   "title": "Impacto",
+   "channel": "Enjambre",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "EfgAd6iHApE",
+   "title": "FKJ - Ylang Ylang",
+   "channel": "Fkj",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "jVOnPgW34TI",
+   "title": "Sweetly",
+   "channel": "lord Kael",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "2NnJA-c1Tro",
+   "title": "bo en - every day",
+   "channel": "bo en",
+   "playlists": [
+    "노래",
+    "저작권확인필요"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": true
+  },
+  {
+   "videoId": "EQrDJGW-x0s",
+   "title": "Anthony Lazaro - Coffee Cup (Lyric Video)",
+   "channel": "Anthony Lazaro",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "g6IJyPUwwPM",
+   "title": "【MV】ハート111/ゆーり【オリジナル】",
+   "channel": "ゆーり🍎🐥",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "kLxIyVfVAt8",
+   "title": "Laufey & the Iceland Symphony Orchestra - I Wish You Love (Live at The Symphony)",
+   "channel": "Laufey",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "jl-HoF5nPE8",
+   "title": "Love me do",
+   "channel": "Shibayan Records",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "j1DnOm0DdQU",
+   "title": "おつかれSUMMER",
+   "channel": "HALCALI",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "N8nGig78lNs",
+   "title": "Snail's House - Hot Milk",
+   "channel": "Ujico*/Snail's House",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "yT5EuB8PvcI",
+   "title": "MIA BOYKA - БЕГУ ПО ТРОПИНКЕ (Премьера клипа 2021)",
+   "channel": "MIA BOYKA",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "NfMegACVJQw",
+   "title": "Surf Curse - Freaks [Official Audio]",
+   "channel": "Surf Curse",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "R5cbxTPZNL0",
+   "title": "Enamorado tuyo",
+   "channel": "Cuarteto de Nos",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "YcO-MxPf_Vg",
+   "title": "도쿄 마나카 - 두머 feat. 카사네 테토",
+   "channel": "東京真中",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "NZc__Hhi4L8",
+   "title": "Rex Orange County - Television / So Far So Good (Official Audio)",
+   "channel": "Rex Orange County",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5e1zT7miep8",
+   "title": "rises the moon",
+   "channel": "liana flores",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "OQvaFtm4CWE",
+   "title": "Tonight You Belong to Me",
+   "channel": "Patience & Prudence - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "-2yAEUp9v6M",
+   "title": "liana flores - rises the moon (official music video)",
+   "channel": "liana flores",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Cc4EbR7toWA",
+   "title": "Run, Rabbit Run!",
+   "channel": "Flanagan And Allen - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "EOFA9kPQ_uU",
+   "title": "Tally Hall - Hidden in the Sand",
+   "channel": "tallyhall",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "A1MdThqGarI",
+   "title": "Connie Francis - Pretty Little Baby (Official Audio)",
+   "channel": "Connie Francis - Official",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "KbHaIbDKQMc",
+   "title": "Hey Lover",
+   "channel": "The Daughters Of Eve - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "VNUgsbKisp8",
+   "title": "The Chordettes - Mr  Sandman (Live 1958)",
+   "channel": "mangeldeth74",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "UXInk1PCsc8",
+   "title": "Cab Calloway 1933 Cartoon of St. James Infirmary Blues",
+   "channel": "John Corda",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "75P0QGi3RO0",
+   "title": "Dark is the Night - Soviet WW2 Song",
+   "channel": "Patriotic Archive II",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "XSl58-A-nEQ",
+   "title": "Molchat Doma - Судно (Борис Рижий)",
+   "channel": "GOTHWAVE",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zjedLeVGcfE",
+   "title": "Circus - Theme Song",
+   "channel": "SuperJessTheMess",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5muK-ewTa7U",
+   "title": "Bluerra-sai - Old Doll",
+   "channel": "EUPHXRIA",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "L8ARy8CruyU",
+   "title": "Old Doll - Soft Version",
+   "channel": "Meluna",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "wwia7N1kTv4",
+   "title": "Dido - Thank you (Slowed + Reverb)",
+   "channel": "Brown Rice",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "n3SJ_bQn5aw",
+   "title": "alone.",
+   "channel": "hyp$",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "1xL-GRBUNCw",
+   "title": "Nice Boys",
+   "channel": "TEMPOREX",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "DmLRQryHkVA",
+   "title": "Relaxed Scene",
+   "channel": "James Clarke - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "LkSq4UL2PQA",
+   "title": "d2s1 - 5469",
+   "channel": "d2s1",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "PTD1DjCJwiA",
+   "title": "7 weeks & 3 days (liminal)",
+   "channel": "emptiness - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "mcdO9UP0hp8",
+   "title": "Je te laisserai des mots",
+   "channel": "Patrick Watson",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "U9pI40LnmHM",
+   "title": "Army Dreamers (2018 Remaster)",
+   "channel": "KateBushMusic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Kf5pXDhx5Vc",
+   "title": "End of Beginning",
+   "channel": "Djo Music",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "4VX1P_X5ZvA",
+   "title": "Space Song",
+   "channel": "BeachHouseVideoZone",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zDKG9LhxjFQ",
+   "title": "Sailor Song",
+   "channel": "Gigi Perez",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "3vjkh-acmTE",
+   "title": "Mitski - Washing Machine Heart",
+   "channel": "Mitski",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7374CZQoS2Y",
+   "title": "No Surprises (Remastered)",
+   "channel": "Radiohead",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "PaPIIJCp8UM",
+   "title": "💊기분이 좋아져, 엘리오토 (ElyOtto) - Sugar Crash [가사/해석/lyrics]",
+   "channel": "생갈치",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "JUtdEjVJ0Us",
+   "title": "ElyOtto - SugarCrash! (Bemax Dance Remix)",
+   "channel": "RMSN Music",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "q5go1dovoeM",
+   "title": "Money",
+   "channel": "The Drums",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "ax294Sq5phc",
+   "title": "Libet's delay",
+   "channel": "The Caretaker",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "wJWksPWDKOc",
+   "title": "The Caretaker - Everywhere At The End Of Time - Stages 1-6 (Complete)",
+   "channel": "vvmtest",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "W2TE0DjdNqI",
+   "title": "Porter Robinson - Goodbye To A World (Audio)",
+   "channel": "Porter Robinson",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "3Sv2v7lxPiI",
+   "title": "Dreamcore/Weirdcore Songs (Part 2)",
+   "channel": "Tom's Lawyer",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "sJnsxAF6Zoo",
+   "title": "Dreamcore/Weirdcore Liminal Space Music [FULL SONGS]",
+   "channel": "Summer Hartlaub",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "vO7U8teFNzI",
+   "title": "Trap Royalty (Extended Version)",
+   "channel": "very cool tutorials - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "03YWncM1GR4",
+   "title": "Je Te Laisserai Des Mots (Extended)",
+   "channel": "tngusrk",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Echkurzkhto",
+   "title": "In The Stars (Sped Up)",
+   "channel": "Benson Boone",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "12rsVkwSsXU",
+   "title": "Washing Machine Heart",
+   "channel": "Mitski",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "wPOF5FgG3DU",
+   "title": "A1 - It's just a burning memory",
+   "channel": "The Caretaker",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "nSjIN34QTI4",
+   "title": "envy (slowed)",
+   "channel": "slxughter",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "tm9GpM3lV3s",
+   "title": "GLXXMSTRIDER - DON'T STOP - Slowed",
+   "channel": "EUPHXRIA",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zXLwYQ1r2LE",
+   "title": "Dolphin in town (街のドルフィン, Machi no dorufin) ㅡ Hamada kingo",
+   "channel": "Recording Recorder",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "UXiwRmlCZ7E",
+   "title": "Engelwood - Crystal Dolphin (Official Music Video)",
+   "channel": "Engelwood",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Hl1FBIIb03s",
+   "title": "tonight you belong to me ( slowed + reverb )",
+   "channel": "anvcins",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "c8YNTtlOtC8",
+   "title": "Camaraderie at arms length",
+   "channel": "The Caretaker",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "dazLLKJ9JkU",
+   "title": "Me And The Devil - Soap&Skin",
+   "channel": "ʟʏʀɪᴄᴀ ᴀꜱᴛʀᴀʟ",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "SqDjQPoJxiw",
+   "title": "As The World Caves In - Matt Maltese (Cover by Sarah Cothran)",
+   "channel": "Sarah Cothran",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "c12MvHsIB2o",
+   "title": "SPOOKY (PHONK)",
+   "channel": "The Vibe Guide",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "IO6fLj14zRA",
+   "title": "Resilience - Memory Reboot",
+   "channel": "GhostEdits",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "9w0_e9X4FDw",
+   "title": "over & over",
+   "channel": "cuptoast",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "XIt3pgvhmM0",
+   "title": "Nothing's New",
+   "channel": "Rio Romeo",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "_C9rRLDimfQ",
+   "title": "YKWIM?",
+   "channel": "Yot Club",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "iLJNSD3H5sg",
+   "title": "POSSIBLY IN MICHIGAN  (1983)",
+   "channel": "ceceliacondit",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "MX5DhzuwLfc",
+   "title": "Step On Me",
+   "channel": "The Cardigans Official",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "leZsqe2w5AY",
+   "title": "The Winner Is",
+   "channel": "DeVotchKa",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "xvegS6xDmKE",
+   "title": "Alien Blues",
+   "channel": "Vundabar",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5rHRd6Cl-tQ",
+   "title": "Istanbul (Not Constantinople)",
+   "channel": "ParticleMen",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "OqBuXQLR4Y8",
+   "title": "Rex Orange County - Best Friend (Official Audio)",
+   "channel": "Rex Orange County",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Z9e7K6Hx_rY",
+   "title": "Rex Orange County - Sunflower",
+   "channel": "Illegal Civ",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "qQzdAsjWGPg",
+   "title": "My Way (2008 Remastered)",
+   "channel": "Frank Sinatra",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "dF6-DLQ8xLo",
+   "title": "Velvet Ring",
+   "channel": "Big Thief",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "49FB9hhoO6c",
+   "title": "Where Is My Mind?",
+   "channel": "PixiesOfficial",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "B6GdsRIbTSk",
+   "title": "What's Up?",
+   "channel": "4 Non Blondes",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "DJCB1ZlseJ8",
+   "title": "Show Me How",
+   "channel": "Men I Trust",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bLm8g1gdcPc",
+   "title": "House of Memories",
+   "channel": "Panic! At The Disco",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "de0kFiLuW0o",
+   "title": "Fine",
+   "channel": "Lemon Demon again. - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "g7A9DWiAwbE",
+   "title": "Suki Suki Daisuki (2016 Remaster)",
+   "channel": "Togawa Jun - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "SFYGWTHc_hQ",
+   "title": "Tiny Tim - Tiptoe (Slowed - creepy)",
+   "channel": "Fallen",
+   "playlists": [
+    "노래",
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "YBRCvVpknvg",
+   "title": "Santo & Johnny - Sleep walk [Original instrumental]",
+   "channel": "Official Music Home",
+   "playlists": [
+    "노래",
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "RAut3N1uZuI",
+   "title": "Black Sheep (Brie Larson Vocal Version)",
+   "channel": "metricmusic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "G_plBSPBpBE",
+   "title": "Go Tell Aunt Rhody (Creepy lullaby)",
+   "channel": "Kaotic Neutral",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "dmcNbsLCpBQ",
+   "title": "Wouldn't It Be Nice (Remastered 1999)",
+   "channel": "The Beach Boys",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "x7_jYYISAbM",
+   "title": "Cults - Always Forever",
+   "channel": "kaonashi",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zFYEYRcjK2g",
+   "title": "Creep",
+   "channel": "Radiohead",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Q6FarZpy67M",
+   "title": "Dark Red",
+   "channel": "Steve Lacy",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "iP0tHmoc1rs",
+   "title": "It's Been a Long, Long Time",
+   "channel": "Kitty Kallen - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "L9l8zCOwEII",
+   "title": "Clairo - Sofia",
+   "channel": "Claire Cottrill",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "PvM79DJ2PmM",
+   "title": "The Less I Know The Better",
+   "channel": "Tame Impala",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "3oeQleJ77fU",
+   "title": "Christmas Kids",
+   "channel": "Owen Evans",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "ZIp25KC1BgY",
+   "title": "Libets Delay - The Caretaker (Slowed + Reverb)",
+   "channel": "eric cartman",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "wORxUmEEOfA",
+   "title": "Eyes Blue Like The Atlantic (feat. Subvrbs)",
+   "channel": "Sista Prod - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "y1cBhJLNNXU",
+   "title": "beabadoobee - Glue Song (Official Music Video)",
+   "channel": "beabadoobee",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "HwtEBQiuX-c",
+   "title": "beabadoobee - the perfect pair (Official Audio)",
+   "channel": "beabadoobee",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "UrVYSl0_-MY",
+   "title": "Nope your too late i already died (Slowed) - Wifiskeleton",
+   "channel": "Dustin",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "3tTHn2tHhcI",
+   "title": "Fishmen",
+   "channel": "haakor",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "DF3XjEhJ40Y",
+   "title": "Indila - Love Story (Official Music Video)",
+   "channel": "Indila",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "djV11Xbc914",
+   "title": "a-ha - Take On Me (Official Video) [4K]",
+   "channel": "a-ha",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "9I3UTG1dSTc",
+   "title": "Minnie Riperton - Lovin' You (Official Video)",
+   "channel": "Minnie Riperton",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "ZVgHPSyEIqk",
+   "title": "Let Down (Remastered)",
+   "channel": "Radiohead",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "qU9mHegkTc4",
+   "title": "505",
+   "channel": "Official Arctic Monkeys",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "XgNc8iELq0c",
+   "title": "Coyote Theory - This Side of Paradise (Animated Music Video)",
+   "channel": "Coyote Theory",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "-fN-Xjpd-qE",
+   "title": "Midnight, the Stars and You",
+   "channel": "Ivan Gordiyenko",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "p3e_HwISnqs",
+   "title": "スマイリーを探して",
+   "channel": "Serani Poji Official Channel",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "oeLf0DX70Q0",
+   "title": "Sorry, I Like You",
+   "channel": "burbank",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "RCltAg_iK0E",
+   "title": "【AKASAKI】Bunny Girl（Lyric Video）",
+   "channel": "AKASAKI",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "qBoQzo98EpQ",
+   "title": "Heart To Heart",
+   "channel": "Mac DeMarco",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "HJstyRBLqBQ",
+   "title": "I Thought I Saw Your Face Today",
+   "channel": "SheandHimOfficial",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false,
+   "also_in_instagram": true
+  },
+  {
+   "videoId": "UcR48z8H9Yg",
+   "title": "EKKSTACY - i walk this earth all by myself [Official Lyric Video]",
+   "channel": "EKKSTACY",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "c-8abSPAPOU",
+   "title": "back to friends",
+   "channel": "sombr",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "3hgabcFcp4A",
+   "title": "Feel It (From “Invincible”)",
+   "channel": "d4vd",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "weZKm1kTrpc",
+   "title": "발디의 기초 음악- 행동의 기본[Blue] - The Living Tombstone feat. OR3O-",
+   "channel": "The Living Tombstone",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7IqyFgljRDk",
+   "title": "로쿠데나시 - 그저 목소리 하나(ただ声一つ) [가사]",
+   "channel": "한본어 하는 고양이",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5GUaMOpfmr8",
+   "title": "ロクデナシ「ただ声一つ」/ Rokudenashi - One Voice【Official Music Video】",
+   "channel": "ロクデナシ",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "9EDZixuODrw",
+   "title": "짜릿한 찰리 비트 Light Switch - Charlie Puth (xooos cover)",
+   "channel": "xooos 수스",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "V2vbslSs6zk",
+   "title": "(한글 번역) OMORI Ost: bo en - my time",
+   "channel": "희죤",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7tY357GgxlU",
+   "title": "The Mood That I'm In",
+   "channel": "Lionel Hampton And His Orchestra - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "msayvBZVTJE",
+   "title": "Bad Parenting Title Song—Old Yazoo  // Best Part // Slowed",
+   "channel": "Manti3",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bZf9GpqA3J4",
+   "title": "ORDINARY LIFE FUNK",
+   "channel": "SUNJI - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "L1sg503KRfg",
+   "title": "Lazy Confessions",
+   "channel": "The Moldy Peaches - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7avJyVkxVA0",
+   "title": "Love Me Not",
+   "channel": "Ravyn Lenae",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false,
+   "also_in_instagram": true
+  },
+  {
+   "videoId": "hSdcy2_vtaQ",
+   "title": "우리 다시 (Us, again) / SG (서경) Official Lyric Video",
+   "channel": "SG Official",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "6pV-Qm0o6Rg",
+   "title": "from the start (meowfey)",
+   "channel": "j1gggs",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "obLSGG-oEyw",
+   "title": "Laufey - Lover Girl (Official Music Video)",
+   "channel": "Laufey",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "ghG_JJlnnBU",
+   "title": "HALCALI - 수고했어 SUMMER [MV+가사해석/발음]",
+   "channel": "유레 揺れ",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "m0NZ-aH0G1g",
+   "title": "Gigi Perez - Sailor Song [Official Audio]",
+   "channel": "Gigi Perez",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "mYU9dTyDUnY",
+   "title": "caffeine rush",
+   "channel": "boksed",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "UCHLxIN0_ag",
+   "title": "Comfort Chain",
+   "channel": "Instupendo",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "a24EUd0zeqI",
+   "title": "Shut up My Moms Calling",
+   "channel": "Hotel Ugly",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "75-IxT01YNM",
+   "title": "Everybody Home",
+   "channel": "Release - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "O-MQC_G9jTU",
+   "title": "Shooting Stars",
+   "channel": "Bag Raiders",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "h2zAu4S1-jg",
+   "title": "Mama's Boy",
+   "channel": "Dominic Fike",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "myh5xtfUG-I",
+   "title": "dhruv – double take (Lyrics)",
+   "channel": "Dan Music",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "nUuhx0q6krU",
+   "title": "once in a moon",
+   "channel": "Sarah Kang Music",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "YbWWQPbeBDk",
+   "title": "Dream A Little Dream Of Me",
+   "channel": "Release - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "icBDYkfxpMs",
+   "title": "rusino - 루프 더 룸 feat. 하츠네 미쿠 / Looping the Rooms ft. Hatsune Miku",
+   "channel": "ルシノ / rusino",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "mPflOPxAN5o",
+   "title": "The Real Tuesday Weld - Me and Mr. Wolf [가사/해석]",
+   "channel": "체리맛소다",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "knXyUxVzwxc",
+   "title": "They Might Be Giants - Kiss Me, Son of God [가사/해석]",
+   "channel": "체리맛소다",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "_pPYyEJtGGc",
+   "title": "DPR IAN - Ballroom Extravaganza [가사/해석]",
+   "channel": "새우토끼",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "TmIwm5RElRs",
+   "title": "I Don't Want to Set the World on Fire",
+   "channel": "The Ink Spots - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7P5qFJqcpmo",
+   "title": "Impacto 한글 가사,발음",
+   "channel": "내듣번",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "rOWDEfnWx5s",
+   "title": "in the pool",
+   "channel": "kensuke ushio - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Yw6u6YkTgQ4",
+   "title": "hello world",
+   "channel": "Louie Zong",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7dEYW6eKFDQ",
+   "title": "Waltz of Destiny",
+   "channel": "Farrah C. Barry",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "T4z5QGdsN80",
+   "title": "Wadanohara and the Great Blue Sea Orchestrated - Waltz of Destiny",
+   "channel": "Asterbel",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "toLrnNkxqow",
+   "title": "Liquid Smooth (Lumatone Version)",
+   "channel": "Deister Orchestra - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "yLUsISIMgDQ",
+   "title": "Miraidempa - Unslept",
+   "channel": "Miraidempa 未来電波基地",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "2PCOSMF6Umc",
+   "title": "I Hear A Symphony x Pluto Projector",
+   "channel": "Elliot",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "mXuZyC3h5KE",
+   "title": "IT'S PLAY TIME FUNK",
+   "channel": "MXZI",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "gHmpqjdngwc",
+   "title": "Poppy Playtime Intro (slowed + reverb)",
+   "channel": "Althea",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "atY7ymXAcRQ",
+   "title": "Sunshine, Lollipops And Rainbows",
+   "channel": "Lesley Gore",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bbPPZXEIUm0",
+   "title": "The Villain I Appear to Be",
+   "channel": "Connor Spiotto - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "odaoC959Xj4",
+   "title": "C2 - Misplaced in time",
+   "channel": "The Caretaker",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "xyC5otywS9U",
+   "title": "signal/noise",
+   "channel": "Louie Zong",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "swqbfMh467A",
+   "title": "Romeo and Cinderella ロミオとシンデレラ -Hatsune Miku 初音ミク DIVA",
+   "channel": "googoo888",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "CY-wNacX-PM",
+   "title": "Feeling Good",
+   "channel": "Michael Bublé",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "mnxupEXxrTI",
+   "title": "Ilene Woods - So This Is Love (Cinderella's Song)",
+   "channel": "Isobel152",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "kvazBqAlx58",
+   "title": "Put Your Head On My Shoulder",
+   "channel": "Paul Anka",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "o0WWaA3oFa4",
+   "title": "A Man Without Love",
+   "channel": "Engelbert Humperdinck",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "nb7g6T6s3n0",
+   "title": "(한글 번역) Scissor Sisters - I Can't Decide",
+   "channel": "희죤",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5LRwdj1Rh9g",
+   "title": "taeko onuki - 4:00 A.M. [가사 해석]",
+   "channel": "리아 PLAYLIST",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "wd5-Y4lrhks",
+   "title": "juju - Wasted Summers (Official Music Video)",
+   "channel": "Juju",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "SmcPp1tNm-4",
+   "title": "Mr. Sandman",
+   "channel": "The Chordettes",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "NnlHKjn8AWs",
+   "title": "Melanie Martinez // I Scream [가사/해석]",
+   "channel": "소프트탄산절미",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "4JgbqfBDYeE",
+   "title": "Pop Muzik",
+   "channel": "M / Robin Scott - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "dAcOb9zOyAc",
+   "title": "FANTASTIC PHANTASM",
+   "channel": "PengoSolvent",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "6VPkyflYbb8",
+   "title": "ORANGE IS LOVE-Orange Lounge [한국어 가사]",
+   "channel": "Ennn",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "yD2FSwTy2lw",
+   "title": "No one's around to help.",
+   "channel": "JerryTerry",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "pxNwrSkOwCM",
+   "title": "Shadow of Destiny/Memories Main Theme (Extended)",
+   "channel": "KZ64",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "_BWPNPtsZm8",
+   "title": "Eternal Youth",
+   "channel": "RŮDE - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "urxeNbBc1nk",
+   "title": "credits song for my death",
+   "channel": "vivivivivi",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "WS0ZqIWSy84",
+   "title": "Glass Animals - Take A Slice (Fan Lyric Video)",
+   "channel": "Glass Animals",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "YzgoK6VwlUM",
+   "title": "Sushi Soucy - I Deserve to Bleed [가사/해석]",
+   "channel": "체리맛소다",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "89UEYbkHKvg",
+   "title": "TEMPOREX - Care [Full Album]",
+   "channel": "Proved Records",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "MgY01n03QLU",
+   "title": "Tokyo Drift - Six Days (4K)",
+   "channel": "Samdroid",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "6pMf91N1tNU",
+   "title": "Go Away",
+   "channel": "weezer",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "rznMFf1Ljz8",
+   "title": "'Amazing Grace' first/earliest/oldest/original recording - 1922",
+   "channel": "Eel Music",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "irqe8rlRAak",
+   "title": "More Than Friends",
+   "channel": "Aidan Bissett",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "TlMgAsAmQKE",
+   "title": "Always Forever",
+   "channel": "Cults",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "F4HCl4kFYFQ",
+   "title": "japan",
+   "channel": "Yot Club",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "o3iQv1HLnMk",
+   "title": "Daisy",
+   "channel": "Delorians",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zXbqad3UPCk",
+   "title": "Summer Is for Falling in Love",
+   "channel": "Sarah Kang Music",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "-RFdnFV6MAI",
+   "title": "Radiohead - Let Down + Choir (Complete) NEW VERSION",
+   "channel": "Danny Kuroki",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "atvXFUzaOK0",
+   "title": "Let Down (Orchestral Version)",
+   "channel": "Alessandro Veloz - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "nb8CnIo_-_A",
+   "title": "Dominic Fike \"Babydoll\" (Official Audio)",
+   "channel": "Dominic Fike",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false,
+   "also_in_instagram": true
+  },
+  {
+   "videoId": "EM1t8H_PE78",
+   "title": "Scott Street",
+   "channel": "Phoebe Bridgers",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "UsjsYMo3O1Q",
+   "title": "Tokyo Manaka - Brain Rot feat. Kasane Teto",
+   "channel": "東京真中",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "C-eD9UBrCsw",
+   "title": "Waltz for the Dead Clown",
+   "channel": "작곡하는 경영학도 Hakdo",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bEjfvakuDBM",
+   "title": "Milky - Just The Way You Are",
+   "channel": "DanceHype",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "6ckgyjVkx7c",
+   "title": "A Smile and A Ribbon",
+   "channel": "Stefan Florescu",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "wfUKEQkMM38",
+   "title": "A Smile And A Ribbon",
+   "channel": "Patience & Prudence - Topic",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "3nlSDxvt6JU",
+   "title": "Snail's House - Pixel Galaxy (Official MV)",
+   "channel": "Ujico*/Snail's House",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "6ClTSzOQrkY",
+   "title": "Oh Klahoma",
+   "channel": "JackStauber",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "TSpiwK5fig0",
+   "title": "All My Loving (Remastered 2009)",
+   "channel": "The Beatles",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "XqoanTj5pNY",
+   "title": "Someone Like You",
+   "channel": "Adele",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": false
+  },
+  {
+   "videoId": "NTo6uPWJWFY",
+   "title": "Bakugo x I'm Still Standing AMV",
+   "channel": "Jolly Jovanni",
+   "playlists": [
+    "노래"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "lte7Y25OSmc",
+   "title": "frog",
+   "channel": "Joyful",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "JPHQbnGBick",
+   "title": "さよならクロステック",
+   "channel": "Miraidempa 未来電波基地",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "1N3MtH6cM4c",
+   "title": "lunar, Pt. 2",
+   "channel": "Zachz Winner",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zWR8gLF8NO0",
+   "title": "Skill Issue",
+   "channel": "brianjcb",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "fgbDJ_i6gDQ",
+   "title": "joyful, frozy, zachz winner - boogie",
+   "channel": "Joyful",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "-iM7KCEt5zs",
+   "title": "doodle",
+   "channel": "Zachz Winner",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "g2je67lQcFU",
+   "title": "*free* 2hollis + slayr type beat *ios*",
+   "channel": "+fiftyzeros",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7tgyMYQ4rEw",
+   "title": "Replay",
+   "channel": "Zachz Winner",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "9h3TYzR6BNA",
+   "title": "Willix - vcr_memories",
+   "channel": "EUPHXRIA",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "GaHDfAOOMug",
+   "title": "Fairy Spring The Legend of Zelda The Wind Waker HD Music Extended HD",
+   "channel": "FelixBrawl",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Rg6JmvGhufw",
+   "title": "Van Gogh's Delirium (composed by Hakdo)",
+   "channel": "작곡하는 경영학도 Hakdo",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "l-p_rE3Gsag",
+   "title": "Drowning Love // Kou wo OiKakete - Chasing Kou (Piano Cover)",
+   "channel": "emptiness - Topic",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bmAlQnkodtw",
+   "title": "Verity’s Theme",
+   "channel": "Verity™",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "-83fztV7Ix0",
+   "title": "Botsu 8 (The Last Dance Song)",
+   "channel": "Torial",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "8b-WwN4H7lE",
+   "title": "Instupendo - Comfort Chain",
+   "channel": "Instupendo",
+   "playlists": [
+    "비트만 있는 노래"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "6RU9rYFt_no",
+   "title": "MONTAGEM ALQUIMIA - h6itam 한국어 가사 해석",
+   "channel": "IKXE",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "vjkcYbr_5OU",
+   "title": "SEM NADA - Ogryzek, F!xmexed, LeoTHM 한국어 가사 해석",
+   "channel": "IKXE",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "OthCHldRWbA",
+   "title": "MONTAGEM KOE",
+   "channel": "Phonky Town",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "pEBFYO9LlKE",
+   "title": "Hadal Ahbek (sped up)",
+   "channel": "Skayfalls",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "S6_pO9xj4iM",
+   "title": "The Larping Tombstone - Looping the Rooms (Larping the Rooms) (Remix)",
+   "channel": "The Larping Tombstone",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "LXojn0iAIVs",
+   "title": "DARK AGE FUNK - DJ AURAXÉ (Slowed & Reverb)",
+   "channel": "SOME MUSIC",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "2H6dTia806c",
+   "title": "prodkaz - I like to pump it",
+   "channel": "TheGoodVibe",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bVnCknNwAsk",
+   "title": "BAD ENDING FUNK",
+   "channel": "Shimuda",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5ZvqsmVRWUw",
+   "title": "Buff Baby (Jersey Club)",
+   "channel": "Fazobeats",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "61wLeH2Ui1U",
+   "title": "super ☆ business ☆ dancing ☆ night",
+   "channel": "robpilled",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "QQ80jnUTQEE",
+   "title": "HEAVENLY JUMPSTYLE - TWXNY (Slowed+Reverb)",
+   "channel": "harmanım",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "mD44Mc5qn5s",
+   "title": "Yoeko Kurahashi - Sinking Town (slowed + reverb) x Emperor Mark",
+   "channel": "CapEditz219",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Wso2uMThGiY",
+   "title": "LUA NA PRAÇA SLOWED 1HOUR REMIX",
+   "channel": "ROGAMER",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "CqMqKMZfc0g",
+   "title": "SHOCK THE WORLD FUNK (SLOWED) - SPIDER MAN",
+   "channel": "AFTER NAFIZ",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "ynImqcy1hmA",
+   "title": "BAD PARENTING FUNK V2",
+   "channel": "Sayfalse",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "lyRashpLnXI",
+   "title": "Slash Inferno",
+   "channel": "Teminite",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "i7vJaGG6ELU",
+   "title": "S0N6F0RMYD34TH",
+   "channel": "STAKILLAZ",
+   "playlists": [
+    "펑크"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "lSreY_7i6No",
+   "title": "ふたつの木馬 (feat. Hatsune Miku)",
+   "channel": "Kikuo",
+   "playlists": [
+    "보컬로이드"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "tupuZFm3jo8",
+   "title": "Cry For Me WA WA WA",
+   "channel": "Ironmouse - Topic",
+   "playlists": [
+    "보컬로이드"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "KlTNKOnfXFk",
+   "title": "Static ft. Hatsune Miku",
+   "channel": "FLAVOR FOLEY",
+   "playlists": [
+    "보컬로이드"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "NT4eF9YsYnM",
+   "title": "PASSO BEM SOLTO (Slowed)",
+   "channel": "ATLXS",
+   "playlists": [
+    "쇼츠용 브금"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "PjoP5wQH9dA",
+   "title": "Funk de Beleza",
+   "channel": "Nateki",
+   "playlists": [
+    "쇼츠용 브금"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "w1cUk-jt8go",
+   "title": "Chess (Type Beat)",
+   "channel": "Joyful",
+   "playlists": [
+    "쇼츠용 브금"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "iDGnN8cW0k4",
+   "title": "How parents deal with bully #RobloxAnimation #shorts",
+   "channel": "Hawks RBX",
+   "playlists": [
+    "쇼츠용 브금"
+   ],
+   "source": "youtube",
+   "mood": "phonk",
+   "copyright_check": false
+  },
+  {
+   "videoId": "o0-DCn9Vao0",
+   "title": "ミカヅキBIGWAVE - Emotional Prism 感情的なプリズム",
+   "channel": "Glassey",
+   "playlists": [
+    "jpop"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "v4kWR_REDEU",
+   "title": "分かっちゃいないね / monet feat.花隈千冬",
+   "channel": "monet",
+   "playlists": [
+    "jpop"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": false
+  },
+  {
+   "videoId": "kN9nK-wgzy8",
+   "title": "[free] Kanye west x YEEZUS type beat I CAN'T QUIT YOU BABY (Prod. MNT)",
+   "channel": "MNT",
+   "playlists": [
+    "힙합"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "i46YN5f8bGc",
+   "title": "Get Get Down",
+   "channel": "DJ Shawny",
+   "playlists": [
+    "힙합"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "7yaU0qXlgbo",
+   "title": "Ice Spice - Big Guy (from The SpongeBob Movie)",
+   "channel": "Ice Spice",
+   "playlists": [
+    "힙합"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "_rQiTC7woSg",
+   "title": "GameboyJones - HIT THE JACKPOT! [Official Music Video]",
+   "channel": "GameboyJones",
+   "playlists": [
+    "힙합"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "dEWxe3oeWWY",
+   "title": "KANYE WEST x SAMPLE TYPE BEAT - THINK I'M CRAZY",
+   "channel": "Morgan",
+   "playlists": [
+    "힙합"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "VB8lIwhOsP4",
+   "title": "LAKIM - A Pimp Named Slickback",
+   "channel": "lakimisalive",
+   "playlists": [
+    "힙합"
+   ],
+   "source": "youtube",
+   "mood": "meme",
+   "copyright_check": false
+  },
+  {
+   "videoId": "K3m3_7RoGZk",
+   "title": "Savlonic - Epoch (The Living Tombstone's Remix) - Music Video",
+   "channel": "The Living Tombstone",
+   "playlists": [
+    "저작권확인필요"
+   ],
+   "source": "youtube",
+   "mood": "jpop",
+   "copyright_check": true
+  },
+  {
+   "videoId": "r7vxapkY2yg",
+   "title": "3008's friday theme except it's crunchy",
+   "channel": "uglyburger0",
+   "playlists": [
+    "저작권확인필요"
+   ],
+   "source": "youtube",
+   "mood": "indie",
+   "copyright_check": true
+  },
+  {
+   "videoId": "FM4lDtsV-9Q",
+   "title": "Henry Burr and the Peerless Quartet - Let Me Call You Sweetheart (1911)",
+   "channel": "CatsPjamas1",
+   "playlists": [
+    "저작권확인필요"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": true
+  },
+  {
+   "videoId": "cBEAvp4KFOE",
+   "title": "Saori Sato - New trauma (FULL SONG)",
+   "channel": "V01D",
+   "playlists": [
+    "horror_song"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "XPLNXEVjDH0",
+   "title": "No, I'm not a Human Night Theme (slowed)",
+   "channel": "gate",
+   "playlists": [
+    "horror_song"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zstmOk7jUaw",
+   "title": "please, stay with me",
+   "channel": "cold.",
+   "playlists": [
+    "horror_song"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "uerNtYhgzSw",
+   "title": "daisy bell",
+   "channel": "Nebbed",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Jpb3r8HEir4",
+   "title": "Cigarette Duet",
+   "channel": "Princess Chelsea",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "FtH8mApAkus",
+   "title": "run rabbit run [slowed]",
+   "channel": "1-800-DEAD",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "gdMJSRiGMfY",
+   "title": "Never - Mag.lo (feat.O_super) (slowed)",
+   "channel": "noori",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "94Q10yjOgNs",
+   "title": "House of Memories (slowed + reverb)",
+   "channel": "Serenity",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "yYDmaexVHic",
+   "title": "Gorillaz - Rhinestone Eyes [Storyboard Film]",
+   "channel": "Gorillaz",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "Ziv_kJTs-Fc",
+   "title": "santo & johnny - sleep walk (slowed)",
+   "channel": "eternal!",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "5lUGQRwpufI",
+   "title": "Santo & Johnny - Sleep Walk (playing in an empty shopping centre)",
+   "channel": "Songs in Places",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "-sJCkoegLac",
+   "title": "Hisohkah - School rooftop (Slowed + Reverb) [Intro Loop]",
+   "channel": "JV4E",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "tIY4YBSxX3w",
+   "title": "Hishokah - School Rooftop (Slowed Down Version)",
+   "channel": "EUPHXRIA",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "YHlcmmkiwbU",
+   "title": "Instupendo - Six Forty Seven",
+   "channel": "Instupendo",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "_2v3atA4jgA",
+   "title": "Porter Robinson - Goodbye To A World (cut) (Doomer Wave)",
+   "channel": "JustMyFavStrangeMusic",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "ZdsVivDoMOo",
+   "title": "Agony by Yung Lean instrumental remix",
+   "channel": "fairy_skullz",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "oRGDhgITetc",
+   "title": "Mild High Club - Homage",
+   "channel": "Proved Records",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "xADSDapqn9o",
+   "title": "The Caretaker - It's just a burning memory (2016)",
+   "channel": "Psychedelic Angel",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "froj2mh2WPM",
+   "title": "Choking on Flowers",
+   "channel": "Release - Topic",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "zbL_I65VAcE",
+   "title": "homage—mild high club (slowed)",
+   "channel": "campbellsoup",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "oL0Aq6YJbVA",
+   "title": "Willis - I Think I Like When It Rains",
+   "channel": "Enjoyer Of Music",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "OtLcqr3RQJY",
+   "title": "snowfall",
+   "channel": "Øneheart",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "McLSPU0ciyU",
+   "title": "Hmm hmmm [tiktok scary music audio]",
+   "channel": "Under Drako",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "DHITmcKUGik",
+   "title": "n u a g e s - closer",
+   "channel": "Eeuphonious",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "1kZCVdU1N6o",
+   "title": "Ark Patrol - Let Go (feat. Veronika Redd)",
+   "channel": "MrSuicideSheep",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "L514qPMgMSU",
+   "title": "Ark Patrol - Let Go | instrumental",
+   "channel": "keyzt",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "540vo869VOo",
+   "title": "let go - Ark patrol slowed down instrumental Tik-Tok version",
+   "channel": "CHILL TRACKS",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "lFXOPWj_Lq0",
+   "title": "seekae - test & recognize [flume re-work] slowed",
+   "channel": "lennon",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "PMpjKzY_72A",
+   "title": "MGMT- Little Dark Age(SLOWED + REVERB)",
+   "channel": "cloud punk",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "u74Od7F2Un8",
+   "title": "Korban Baxter - Out of Her Head (Lyrics)",
+   "channel": "Lac Peanuts",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "xx2aeBgTSnc",
+   "title": "Out Of Her Head (Outerlude)- Korban Baxter",
+   "channel": "Holy Molly",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "paJw3kPQwCU",
+   "title": "Possibly in Michigan Cannibal Animal (Full Song)",
+   "channel": "Alex the Kaiju Fan",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "LlN8MPS7KQs",
+   "title": "øneheart x reidenshi - snowfall",
+   "channel": "dreamscape",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "DP3rDP02lE0",
+   "title": "scizzie - aquatic ambience",
+   "channel": "scizzie",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "bl_SEv-P42M",
+   "title": "Daisy Bell – Creepy Version",
+   "channel": "jack",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": "4v-RZnR5LSE",
+   "title": "Flanagan and Allen - Run Rabbit Run (Slow And Creepy Version)",
+   "channel": "Fallen",
+   "playlists": [
+    "Creepy songs of TikTok"
+   ],
+   "source": "youtube",
+   "mood": "creepy",
+   "copyright_check": false
+  },
+  {
+   "videoId": null,
+   "title": "her",
+   "channel": "JVKE",
+   "playlists": [
+    "인스타 저장 '사운드'"
+   ],
+   "source": "instagram",
+   "mood": "indie",
+   "copyright_check": false
+  }
+ ]
+}

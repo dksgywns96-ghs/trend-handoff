@@ -1,0 +1,325 @@
+{
+ "version": 1,
+ "updated": "2026-12-22T00:22",
+ "kind": "music",
+ "top_n": 10,
+ "our_songs": 121,
+ "rows": 541,
+ "in_ours": 127,
+ "recall_pct": 23.5,
+ "by_chart": {
+  "ytcharts:shorts_songs": {
+   "total": 49,
+   "in_ours": 12,
+   "recall_pct": 24.5
+  },
+  "ytcharts:songs": {
+   "total": 48,
+   "in_ours": 12,
+   "recall_pct": 25.0
+  },
+  "ytcharts:top_videos": {
+   "total": 94,
+   "in_ours": 20,
+   "recall_pct": 21.3
+  },
+  "ytcharts:trending": {
+   "total": 49,
+   "in_ours": 20,
+   "recall_pct": 40.8
+  },
+  "yt_music_videos:music_videos": {
+   "total": 49,
+   "in_ours": 19,
+   "recall_pct": 38.8
+  },
+  "apple_most_played:most_played": {
+   "total": 57,
+   "in_ours": 10,
+   "recall_pct": 17.5
+  },
+  "spotify_kworb:spotify_daily": {
+   "total": 57,
+   "in_ours": 10,
+   "recall_pct": 17.5
+  },
+  "spotify_kworb:spotify_weekly": {
+   "total": 57,
+   "in_ours": 6,
+   "recall_pct": 10.5
+  },
+  "tokchart:tokchart": {
+   "total": 40,
+   "in_ours": 14,
+   "recall_pct": 35.0
+  },
+  "soundcharts:soundcharts": {
+   "total": 10,
+   "in_ours": 1,
+   "recall_pct": 10.0
+  },
+  "ig_metricool:ig_reels": {
+   "total": 10,
+   "in_ours": 3,
+   "recall_pct": 30.0
+  },
+  "ig_creatordb:ig_reels": {
+   "total": 10,
+   "in_ours": 0,
+   "recall_pct": 0.0
+  },
+  "ig_socialpilot:ig_reels": {
+   "total": 10,
+   "in_ours": 0,
+   "recall_pct": 0.0
+  },
+  "ig_later:ig_reels": {
+   "total": 1,
+   "in_ours": 0,
+   "recall_pct": 0.0
+  }
+ },
+ "missed_top": [
+  {
+   "title": "Rockin' Around The Christmas Tree",
+   "artist": "Brenda Lee",
+   "charts": 13,
+   "best_rank": 1
+  },
+  {
+   "title": "체포하겠어",
+   "artist": "아일릿 (ILLIT)",
+   "charts": 13,
+   "best_rank": 2
+  },
+  {
+   "title": "Underneath the Tree",
+   "artist": "Kelly Clarkson(켈리 클락슨)",
+   "charts": 9,
+   "best_rank": 3
+  },
+  {
+   "title": "Yes! 東京 (feat. SUPER DRAGON, 사쿠라 시메지, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
+   "artist": "EBiDAN Ebisu Gakuen Boys Club, Chotokkyu, M!LK, GNJB",
+   "charts": 8,
+   "best_rank": 1
+  },
+  {
+   "title": "Exit",
+   "artist": "YoungBoy Never Broke Again",
+   "charts": 7,
+   "best_rank": 1
+  },
+  {
+   "title": "Merry Christmas Everyone",
+   "artist": "Shakin' Stevens",
+   "charts": 6,
+   "best_rank": 1
+  },
+  {
+   "title": "It's Me",
+   "artist": "아일릿 (ILLIT)",
+   "charts": 6,
+   "best_rank": 2
+  },
+  {
+   "title": "クリスマスソング",
+   "artist": "back number",
+   "charts": 6,
+   "best_rank": 4
+  },
+  {
+   "title": "Fairytale of New York (feat. Kirsty MacColl)",
+   "artist": "The Pogues",
+   "charts": 6,
+   "best_rank": 5
+  },
+  {
+   "title": "Jingle Bell x Brazzilian",
+   "artist": "Monkippu",
+   "charts": 5,
+   "best_rank": 1
+  },
+  {
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "charts": 5,
+   "best_rank": 2
+  },
+  {
+   "title": "Flash (Minha Mente) 💠",
+   "artist": "Hugo & Guilherme, Zé Vaqueiro",
+   "charts": 5,
+   "best_rank": 2
+  },
+  {
+   "title": "Babydoll",
+   "artist": "제이미 밀러, Antonio Cipriano",
+   "charts": 5,
+   "best_rank": 2
+  },
+  {
+   "title": "Snowman",
+   "artist": "Sia(시아)",
+   "charts": 5,
+   "best_rank": 5
+  },
+  {
+   "title": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "charts": 5,
+   "best_rank": 6
+  },
+  {
+   "title": "It's the Most Wonderful Time of the Year",
+   "artist": "Andy Williams",
+   "charts": 4,
+   "best_rank": 2
+  },
+  {
+   "title": "Boom Clap",
+   "artist": "Charli XCX",
+   "charts": 4,
+   "best_rank": 3
+  },
+  {
+   "title": "NEON",
+   "artist": "A2O, A2O LITE",
+   "charts": 4,
+   "best_rank": 3
+  },
+  {
+   "title": "しわあわせ",
+   "artist": "Vaundy",
+   "charts": 4,
+   "best_rank": 3
+  },
+  {
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "charts": 4,
+   "best_rank": 4
+  },
+  {
+   "title": "Christmas (Baby Please Come Home)",
+   "artist": "Darlene Love",
+   "charts": 4,
+   "best_rank": 4
+  },
+  {
+   "title": "Geme Baixo (feat. DJ JOÃO PEREIRA, Galdino & Honaiser)",
+   "artist": "MC Jvila, Menor MC, DJ Dael, G.A",
+   "charts": 4,
+   "best_rank": 4
+  },
+  {
+   "title": "Postinho De Gasolina (Live)",
+   "artist": "João Gustavo e Murilo, Grelo",
+   "charts": 4,
+   "best_rank": 4
+  },
+  {
+   "title": "Dai Dai",
+   "artist": "Shakira, Burna Boy",
+   "charts": 4,
+   "best_rank": 5
+  },
+  {
+   "title": "Mega Hair (Ao Vivo)",
+   "artist": "Netto Brito, Luan Pereira",
+   "charts": 4,
+   "best_rank": 5
+  },
+  {
+   "title": "With",
+   "artist": "RESCENE (리센느)",
+   "charts": 4,
+   "best_rank": 6
+  },
+  {
+   "title": "DEMON'S SHOT",
+   "artist": "Aiobahn +81",
+   "charts": 4,
+   "best_rank": 6
+  },
+  {
+   "title": "Devagarinho",
+   "artist": "Wesley Safadão",
+   "charts": 4,
+   "best_rank": 6
+  },
+  {
+   "title": "귀귀・강강술래",
+   "artist": "뭐든지모에화",
+   "charts": 3,
+   "best_rank": 1
+  },
+  {
+   "title": "Dunia Yang Nanti",
+   "artist": "Raim Laode",
+   "charts": 3,
+   "best_rank": 1
+  },
+  {
+   "title": "You’re Under Arrest (Live)",
+   "artist": "아일릿 (ILLIT)",
+   "charts": 3,
+   "best_rank": 2
+  },
+  {
+   "title": "Choosin' Texas",
+   "artist": "Ella Langley",
+   "charts": 3,
+   "best_rank": 3
+  },
+  {
+   "title": "연애의 조건",
+   "artist": "베스티",
+   "charts": 3,
+   "best_rank": 3
+  },
+  {
+   "title": "Love Me",
+   "artist": "JMSN",
+   "charts": 3,
+   "best_rank": 4
+  },
+  {
+   "title": "Step into Christmas",
+   "artist": "Elton John",
+   "charts": 3,
+   "best_rank": 4
+  },
+  {
+   "title": "Teh Hijau",
+   "artist": "Tulus",
+   "charts": 3,
+   "best_rank": 4
+  },
+  {
+   "title": "ザッツ！超常",
+   "artist": "M!LK",
+   "charts": 3,
+   "best_rank": 5
+  },
+  {
+   "title": "ヒロイン",
+   "artist": "back number",
+   "charts": 3,
+   "best_rank": 6
+  },
+  {
+   "title": "Do They Know Its Christmas",
+   "artist": "Band Aid",
+   "charts": 3,
+   "best_rank": 6
+  },
+  {
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "charts": 3,
+   "best_rank": 8
+  }
+ ],
+ "note": "외부 차트 위 10 곡 중 우리 음원 목록(대시보드 TikTok · YouTube 음원 순위)에 같은 곡 이름이 있는 비율 · 곡 이름은 소문자 · 기호 뺀 앞부분으로 맞춤"
+}

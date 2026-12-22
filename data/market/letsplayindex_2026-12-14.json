@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-14",
+ "source": "letsplayindex",
+ "url": "https://www.letsplayindex.com/games/latest-activity-by-views",
+ "read_at": "2026-12-14T16:45+09:00",
+ "at": "2026-12-14T16:45+09:00",
+ "note": "화면 그대로 위 30게임 · 7일 안 올라온 영상의 누적 조회수 · 자기 DB 표본",
+ "games": [
+  {
+   "name": "Roblox",
+   "views_7d": 59156100,
+   "videos_7d": 1323,
+   "views_text": "59,156,100",
+   "videos_text": "1,323",
+   "url": "https://www.letsplayindex.com/games/roblox-2006",
+   "rank": 1
+  },
+  {
+   "name": "Garena Free Fire",
+   "views_7d": 32626023,
+   "videos_7d": 2728,
+   "views_text": "32,626,023",
+   "videos_text": "2,728",
+   "url": "https://www.letsplayindex.com/games/garena-free-fire-2017",
+   "rank": 2
+  },
+  {
+   "name": "Grand Theft Auto VI",
+   "views_7d": 29208270,
+   "videos_7d": 1433,
+   "views_text": "29,208,270",
+   "videos_text": "1,433",
+   "url": "https://www.letsplayindex.com/games/grand-theft-auto-vi-2025",
+   "rank": 3
+  },
+  {
+   "name": "Minecraft",
+   "views_7d": 20687242,
+   "videos_7d": 603,
+   "views_text": "20,687,242",
+   "videos_text": "603",
+   "url": "https://www.letsplayindex.com/games/minecraft-2011",
+   "rank": 4
+  },
+  {
+   "name": "Fortnite",
+   "views_7d": 16910256,
+   "videos_7d": 484,
+   "views_text": "16,910,256",
+   "videos_text": "484",
+   "url": "https://www.letsplayindex.com/games/fortnite-2017",
+   "rank": 5
+  },
+  {
+   "name": "Pro Evolution Soccer 2013",
+   "views_7d": 15390794,
+   "videos_7d": 12,
+   "views_text": "15,390,794",
+   "videos_text": "12",
+   "url": "https://www.letsplayindex.com/games/pro-evolution-soccer-2013-2012",
+   "rank": 6
+  },
+  {
+   "name": "Mobile Legends: Bang Bang",
+   "views_7d": 10284421,
+   "videos_7d": 1096,
+   "views_text": "10,284,421",
+   "videos_text": "1,096",
+   "url": "https://www.letsplayindex.com/games/mobile-legends-bang-bang-2016",
+   "rank": 7
+  },
+  {
+   "name": "K.I.A",
+   "views_7d": 9573185,
+   "videos_7d": 46,
+   "views_text": "9,573,185",
+   "videos_text": "46",
+   "url": "https://www.letsplayindex.com/games/kia-2023",
+   "rank": 8
+  },
+  {
+   "name": "Grand Theft Auto V",
+   "views_7d": 8075699,
+   "videos_7d": 301,
+   "views_text": "8,075,699",
+   "videos_text": "301",
+   "url": "https://www.letsplayindex.com/games/grand-theft-auto-v-2013",
+   "rank": 9
+  },
+  {
+   "name": "BeamNG.drive",
+   "views_7d": 5738957,
+   "videos_7d": 117,
+   "views_text": "5,738,957",
+   "videos_text": "117",
+   "url": "https://www.letsplayindex.com/games/beamngdrive-2015",
+   "rank": 10
+  },
+  {
+   "name": "Genshin Impact",
+   "views_7d": 4923981,
+   "videos_7d": 232,
+   "views_text": "4,923,981",
+   "videos_text": "232",
+   "url": "https://www.letsplayindex.com/games/genshin-impact-2020",
+   "rank": 11
+  },
+  {
+   "name": "Red Dead Redemption 2",
+   "views_7d": 4224295,
+   "videos_7d": 62,
+   "views_text": "4,224,295",
+   "videos_text": "62",
+   "url": "https://www.letsplayindex.com/games/red-dead-redemption-2-2018",
+   "rank": 12
+  },
+  {
+   "name": "Overwatch 2",
+   "views_7d": 3533817,
+   "videos_7d": 106,
+   "views_text": "3,533,817",
+   "videos_text": "106",
+   "url": "https://www.letsplayindex.com/games/overwatch-2-2023",
+   "rank": 13
+  },
+  {
+   "name": "Undertale",
+   "views_7d": 3324366,
+   "videos_7d": 45,
+   "views_text": "3,324,366",
+   "videos_text": "45",
+   "url": "https://www.letsplayindex.com/games/undertale-2015",
+   "rank": 14
+  },
+  {
+   "name": "Garfield",
+   "views_7d": 3131770,
+   "videos_7d": 1,
+   "views_text": "3,131,770",
+   "videos_text": "1",
+   "url": "https://www.letsplayindex.com/games/garfield-2004",
+   "rank": 15
+  },
+  {
+   "name": "Deep Freeze",
+   "views_7d": 2880651,
+   "videos_7d": 3,
+   "views_text": "2,880,651",
+   "videos_text": "3",
+   "url": "https://www.letsplayindex.com/games/deep-freeze-1999",
+   "rank": 16
+  },
+  {
+   "name": "Honkai: Star Rail",
+   "views_7d": 2862480,
+   "videos_7d": 105,
+   "views_text": "2,862,480",
+   "videos_text": "105",
+   "url": "https://www.letsplayindex.com/games/honkai-star-rail-2023",
+   "rank": 17
+  },
+  {
+   "name": "Valorant",
+   "views_7d": 2759957,
+   "videos_7d": 282,
+   "views_text": "2,759,957",
+   "videos_text": "282",
+   "url": "https://www.letsplayindex.com/games/valorant-2020",
+   "rank": 18
+  },
+  {
+   "name": "Team Fortress 2",
+   "views_7d": 2701841,
+   "videos_7d": 37,
+   "views_text": "2,701,841",
+   "videos_text": "37",
+   "url": "https://www.letsplayindex.com/games/team-fortress-2-2007",
+   "rank": 19
+  },
+  {
+   "name": "Brawl Stars",
+   "views_7d": 2390830,
+   "videos_7d": 48,
+   "views_text": "2,390,830",
+   "videos_text": "48",
+   "url": "https://www.letsplayindex.com/games/brawl-stars-2017",
+   "rank": 20
+  },
+  {
+   "name": "League of Legends",
+   "views_7d": 2225345,
+   "videos_7d": 263,
+   "views_text": "2,225,345",
+   "videos_text": "263",
+   "url": "https://www.letsplayindex.com/games/league-of-legends-2009",
+   "rank": 21
+  },
+  {
+   "name": "Wuthering Waves",
+   "views_7d": 2124218,
+   "videos_7d": 81,
+   "views_text": "2,124,218",
+   "videos_text": "81",
+   "url": "https://www.letsplayindex.com/games/wuthering-waves-2024",
+   "rank": 22
+  },
+  {
+   "name": "Five Nights at Freddy's: Security Breach",
+   "views_7d": 2057116,
+   "videos_7d": 4,
+   "views_text": "2,057,116",
+   "videos_text": "4",
+   "url": "https://www.letsplayindex.com/games/five-nights-at-freddys-security-breach-2021",
+   "rank": 23
+  },
+  {
+   "name": "Zenless Zone Zero",
+   "views_7d": 1898315,
+   "videos_7d": 79,
+   "views_text": "1,898,315",
+   "videos_text": "79",
+   "url": "https://www.letsplayindex.com/games/zenless-zone-zero-2024",
+   "rank": 24
+  },
+  {
+   "name": "eFootball 2024",
+   "views_7d": 1739603,
+   "videos_7d": 43,
+   "views_text": "1,739,603",
+   "videos_text": "43",
+   "url": "https://www.letsplayindex.com/games/efootball-2024-2021",
+   "rank": 25
+  },
+  {
+   "name": "Marvel Rivals",
+   "views_7d": 1703647,
+   "videos_7d": 105,
+   "views_text": "1,703,647",
+   "videos_text": "105",
+   "url": "https://www.letsplayindex.com/games/marvel-rivals-2024",
+   "rank": 26
+  },
+  {
+   "name": "Dying Light",
+   "views_7d": 1649695,
+   "videos_7d": 6,
+   "views_text": "1,649,695",
+   "videos_text": "6",
+   "url": "https://www.letsplayindex.com/games/dying-light-2015",
+   "rank": 27
+  },
+  {
+   "name": "The Elder Scrolls Online",
+   "views_7d": 1609867,
+   "videos_7d": 87,
+   "views_text": "1,609,867",
+   "videos_text": "87",
+   "url": "https://www.letsplayindex.com/games/the-elder-scrolls-online-2014",
+   "rank": 28
+  },
+  {
+   "name": "Shelter",
+   "views_7d": 1565535,
+   "videos_7d": 4,
+   "views_text": "1,565,535",
+   "videos_text": "4",
+   "url": "https://www.letsplayindex.com/games/shelter-2013",
+   "rank": 29
+  },
+  {
+   "name": "Fallout Shelter",
+   "views_7d": 1425667,
+   "videos_7d": 2,
+   "views_text": "1,425,667",
+   "videos_text": "2",
+   "url": "https://www.letsplayindex.com/games/fallout-shelter-2015",
+   "rank": 30
+  }
+ ]
+}

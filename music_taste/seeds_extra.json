@@ -1,0 +1,9 @@
+{
+ "설명": "팀_레퍼런스곡 292곡 밖의 씨앗(맥 안에서만 · 밖에 평문으로 내보내지 않음). TikTok 팀 계정 즐겨찾기 음원(루트 '틱톡_팔로잉_좋아요_저장_분석_2026-12-07.md' §1-3에 적힌 곡). 계정 추적이 저장 · 좋아요 음원 파일을 만들어 주면 그것도 저절로 더해져요.",
+ "songs": [
+  {"title": "Alone", "artist": "Marshmello", "source": "tiktok_saved", "mood": "meme"},
+  {"title": "Jane! (Hoodtrap)", "artist": "", "source": "tiktok_saved", "mood": "phonk"},
+  {"title": "Bang Bang Bang (Remix)", "artist": "", "source": "tiktok_saved", "mood": "phonk"},
+  {"title": "Oogway Ascends", "artist": "Hans Zimmer", "source": "tiktok_saved", "mood": "indie"}
+ ]
+}

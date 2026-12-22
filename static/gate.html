@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>트렌드 사이트</title>
+<style>
+/*COMMON_CSS*/
+#gate form{display:flex;gap:8px;width:min(340px,90vw)}#gate input{flex:1}
+#gate .msg{min-height:1.5em;color:var(--err)}
+</style>
+</head>
+<body>
+<!-- 루트 잠금 화면(2026-12-07 · 사용자 승인): 공통 비밀번호가 맞으면 비공개 경로로 옮겨요.
+     비공개 경로는 이 파일에 없고, gate.json 에 데이터와 같은 방식(AES-256-GCM · PBKDF2 600000회)으로 암호화돼 있어요.
+     build.py 가 SITE_PASSWORD 가 있을 때만 이 화면을 만들고(없으면 예전처럼 Not found), /*COMMON_CSS*/ 자리에 공통 스타일을 넣어요. -->
+<div id="gate" class="lock">
+  <h1>트렌드 사이트</h1>
+  <div class="sub">비밀번호를 한 번 넣으면 이 컴퓨터에서는 다시 묻지 않아요.</div>
+  <form><input type="password" autocomplete="current-password" aria-label="비밀번호" placeholder="비밀번호"><button class="btn primary">열기</button></form>
+  <div class="msg" role="alert"></div>
+</div>
+<script>
+(()=>{
+const K="trendPw", WRONG="비밀번호가 맞지 않아요.", LOAD_FAIL="데이터를 못 불러왔어요 · 새로고침해 주세요";
+const get=()=>{try{return localStorage.getItem(K)||""}catch(_){return""}};
+const set=v=>{try{v?localStorage.setItem(K,v):localStorage.removeItem(K)}catch(_){}};
+const inp=document.querySelector("#gate input"), msg=document.querySelector("#gate .msg");
+// 다른 사이트 메뉴에서 # 뒤로 넘겨 준 비밀번호(공통 메뉴와 같은 #sn= 모양 · 비밀번호만 받음) → 저장하고 주소에서 지움
+const h=location.hash.match(/^#sn=([^&]*)$/);
+// go(2026-12-08 · 플랫폼 탭): 비밀번호 확인 뒤 비공개 경로 아래 정해진 페이지로 바로 가요. 아래 목록에 있는 값만 받아요.
+const GO=["home/","youtube/","tiktok/","instagram/","china/","tools/","monthly/","keyword/","comments/","v2/"];
+let goTo="home/";  // 3단계(2026-12-08): go 가 없으면 홈 탭(🏠 이번 주)으로
+if(h){try{const d=JSON.parse(decodeURIComponent(h[1]));const p=d&&d.trendPw;if(typeof p==="string"&&p.length>0&&p.length<=200)set(p);
+  if(d&&typeof d.go==="string"&&GO.includes(d.go))goTo=d.go}catch(_){}}
+if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+let G=null;
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function gate(){  // 네트워크 · 형식 오류는 'load' 로 던져요(비밀번호 틀림과 나누려고)
+  if(G)return G;
+  let g;try{const r=await fetch("/gate.json",{cache:"no-cache"});if(!r.ok)throw 0;g=await r.json()}catch(_){throw "load"}
+  if(!g||typeof g.salt!=="string"||typeof g.data!=="string"||!(g.iter>=100000))throw "load";
+  return G=g;
+}
+async function open(pw){  // 맞으면 경로, 틀리면 false, 못 불러오면 "load" 를 던짐
+  const g=await gate();
+  const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);
+  const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(g.salt),iterations:g.iter,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["decrypt"]);
+  const b=b64(g.data);let t;
+  try{t=new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b.slice(0,12)},key,b.slice(12)))}
+  catch(x){if(x&&x.name==="OperationError")return false;throw "load"}
+  if(!/^[A-Za-z0-9_-]{20,}$/.test(t))throw "load";  // 같은 사이트 안의 경로로만 옮겨요(다른 주소로 가는 일 없음)
+  return t;
+}
+const go=p=>location.replace("/"+p+"/"+goTo);
+async function attempt(pw,saved){
+  try{const p=await open(pw);if(p){set(pw);go(p);return true}
+    if(saved)set("");msg.textContent=saved?"":WRONG;return false}
+  catch(_){msg.textContent=LOAD_FAIL;return false}  // 저장된 비밀번호는 지우지 않아요
+}
+document.querySelector("#gate form").onsubmit=async e=>{e.preventDefault();
+  const p=inp.value;if(!p){msg.textContent="비밀번호를 넣어 주세요.";return}
+  msg.textContent="확인 중…";if(!(await attempt(p,false)))inp.select()};
+const saved=get();
+if(saved){msg.textContent="여는 중…";attempt(saved,true).then(ok=>{if(!ok)inp.focus()})}else inp.focus();
+})();
+</script>
+</body>
+</html>

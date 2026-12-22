@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.ghs.thumb-heal</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/caffeinate</string>
+		<string>-i</string>
+		<string>/opt/homebrew/bin/python3</string>
+		<string>-B</string>
+		<string>/Users/anhyojun/Downloads/트렌드 분석/keyword_rank/list_thumbs.py</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StartInterval</key>
+	<integer>1800</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/anhyojun/Library/Logs/thumb-heal.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/anhyojun/Library/Logs/thumb-heal.log</string>
+</dict>
+</plist>

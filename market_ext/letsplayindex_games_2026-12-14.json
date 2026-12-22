@@ -1,0 +1,889 @@
+{
+ "date": "2026-12-14",
+ "source": "letsplayindex",
+ "read_at": "2026-12-14T23:55+09:00",
+ "method": "앱 내장 브라우저 · 게임 상세 쪽 9곳(우리 IP 사전과 맞은 것) · 쪽 사이 12초 이상 · /video/ 안 열음 · API 0",
+ "note": "'latest'(최신 영상)는 사이트가 보여 주는 '최근 올라온 let's play 목록' 위 5줄이며 대부분 라이브 · 조회수 0 · 오래된 날짜가 섞여 요약에는 쓰지 말 것(7·30일 숫자와 상위 채널이 쓸 만함). 7일 숫자는 목록 쪽(letsplayindex_2026-12-14.json 16:45)보다 나중 값이라 조금 다름. 가장 많이 본 영상 칸은 GTA VI · Valorant 에는 없음(null). 영상 주소는 YouTube 주소로 바꿔 적음. 읽은 시각의 분은 근사(밤 11시대~자정 사이 · 9쪽을 12초 이상 간격으로 읽음).",
+ "games": [
+  {
+   "name": "Roblox",
+   "ip": "Roblox",
+   "url": "https://www.letsplayindex.com/games/roblox-2006",
+   "list_rank": 1,
+   "views_7d": 57722869,
+   "views_7d_prev": 66421449,
+   "views_7d_diff_pct": -13.1,
+   "videos_7d": 1323,
+   "videos_7d_diff_pct": -15.89,
+   "channels_7d": 297,
+   "channels_7d_diff_pct": -14.16,
+   "views_30d": 282022120,
+   "views_30d_prev": 496423638,
+   "views_30d_diff_pct": -43.19,
+   "videos_30d": 6615,
+   "channels_30d": 647,
+   "total": {
+    "views": 544017920011,
+    "channels": 380522,
+    "videos": 9840902
+   },
+   "top_channels": [
+    {
+     "name": "Flamingo",
+     "views": 10329790037
+    },
+    {
+     "name": "ItsFunneh",
+     "views": 7915808927
+    },
+    {
+     "name": "LankyBox",
+     "views": 5966751991
+    },
+    {
+     "name": "Julia MineGirl",
+     "views": 4525211312
+    },
+    {
+     "name": "Lyna",
+     "views": 4491287757
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-04",
+     "channel": "HIMU PLAYS",
+     "title": "I STOLE THE RAREST EGG IN ROBLOX 😱💀#eggsteal #usa #himuplays",
+     "dur": "0:58",
+     "views": 17233,
+     "yt": "https://www.youtube.com/watch?v=8zSV6oWAB5c"
+    },
+    {
+     "date": "2026-06-04",
+     "channel": "KreekCraft",
+     "title": "i need your help",
+     "dur": "0:00",
+     "views": 224397,
+     "yt": "https://www.youtube.com/watch?v=CIb8D8drC2Q"
+    },
+    {
+     "date": "2026-05-30",
+     "channel": "Chalak Chucky",
+     "title": "Noob Plays Roblox Keyboard Escape & Kick A Lucky Block Live Giveaway 🤑🤩",
+     "dur": "0:00",
+     "views": 39,
+     "yt": "https://www.youtube.com/watch?v=KkLfIF3mco4"
+    },
+    {
+     "date": "2026-05-25",
+     "channel": "JNXPlays",
+     "title": "🔴ER:LC LIVE STREAM! [ROLEPLAYS, CHALLANGES, GIVEAWAYS & MORE!]🔴",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=_-jXyEUY5_s"
+    },
+    {
+     "date": "2026-05-10",
+     "channel": "SKH GAMING STORIES",
+     "title": "Brookhaven Roblox – Flower Gift Gone Wrong! Police Chase & Helping a Kid 😄 | Gaming Live Stream",
+     "dur": "0:00",
+     "views": 299,
+     "yt": "https://www.youtube.com/watch?v=xqO5sUggps8"
+    }
+   ],
+   "most_viewed": {
+    "title": "ROBLOX Super Pizza Hero Easter Bunny Tycoon! FGTEEV #18 Superhero Eggs w/ Hulkbuster",
+    "views": 225407403,
+    "channel": "FGTeeV",
+    "published": "April 13, 2017"
+   },
+   "most_liked": {
+    "title": "Seek - Roblox DOORS | GH’S Animation",
+    "likes": 6050391,
+    "channel": "GH'S",
+    "published": "December 1, 2022"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Grand Theft Auto VI",
+   "ip": "GTA 6 / GTA",
+   "url": "https://www.letsplayindex.com/games/grand-theft-auto-vi-2025",
+   "list_rank": 3,
+   "views_7d": 29258272,
+   "views_7d_prev": 41099577,
+   "views_7d_diff_pct": -28.81,
+   "videos_7d": 1440,
+   "videos_7d_diff_pct": -36.23,
+   "channels_7d": 318,
+   "channels_7d_diff_pct": -39.43,
+   "views_30d": 291094126,
+   "views_30d_prev": 32671322,
+   "views_30d_diff_pct": 790.98,
+   "videos_30d": 12500,
+   "channels_30d": 1675,
+   "total": {
+    "views": 2982040697,
+    "channels": 41903,
+    "videos": 151624
+   },
+   "top_channels": [
+    {
+     "name": "MrBossFTW",
+     "views": 154127619
+    },
+    {
+     "name": "Rockstar Games",
+     "views": 142242443
+    },
+    {
+     "name": "인벤",
+     "views": 56832240
+    },
+    {
+     "name": "SanInPlay",
+     "views": 52553754
+    },
+    {
+     "name": "INTER",
+     "views": 46402404
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-02",
+     "channel": "LoboG",
+     "title": "La DISCULPA de Rockstar por GTA 6 que nunca existió 🤥 #shorts",
+     "dur": "0:40",
+     "views": 944,
+     "yt": "https://www.youtube.com/watch?v=Myx4L-tIH_0"
+    },
+    {
+     "date": "2026-05-13",
+     "channel": "AnDDy TV",
+     "title": "Playstation 6 NA SPLÁTKY! Sony mení pravidlá (GTA 6 info na konci!)",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=UYsJFWKGDcA"
+    },
+    {
+     "date": "2026-05-12",
+     "channel": "JordanMSCR Gameplay",
+     "title": "Eis que você ainda não tem PlayStation 5, mas adiciona o GTA VI à sua lista de desejos...",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=pH51AGg1LJA"
+    },
+    {
+     "date": "2026-02-26",
+     "channel": "UltimateGrabber",
+     "title": "GTA6 Pre-Order Launch Stream Playthrough",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=1mKCubyBr7o"
+    },
+    {
+     "date": "2026-01-29",
+     "channel": "Draculasaurus",
+     "title": "BATTLEFIELD 6 BETA - 9th August stream🔴 LIVE",
+     "dur": "0:00",
+     "views": 8,
+     "yt": "https://www.youtube.com/watch?v=OhwjJsg-P5w"
+    }
+   ],
+   "most_viewed": null,
+   "most_liked": null,
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Minecraft",
+   "ip": "Minecraft",
+   "url": "https://www.letsplayindex.com/games/minecraft-2011",
+   "list_rank": 4,
+   "views_7d": 20186343,
+   "views_7d_prev": 38709177,
+   "views_7d_diff_pct": -47.85,
+   "videos_7d": 619,
+   "videos_7d_diff_pct": -16.24,
+   "channels_7d": 187,
+   "channels_7d_diff_pct": -10.95,
+   "views_30d": 145894133,
+   "views_30d_prev": 266127748,
+   "views_30d_diff_pct": -45.18,
+   "videos_30d": 3275,
+   "channels_30d": 432,
+   "total": {
+    "views": 1257615718714,
+    "channels": 702716,
+    "videos": 21884060
+   },
+   "top_channels": [
+    {
+     "name": "Aphmau",
+     "views": 16764049524
+    },
+    {
+     "name": "PopularMMOs",
+     "views": 12956876416
+    },
+    {
+     "name": "DanTDM",
+     "views": 10023135958
+    },
+    {
+     "name": "Compot",
+     "views": 8835094216
+    },
+    {
+     "name": "camman18",
+     "views": 7942124976
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-12-04",
+     "channel": "LumigTV",
+     "title": "Nothing could stop this spider in Minecraft... #medalpartner @medal_tv",
+     "dur": "0:27",
+     "views": 252704,
+     "yt": "https://www.youtube.com/watch?v=rhWvURoZ9AM"
+    },
+    {
+     "date": "2026-11-18",
+     "channel": "Unbound GameZ",
+     "title": "Never Thought a Creeper Would Help Me",
+     "dur": "0:20",
+     "views": 3579,
+     "yt": "https://www.youtube.com/watch?v=IJalbP2ulX4"
+    },
+    {
+     "date": "2026-11-12",
+     "channel": "Lucky Maker",
+     "title": "Helping My Piglin Friend in Minecraft ❤️ #minecraft",
+     "dur": "0:46",
+     "views": 32003,
+     "yt": "https://www.youtube.com/watch?v=B8xNuoF47Ag"
+    },
+    {
+     "date": "2026-06-07",
+     "channel": "XY's Clips & Shorts",
+     "title": "Fleißig sein ist garnicht so schwer! #minecraft #letsplay",
+     "dur": "0:39",
+     "views": 377,
+     "yt": "https://www.youtube.com/watch?v=bxmXfWHGDTc"
+    },
+    {
+     "date": "2026-06-04",
+     "channel": "SKIT3R",
+     "title": "Minecraft with Mali",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=W6Yo73qGezc"
+    }
+   ],
+   "most_viewed": {
+    "title": "Minecraft RTX 54% SAVE THE SPIDER #Shorts",
+    "views": 385045305,
+    "channel": "Jake Fellman",
+    "published": "June 21, 2021"
+   },
+   "most_liked": {
+    "title": "Minecraft RTX 54% SAVE THE SPIDER #Shorts",
+    "likes": 12331703,
+    "channel": "Jake Fellman",
+    "published": "June 21, 2021"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Fortnite",
+   "ip": "Fortnite",
+   "url": "https://www.letsplayindex.com/games/fortnite-2017",
+   "list_rank": 5,
+   "views_7d": 16600212,
+   "views_7d_prev": 19559563,
+   "views_7d_diff_pct": -15.13,
+   "videos_7d": 464,
+   "videos_7d_diff_pct": -20.41,
+   "channels_7d": 105,
+   "channels_7d_diff_pct": -16.67,
+   "views_30d": 58903708,
+   "views_30d_prev": 63059366,
+   "views_30d_diff_pct": -6.59,
+   "videos_30d": 2090,
+   "channels_30d": 238,
+   "total": {
+    "views": 335286058103,
+    "channels": 570036,
+    "videos": 19697272
+   },
+   "top_channels": [
+    {
+     "name": "LazarBeam",
+     "views": 4822189194
+    },
+    {
+     "name": "Lachlan",
+     "views": 4270098325
+    },
+    {
+     "name": "SypherPK",
+     "views": 4113814953
+    },
+    {
+     "name": "Ali-A",
+     "views": 3897694112
+    },
+    {
+     "name": "TheGrefg",
+     "views": 3312351794
+    }
+   ],
+   "latest": [
+    {
+     "date": "6 days ago",
+     "channel": "Faxii Channel",
+     "title": "Fornite: Tattico Scudo Bolla+Contacolpi 👀",
+     "dur": "1:00",
+     "views": 98,
+     "yt": "https://www.youtube.com/watch?v=JnLQB_L6J4E"
+    },
+    {
+     "date": "2026-06-02",
+     "channel": "ApeRockt",
+     "title": "🔴Fatekeeper⚔️[LIVE]| Der Anfang, Early Access genug Inhalt, Performance?❗#1 Let’s Play (Deutsch)",
+     "dur": "0:00",
+     "views": 22,
+     "yt": "https://www.youtube.com/watch?v=jiriI0pYvxE"
+    },
+    {
+     "date": "2026-05-28",
+     "channel": "MAELPAPILLON",
+     "title": "Diffusion en direct de MAELPAPILLON",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=aRZKfi_P820"
+    },
+    {
+     "date": "2026-05-23",
+     "channel": "Matt Jenzen",
+     "title": "17 - Assassins Creed ODYSSEY 🔴 Livestream",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=ghriQ7Uf70s"
+    },
+    {
+     "date": "2026-05-21",
+     "channel": "Hobbies Productions",
+     "title": "ArkenFortnite PlayStation 5 PRO",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=SUtgdkZvj-s"
+    }
+   ],
+   "most_viewed": {
+    "title": "CLEANEST GODLY TRANSITIONS! 🔥😎",
+    "views": 175576589,
+    "channel": "Kboi",
+    "published": "January 17, 2023"
+   },
+   "most_liked": {
+    "title": "Fortnite isn’t the same.. 🥺 (Part 1) #Shorts #YouTubePartner",
+    "likes": 5929133,
+    "channel": "itsDesTV",
+    "published": "August 25, 2021"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Grand Theft Auto V",
+   "ip": "GTA 6 / GTA",
+   "url": "https://www.letsplayindex.com/games/grand-theft-auto-v-2013",
+   "list_rank": 9,
+   "views_7d": 8242605,
+   "views_7d_prev": 8884270,
+   "views_7d_diff_pct": -7.22,
+   "videos_7d": 295,
+   "videos_7d_diff_pct": -2.96,
+   "channels_7d": 63,
+   "channels_7d_diff_pct": -22.22,
+   "views_30d": 36696343,
+   "views_30d_prev": 47245138,
+   "views_30d_diff_pct": -22.33,
+   "videos_30d": 1670,
+   "channels_30d": 316,
+   "total": {
+    "views": 387419044402,
+    "channels": 507998,
+    "videos": 13170492
+   },
+   "top_channels": [
+    {
+     "name": "DaniRep | +6 Vídeos Diarios De GTA 5 Online!",
+     "views": 7208047804
+    },
+    {
+     "name": "Jelly",
+     "views": 4069967322
+    },
+    {
+     "name": "Techno Gamerz",
+     "views": 3736810690
+    },
+    {
+     "name": "VanossGaming",
+     "views": 3724856590
+    },
+    {
+     "name": "Caylus",
+     "views": 3643862293
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-06-08",
+     "channel": "Maicos TV",
+     "title": "TUNING EN LOS SANTOS \"Los mini golpes del taller\" [DÍA 2]",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=Q0BAgFDsoTo"
+    },
+    {
+     "date": "2026-06-06",
+     "channel": "BigData News",
+     "title": "XBOX GAMES SHOWCASE 2026 en vivo 🔥 Lo nuevo de Playstation, Switch 2, Xbox y PC",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=UKntO_rvbOM"
+    },
+    {
+     "date": "2026-06-02",
+     "channel": "ceriabersama",
+     "title": "Day 374 | Rapat Cayo Juni 2026 | #indopriderp #helper #wtgg",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=Wfh-KLELDB8"
+    },
+    {
+     "date": "2026-05-25",
+     "channel": "JackOfAllGames",
+     "title": "🔴 ITS HEIST TIME!!! 🔴 🏆PLATINUM PLAYTHROUGH🏆!discord",
+     "dur": "6:26:26",
+     "views": 103,
+     "yt": "https://www.youtube.com/watch?v=oFm08y3qfH8"
+    },
+    {
+     "date": "2026-05-25",
+     "channel": "Goat__Fly",
+     "title": "GTA 5 PS5! STORY MODE #subscribe #gaming #viral #fyp #car #song #streamer #playstation",
+     "dur": "24:46",
+     "views": 13,
+     "yt": "https://www.youtube.com/watch?v=mQoHdeIaXvo"
+    }
+   ],
+   "most_viewed": {
+    "title": "BIG HULK VS SPIDERMAN - THE INCREDIBLE HULK VS SPIDER-MAN (2002)",
+    "views": 399942424,
+    "channel": "KjraGaming",
+    "published": "September 29, 2016"
+   },
+   "most_liked": {
+    "title": "AS Gaming Ki Car 🚗 Chori 😱😰 #shorts",
+    "likes": 5407121,
+    "channel": "LIGHT BOI",
+    "published": "June 21, 2022"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Valorant",
+   "ip": "VALORANT",
+   "url": "https://www.letsplayindex.com/games/valorant-2020",
+   "list_rank": 18,
+   "views_7d": 3667676,
+   "views_7d_prev": 4416101,
+   "views_7d_diff_pct": -16.95,
+   "videos_7d": 292,
+   "videos_7d_diff_pct": -37.47,
+   "channels_7d": 64,
+   "channels_7d_diff_pct": -24.71,
+   "views_30d": 21574937,
+   "views_30d_prev": 38616466,
+   "views_30d_diff_pct": -44.13,
+   "videos_30d": 1821,
+   "channels_30d": 155,
+   "total": {
+    "views": 46266677875,
+    "channels": 233480,
+    "videos": 7323805
+   },
+   "top_channels": [
+    {
+     "name": "VALORANT - Protatomonster",
+     "views": 559431955
+    },
+    {
+     "name": "VALORANT",
+     "views": 512352193
+    },
+    {
+     "name": "schrodingerLee",
+     "views": 476406441
+    },
+    {
+     "name": "MrLowlander",
+     "views": 299331298
+    },
+    {
+     "name": "joshseki",
+     "views": 290374798
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-06-10",
+     "channel": "KIRMADA",
+     "title": "Aaj GE Jeetegi Ya Dil Tootega? Part2 😭 | GE vs XLG LIVE | Valorant Live #valorant #gefighting #vct",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=xz_7oifqjOc"
+    },
+    {
+     "date": "2026-06-05",
+     "channel": "PaFa Plays",
+     "title": "VALORANT LIVE 🔴 | PaFa Plays Is Back + Happy Gudi Padwa 🎉",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=14JZXJSzFc0"
+    },
+    {
+     "date": "2026-06-03",
+     "channel": "Epic Target Gaming",
+     "title": "8 ball pool day 2 | Epic Target Gaming 🔴 Live Stream 🔴 #live #8ballpool",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=80pJgn0UdH8"
+    },
+    {
+     "date": "2026-06-02",
+     "channel": "KryptonnPlayzz",
+     "title": "Aggressive plays only. Zero mercy today 🔥#ValorantLive #BreachMain",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=Jxgqpo6sd_s"
+    },
+    {
+     "date": "2026-05-31",
+     "channel": "WhiffGod Plays",
+     "title": "ESCAPING G3 #whiffgodplays #valorant",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=9msEZ9kCm6c"
+    }
+   ],
+   "most_viewed": null,
+   "most_liked": null,
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Brawl Stars",
+   "ip": "Brawl Stars",
+   "url": "https://www.letsplayindex.com/games/brawl-stars-2017",
+   "list_rank": 20,
+   "views_7d": 2283335,
+   "views_7d_prev": 5014001,
+   "views_7d_diff_pct": -54.46,
+   "videos_7d": 48,
+   "videos_7d_diff_pct": -11.11,
+   "channels_7d": 14,
+   "channels_7d_diff_pct": 0,
+   "views_30d": 12843488,
+   "views_30d_prev": 15420706,
+   "views_30d_diff_pct": -16.71,
+   "videos_30d": 224,
+   "channels_30d": 35,
+   "total": {
+    "views": 62837670144,
+    "channels": 67297,
+    "videos": 1352197
+   },
+   "top_channels": [
+    {
+     "name": "Brawl Stars",
+     "views": 2577118088
+    },
+    {
+     "name": "SMOL",
+     "views": 1629589138
+    },
+    {
+     "name": "LAZ",
+     "views": 1472134883
+    },
+    {
+     "name": "Robzi",
+     "views": 1171216896
+    },
+    {
+     "name": "Holdik",
+     "views": 1015230645
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-04-28",
+     "channel": "Tap MobGameplay",
+     "title": "Heal 100000 Points Of Health In Siege",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=zY0w8_XRgqE"
+    },
+    {
+     "date": "2026-04-24",
+     "channel": "JeffsTV",
+     "title": "🔥Brawl Stars🔥 🚨 AO VIVO! PUSH INSANO! E SORTEIO VEM VER! #brawlstars #supercellpartner",
+     "dur": "0:00",
+     "views": 607,
+     "yt": "https://www.youtube.com/watch?v=eRbmxWDrVhQ"
+    },
+    {
+     "date": "2026-03-03",
+     "channel": "PlayShaders",
+     "title": "BORA ANALISAR AS CONTAS DOS INSCRITOS NO BRAWL STARS (RUMO AOS 25K)! - AO VIVO 🍪",
+     "dur": "0:00",
+     "views": 2847,
+     "yt": "https://www.youtube.com/watch?v=ccBJtGfDht8"
+    },
+    {
+     "date": "2025-03-21",
+     "channel": "JohnnyG - Brawl Stars",
+     "title": "ICH PUSHE STU IN BRAWL STARS MIT EUCH AUF 1000 POKALE! | Brawl Stars",
+     "dur": "0:00",
+     "views": 1327,
+     "yt": "https://www.youtube.com/watch?v=KRVcPBaDOlI"
+    },
+    {
+     "date": "2024-09-14",
+     "channel": "FlorinChivu11",
+     "title": "CEL MAI MARE GIVEAWAY:2X BRAWLPASS + SI SKIN EL RUDO PRIMO!BRAWLSTARS ROMANIA!",
+     "dur": "5:06:19",
+     "views": 654,
+     "yt": "https://www.youtube.com/watch?v=jlHioN5QJM0"
+    }
+   ],
+   "most_viewed": {
+    "title": "Helping others is important || MOBILE GAME ADS BE LIKE || What if we were in a mobile game? #shorts",
+    "views": 267297266,
+    "channel": "SMOL",
+    "published": "August 30, 2021"
+   },
+   "most_liked": {
+    "title": "Knowledge is more important than money || MOBILE GAME ADS BE LIKE #shorts",
+    "likes": 10085789,
+    "channel": "SMOL",
+    "published": "January 29, 2022"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "eFootball 2024",
+   "ip": "eFootball",
+   "url": "https://www.letsplayindex.com/games/efootball-2024-2021",
+   "list_rank": 25,
+   "views_7d": 1807106,
+   "views_7d_prev": 916243,
+   "views_7d_diff_pct": 97.23,
+   "videos_7d": 48,
+   "videos_7d_diff_pct": -15.79,
+   "channels_7d": 12,
+   "channels_7d_diff_pct": -14.29,
+   "views_30d": 5881605,
+   "views_30d_prev": 13020001,
+   "views_30d_diff_pct": -54.83,
+   "videos_30d": 319,
+   "channels_30d": 31,
+   "total": {
+    "views": 5360247906,
+    "channels": 41776,
+    "videos": 1191749
+   },
+   "top_channels": [
+    {
+     "name": "ちょぶり【イーフト解説】",
+     "views": 238338357
+    },
+    {
+     "name": "HikacGamesヒカックゲームズ",
+     "views": 166506577
+    },
+    {
+     "name": "Remzi Kamalak",
+     "views": 154438369
+    },
+    {
+     "name": "OPEN SHARING CHANNEL",
+     "views": 132091115
+    },
+    {
+     "name": "令和ちゃんねる",
+     "views": 127424858
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-06-03",
+     "channel": "Ramy Charfeddine",
+     "title": "🔴 Live: PORTUGAL 🇵🇹 World Cup Gameplay | eFootball PES Winning Eleven 2026 PS2 (PlayStation 2) #pes",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=H5n8q6pG-Uw"
+    },
+    {
+     "date": "2026-02-10",
+     "channel": "Gabriel de Oliveira",
+     "title": "PRIMEIRA PARTIDA DE EFOOTBALL NO CANAL GABBINGLANDS PLAYS | BRASIL X MARROCOS",
+     "dur": "0:00",
+     "views": 130,
+     "yt": "https://www.youtube.com/watch?v=g5QXZOguxbg"
+    },
+    {
+     "date": "2026-01-05",
+     "channel": "AyoGorkhali Games",
+     "title": "Messi Ronaldo eFootball Gameplay | #efootball #efootballmobile",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=mBxQ8kM4mWA"
+    },
+    {
+     "date": "2025-09-27",
+     "channel": "Jotta.R Games",
+     "title": "FLAMENGO vs ESTUDIANTES - CONMEBOL LIBERTADORES 2025 - QUARTAS DE FINAL 1 JOGO (PALPITE)- LIVE!!!",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=VXTgrR8eRUQ"
+    },
+    {
+     "date": "2025-07-25",
+     "channel": "YAKO GAMER",
+     "title": "Futebol é aqui eFootball jogando 🎮 no console PlayStation 5 !!!",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=j02XWFht3Es"
+    }
+   ],
+   "most_viewed": {
+    "title": "🤮🍔 XXL Sandwich #25 #OddmanGames",
+    "views": 16641449,
+    "channel": "Oddman Games",
+    "published": "June 28, 2024"
+   },
+   "most_liked": {
+    "title": "Funny Moments In Football🤣😂😅 #shorts #comedy #funny",
+    "likes": 326907,
+    "channel": "ALL GAMES | CHANNEL",
+    "published": "January 20, 2023"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  },
+  {
+   "name": "Marvel Rivals",
+   "ip": "Marvel Rivals",
+   "url": "https://www.letsplayindex.com/games/marvel-rivals-2024",
+   "list_rank": 26,
+   "views_7d": 1581703,
+   "views_7d_prev": 1218201,
+   "views_7d_diff_pct": 29.84,
+   "videos_7d": 106,
+   "videos_7d_diff_pct": -14.52,
+   "channels_7d": 26,
+   "channels_7d_diff_pct": -21.21,
+   "views_30d": 5163097,
+   "views_30d_prev": 10506871,
+   "views_30d_diff_pct": -50.86,
+   "videos_30d": 506,
+   "channels_30d": 70,
+   "total": {
+    "views": 2958619231,
+    "channels": 55507,
+    "videos": 560366
+   },
+   "top_channels": [
+    {
+     "name": "Incubator",
+     "views": 115599545
+    },
+    {
+     "name": "ALLinDRAMA",
+     "views": 113363205
+    },
+    {
+     "name": "Lord Ray",
+     "views": 95362242
+    },
+    {
+     "name": "Dylbobz",
+     "views": 84380556
+    },
+    {
+     "name": "KetchupRivals",
+     "views": 53275292
+    }
+   ],
+   "latest": [
+    {
+     "date": "2026-06-06",
+     "channel": "JimmyDaTruth",
+     "title": "Marvel Rivals : Top 100 HealPool👻🏅 ⚠️*LIVE* ⚠️ #Marvel #Rivals #fyp",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=lnKr1i49JH8"
+    },
+    {
+     "date": "2026-06-02",
+     "channel": "Ender",
+     "title": "Rivális csodák! Így hívják, ugye? - Marvel Rivals - [01?] - [!HELP - !DONATE - !VEC]",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=HGPlwbqAjH4"
+    },
+    {
+     "date": "2026-05-15",
+     "channel": "Jedi Joey",
+     "title": "Let's play Marvel Rivals. Season 8 is here, baby.",
+     "dur": "4:03:42",
+     "views": 47,
+     "yt": "https://www.youtube.com/watch?v=9uLYYFkLGwc"
+    },
+    {
+     "date": "2026-05-10",
+     "channel": "FearEcko-",
+     "title": "Marvel Rivals PVE Helping Viewers Level Up PS5 Live",
+     "dur": "0:00",
+     "views": 0,
+     "yt": "https://www.youtube.com/watch?v=pnhd4toQ_rA"
+    },
+    {
+     "date": "2026-03-13",
+     "channel": "The Príncipe Shinobi",
+     "title": "¡1vs6 IMPOSIBLE! 🔥😈 Mi MEJOR partida con DAREDEVIL (MVP) | Marvel Rivals",
+     "dur": "21:45",
+     "views": 26,
+     "yt": "https://www.youtube.com/watch?v=Vc3KBhxkXU8"
+    }
+   ],
+   "most_viewed": {
+    "title": "Remember when iron man did this #spooderman #marvelrivals #avengers",
+    "views": 27952097,
+    "channel": "Laugh Over Life",
+    "published": "March 13, 2025"
+   },
+   "most_liked": {
+    "title": "Marvel Rivals",
+    "likes": 103541,
+    "channel": "videogamedunkey",
+    "published": "July 29, 2024"
+   },
+   "read_at": "2026-12-14T23:55+09:00"
+  }
+ ]
+}

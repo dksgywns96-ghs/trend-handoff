@@ -1,0 +1,53 @@
+{
+ "note": "총괄 비서 1 전체 기간 되짚기 진행 기록(규칙 9). 덩어리마다 바로 고침. 다시 시작하면 done 에 있는 것은 건너뜀.",
+ "updated_at": "2026-12-14T14:00+09:00",
+ "bilibili": {
+  "weekly": {
+   "file": "market_ext/bilibili_weekly_archive.json",
+   "first_num": 250,
+   "done_nums": [
+    250,
+    251,
+    252,
+    253
+   ],
+   "next_num": 254,
+   "chunk": 10
+  },
+  "history": {
+   "done": false
+  },
+  "up_top": {
+   "done_accounts": [],
+   "per_account": 30,
+   "chunk": 5
+  },
+  "baida": {
+   "years_done": []
+  }
+ },
+ "douyin": {
+  "file": "market_ext/douyin_alltime_archive.json",
+  "profiles": {
+   "done_accounts": [],
+   "per_account": 30,
+   "chunk": 5
+  },
+  "topics_done": [],
+  "annual_report_years_done": []
+ },
+ "blocked": [
+  {
+   "at": "2026-12-08T19:40+09:00",
+   "site": "bilibili",
+   "where": "weekly?num=250",
+   "what": "그림 클릭 캡차"
+  },
+  {
+   "at": "2026-12-14T14:00+09:00",
+   "site": "bilibili",
+   "where": "weekly?num=254",
+   "what": "페이지가 \"第 - 期\" 빈 화면 + 캡차 요소(그림 클릭 캡차와 같은 모양) · 풀지 않고 멈춤"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "url": "https://www.youtube.com/shorts/A70jyPG9yhE",
+ "platform": "YouTube",
+ "title": "My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough for the big kid field",
+ "account": "BullyJuice",
+ "secs": 41,
+ "model": "gemini-flash-latest",
+ "took_s": 60,
+ "tokens": {
+  "in": 4051,
+  "out": 356
+ },
+ "at": "2026-12-14T15:39:18",
+ "title_only": {
+  "ko_title": "아들이 필드골을 차고 싶어 했는데 세 살 발로는 큰 아이용 필드가 너무 멀었어요",
+  "what": "세 살 아들이 미식축구 필드골 킥을 시도하는 육아 일상 영상으로 보입니다. 계정은 BullyJuice입니다.",
+  "why": "조회수 약 2,840만, 좋아요 약 16.6만으로 쇼츠 목록 미국·영국·일본·브라질 순위권(일본 1위)에 올랐습니다.",
+  "context": "필드골은 미식축구에서 공을 차서 골대 사이로 넣어 득점하는 플레이입니다. 영상 내용은 제목 외에는 확실하지 않음.",
+  "genre": "기타"
+ },
+ "vision": {
+  "what": "아빠와 어린 아들이 미식축구 연습을 하다가 어른용 골대가 너무 높아 실망하자, 드론 배송으로 어린이용 골대를 받아 성공시키는 영상입니다.\n가족의 훈훈한 훈련 과정과 아마존 프라임 에어 배송을 결합한 연출이 담겨 있습니다.",
+  "hook_3s": "가방 안에서 축구공을 꺼내더니 가방 속에서 어린 아들이 쏙 튀어나오는 유쾌한 연출",
+  "genre": "방송·스포츠",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "실제 인물들이 야외 잔디밭과 집 마당에서 미식축구 연습 및 조립을 진행하는 실사 촬영 영상입니다."
+  },
+  "characters_ip_memes": [
+   "아마존 프라임(Amazon Prime / Prime Air 드론)",
+   "윌슨(Wilson) 미식축구공"
+  ],
+  "sound": {
+   "speech": "대화는 거의 없으며 웃음소리와 골 성공 시 환호성 위주",
+   "music": "경쾌하고 활기찬 비트의 배경음악과 공 차는 소리 및 효과음",
+   "mood": "훈훈함"
+  },
+  "format": "브랜디드 숏폼 영상",
+  "length_note": "약 42초 길이로 실패-배송-재도전-성공으로 이어지는 기승전결 구조"
+ }
+}

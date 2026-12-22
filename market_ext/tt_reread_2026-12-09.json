@@ -1,0 +1,354 @@
+{
+ "read_at": "2026-12-09T08:53+09:00",
+ "source": "yt-dlp(계정 추적 맥 · 공개 정보 · 쿠키 X)",
+ "rule": "vosscore · buzzlytics TikTok 주간 최신 파일의 @작성자/video/번호 · 순위 순 합쳐 20개까지 · 하루 1번 · 5~9초 쉼 · 막힘 2번이면 그날 멈춤",
+ "items": {
+  "7715653287764102431": {
+   "url": "https://www.tiktok.com/@ishowspeed/video/7715653287764102431",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:40+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 1,
+     "views": 66100000,
+     "likes": 11900000,
+     "posted": "2026-12-05"
+    },
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 2,
+     "views": 58000000,
+     "likes": null,
+     "posted": null
+    }
+   },
+   "error": "ERROR: [TikTok] 7715653287764102431: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.s"
+  },
+  "7714392424071630094": {
+   "url": "https://www.tiktok.com/@khaby.lame/video/7714392424071630094",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:41+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 1,
+     "views": 86100000,
+     "likes": null,
+     "posted": null
+    }
+   },
+   "error": "ERROR: [TikTok] 7714392424071630094: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 20001 milliseconds. See https://curl.se"
+  },
+  "7715697126772198695": {
+   "url": "https://www.tiktok.com/@axel_dudee/video/7715697126772198695",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:41+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 2,
+     "views": 54400000,
+     "likes": 7400000,
+     "posted": "2026-12-05"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715697126772198695: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20003 milliseconds. See https://curl.s"
+  },
+  "7715807271749553414": {
+   "url": "https://www.tiktok.com/@sabah/video/7715807271749553414",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:42+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 3,
+     "views": 19700000,
+     "likes": 453000,
+     "posted": "2026-12-05"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715807271749553414: Unable to download webpage: Failed to perform, curl: (28) Operation too slow. Less than 1 bytes/sec transferred the last 40"
+  },
+  "7714290953221098770": {
+   "url": "https://www.tiktok.com/@ideralves1/video/7714290953221098770",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:42+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 3,
+     "views": 24300000,
+     "likes": null,
+     "posted": null
+    }
+   },
+   "error": "ERROR: [TikTok] 7714290953221098770: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7715737135311129876": {
+   "url": "https://www.tiktok.com/@rickhairstudio/video/7715737135311129876",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:43+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 4,
+     "views": 9800000,
+     "likes": 397800,
+     "posted": "2026-12-05"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715737135311129876: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20000 milliseconds. See https://curl.s"
+  },
+  "7714651985550527764": {
+   "url": "https://www.tiktok.com/@dubbers17/video/7714651985550527764",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:43+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 4,
+     "views": 12500000,
+     "likes": 1300000,
+     "posted": "2026-12-02"
+    }
+   },
+   "error": "ERROR: [TikTok] 7714651985550527764: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7715998726996626740": {
+   "url": "https://www.tiktok.com/@junglworld/video/7715998726996626740",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:44+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 5,
+     "views": 4800000,
+     "likes": 583400,
+     "posted": "2026-12-06"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715998726996626740: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7714450830065257742": {
+   "url": "https://www.tiktok.com/@mikaylanogueira/video/7714450830065257742",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:44+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 5,
+     "views": 11100000,
+     "likes": 891000,
+     "posted": "2026-12-01"
+    }
+   },
+   "error": "ERROR: [TikTok] 7714450830065257742: Unable to download webpage: Failed to perform, curl: (28) Operation too slow. Less than 1 bytes/sec transferred the last 40"
+  },
+  "7715556447043538183": {
+   "url": "https://www.tiktok.com/@yanepridumaluser/video/7715556447043538183",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:45+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 6,
+     "views": 7200000,
+     "likes": 1700000,
+     "posted": "2026-12-04"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715556447043538183: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 20002 milliseconds. See https://curl.se"
+  },
+  "7714059894126611726": {
+   "url": "https://www.tiktok.com/@charlidamelio/video/7714059894126611726",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:46+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 6,
+     "views": 5200000,
+     "likes": 841000,
+     "posted": "2026-11-30"
+    }
+   },
+   "error": "ERROR: [TikTok] 7714059894126611726: 7714059894126611726: Error reading response: Failed to perform, curl: (28) Operation too slow. Less than 1 bytes/sec transf"
+  },
+  "7715470691558018337": {
+   "url": "https://www.tiktok.com/@stellllz99/video/7715470691558018337",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:47+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 7,
+     "views": 3700000,
+     "likes": 716900,
+     "posted": "2026-12-04"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715470691558018337: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7714428612379823399": {
+   "url": "https://www.tiktok.com/@evening.eva/video/7714428612379823399",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:48+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 7,
+     "views": 4600000,
+     "likes": 631000,
+     "posted": "2026-12-01"
+    }
+   },
+   "error": "ERROR: [TikTok] 7714428612379823399: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20002 milliseconds. See https://curl.s"
+  },
+  "7715132668161166631": {
+   "url": "https://www.tiktok.com/@hamiltonxvz/video/7715132668161166631",
+   "views": 4300000,
+   "likes": 1300000,
+   "published": "2026-12-04",
+   "read_at": "2026-12-09T08:48+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 8,
+     "views": 3600000,
+     "likes": 1100000,
+     "posted": "2026-12-03"
+    }
+   }
+  },
+  "7713979741656632606": {
+   "url": "https://www.tiktok.com/@espn/video/7713979741656632606",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:49+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 8,
+     "views": 3600000,
+     "likes": 510000,
+     "posted": "2026-11-30"
+    }
+   },
+   "error": "ERROR: [TikTok] 7713979741656632606: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 20002 milliseconds. See https://curl.se"
+  },
+  "7715274805221559566": {
+   "url": "https://www.tiktok.com/@harmoniveronica7/video/7715274805221559566",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:49+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 9,
+     "views": 3100000,
+     "likes": 692500,
+     "posted": "2026-12-04"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715274805221559566: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7714106875842743566": {
+   "url": "https://www.tiktok.com/@nypost/video/7714106875842743566",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:50+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 9,
+     "views": 2900000,
+     "likes": 238000,
+     "posted": "2026-11-30"
+    }
+   },
+   "error": "ERROR: [TikTok] 7714106875842743566: Unable to download webpage: Failed to perform, curl: (28) Resolving timed out after 20002 milliseconds. See https://curl.se"
+  },
+  "7715576558827719975": {
+   "url": "https://www.tiktok.com/@daysoum.a/video/7715576558827719975",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:50+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 10,
+     "views": 1100000,
+     "likes": 430800,
+     "posted": "2026-12-04"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715576558827719975: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7715507678621158669": {
+   "url": "https://www.tiktok.com/@mariahcrose/video/7715507678621158669",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:51+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 10,
+     "views": 2600000,
+     "likes": 352000,
+     "posted": "2026-12-04"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715507678621158669: Unable to download webpage: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.s"
+  },
+  "7715866123828317462": {
+   "url": "https://www.tiktok.com/@ayzanmusicofficial/video/7715866123828317462",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-09T08:52+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 11,
+     "views": 657100,
+     "likes": 74900,
+     "posted": "2026-12-05"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715866123828317462: Unable to download webpage: Failed to perform, curl: (28) Operation too slow. Less than 1 bytes/sec transferred the last 40"
+  }
+ },
+ "blocked": null
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.ghs.market-upload</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/caffeinate</string>
+		<string>-i</string>
+		<string>/opt/homebrew/bin/python3</string>
+		<string>-B</string>
+		<string>/Users/anhyojun/Downloads/트렌드 분석/keyword_rank/market_upload.py</string>
+	</array>
+	<key>WatchPaths</key>
+	<array>
+		<string>/Users/anhyojun/Downloads/트렌드 분석/market_ext</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StartInterval</key>
+	<integer>1800</integer>
+	<key>ThrottleInterval</key>
+	<integer>60</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/anhyojun/Library/Logs/market-upload.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/anhyojun/Library/Logs/market-upload.log</string>
+</dict>
+</plist>

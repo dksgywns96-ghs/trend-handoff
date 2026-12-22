@@ -1,0 +1,23 @@
+{
+ "updated": "2026-12-21T16:13:47+09:00",
+ "from": "account_tracker scene_ai.memo_terms_write",
+ "note": "레퍼런스 메모에서 밈 · 유행으로 말한 낱말 · 구(우리 팀 영상 제외 · 사실 확인 전 후보)",
+ "terms": [
+  {
+   "term": "problem and solution",
+   "video": "DgKBb5GRs7P",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgKBb5GRs7P/",
+   "at": "2026-12-21T16:08:39+09:00",
+   "memo_excerpt": "요즘 problem and solution 주제가 밈처럼 번지는 듯함."
+  },
+  {
+   "term": "퐁크",
+   "video": "ZtaA-dBBKr8",
+   "platform": "youtube",
+   "url": "https://www.youtube.com/watch?v=ZtaA-dBBKr8",
+   "at": "2026-12-21T11:42:54+09:00",
+   "memo_excerpt": "퐁크 밈에 쓰기 적합한 영상"
+  }
+ ]
+}

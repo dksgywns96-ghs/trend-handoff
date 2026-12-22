@@ -1,0 +1,1591 @@
+{
+ "source": "netflix",
+ "label": "Netflix 주간 Top 10",
+ "url": "https://www.netflix.com/tudum/top10",
+ "fetched_at": "2026-12-21T10:04:18+09:00",
+ "kind": "ip",
+ "origin": "Netflix Top 10 (official tudum files)",
+ "week": "2026-12-13",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Bad Day",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 1,
+    "views": "23500000"
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Dr. Seuss' The Grinch",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 19,
+    "views": "17200000"
+   }
+  },
+  {
+   "rank": 3,
+   "name": "In a Holidaze",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 2,
+    "views": "11500000"
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Steps",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 4,
+    "views": "5700000"
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Nobody",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 2,
+    "views": "5500000"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Gifted",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 3,
+    "views": "5000000"
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Guarding Stars",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 4,
+    "views": "4200000"
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Shrek",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 20,
+    "views": "3700000"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "The Peanuts Movie",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 1,
+    "views": "3600000"
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Super Mario Galaxy Movie",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (English)",
+    "season": null,
+    "weeks": 2,
+    "views": "3600000"
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Proxies",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 1,
+    "views": "9200000"
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Scene",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 2,
+    "views": "5100000"
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Permafrost",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 1,
+    "views": "3000000"
+   }
+  },
+  {
+   "rank": 4,
+   "name": "The Hunchback, Soul of Paris",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 3,
+    "views": "2700000"
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Secrets",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 2,
+    "views": "2600000"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Hope",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 1,
+    "views": "2100000"
+   }
+  },
+  {
+   "rank": 7,
+   "name": "The Christmas Switch",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 5,
+    "views": "2000000"
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Prahaar - The Nikam Story",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 1,
+    "views": "1800000"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "John Doe",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 1,
+    "views": "1500000"
+   }
+  },
+  {
+   "rank": 10,
+   "name": "Drishyam: The Conclusion",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "Films (Non-English)",
+    "season": null,
+    "weeks": 3,
+    "views": "1500000"
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Trinity",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "Trinity: Season 1",
+    "weeks": 2,
+    "views": "8500000"
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Pride and Prejudice",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "Pride and Prejudice: Limited Series",
+    "weeks": 2,
+    "views": "8100000"
+   }
+  },
+  {
+   "rank": 3,
+   "name": "The Murder of JonBenét Ramsey",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "The Murder of JonBenét Ramsey: Limited Series",
+    "weeks": 1,
+    "views": "7900000"
+   }
+  },
+  {
+   "rank": 4,
+   "name": "The Hunting Wives",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "The Hunting Wives: Season 2",
+    "weeks": 3,
+    "views": "3900000"
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Selling Sunset",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "Selling Sunset: Season 10",
+    "weeks": 1,
+    "views": "3500000"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+    "weeks": 1,
+    "views": "3100000"
+   }
+  },
+  {
+   "rank": 7,
+   "name": "The Hunting Wives",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "The Hunting Wives: Season 1",
+    "weeks": 7,
+    "views": "3100000"
+   }
+  },
+  {
+   "rank": 8,
+   "name": "The Body",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "The Body: Season 1",
+    "weeks": 5,
+    "views": "2900000"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Raw",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "Raw: December 7, 2026",
+    "weeks": 1,
+    "views": "2300000"
+   }
+  },
+  {
+   "rank": 10,
+   "name": "From",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (English)",
+    "season": "From: Season 1",
+    "weeks": 5,
+    "views": "2200000"
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Grifters",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "Grifters: Season 1",
+    "weeks": 1,
+    "views": "6000000"
+   }
+  },
+  {
+   "rank": 2,
+   "name": "The December Breeze",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "The December Breeze: Season 1",
+    "weeks": 1,
+    "views": "3000000"
+   }
+  },
+  {
+   "rank": 3,
+   "name": "The Riot",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "The Riot: Season 1",
+    "weeks": 1,
+    "views": "2900000"
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Gift",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "Gift: Limited Series",
+    "weeks": 1,
+    "views": "2000000"
+   }
+  },
+  {
+   "rank": 5,
+   "name": "O Saathi Re: The Shape of Desire",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "O Saathi Re: The Shape of Desire: Season 1",
+    "weeks": 1,
+    "views": "2000000"
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Tantara",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "Tantara: Limited Series",
+    "weeks": 1,
+    "views": "1900000"
+   }
+  },
+  {
+   "rank": 7,
+   "name": "HONEY TRAP",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "HONEY TRAP: Season 1",
+    "weeks": 2,
+    "views": "1700000"
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Alicia's Law",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "Alicia's Law: Season 1",
+    "weeks": 5,
+    "views": "1400000"
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Fool Night",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "Fool Night: Season 1",
+    "weeks": 2,
+    "views": "1400000"
+   }
+  },
+  {
+   "rank": 10,
+   "name": "Toos: The Van der Valk Kidnapping",
+   "region": "GLOBAL",
+   "url": "https://www.netflix.com/tudum/top10",
+   "extra": {
+    "category": "TV (Non-English)",
+    "season": "Toos: The Van der Valk Kidnapping: Limited Series",
+    "weeks": 3,
+    "views": "1300000"
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Bad Day",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Rio 2",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Real Steel",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Rio",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Proxies",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Surf's Up",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 7,
+   "name": "In a Holidaze",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Ferdinand",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 9
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Steps",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 4
+   }
+  },
+  {
+   "rank": 10,
+   "name": "Dr. Seuss' The Grinch",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 13
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Grifters",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "Grifters: Season 1",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Trinity",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "Trinity: Season 1",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Pride and Prejudice",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "Pride and Prejudice: Limited Series",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "The Chosen",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "The Chosen: Season 6",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Stranded with my Mother-in-Law",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "Stranded with my Mother-in-Law: Season 4",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 7,
+   "name": "The Body",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "The Body: Season 1",
+    "weeks": 5
+   }
+  },
+  {
+   "rank": 8,
+   "name": "The Riot",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "The Riot: Season 1",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Power",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "Power: Season 1",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Murder of JonBenét Ramsey",
+   "region": "BR",
+   "url": "https://www.netflix.com/tudum/top10/brazil",
+   "extra": {
+    "category": "TV",
+    "season": "The Murder of JonBenét Ramsey: Limited Series",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 1,
+   "name": "My Crazy Feminist Girlfriend",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 2,
+   "name": "#Iwilltellyouthetruth",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 3,
+   "name": "The Roundup: No Way Out",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Himeanole",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Sisu: Road to Revenge",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 6,
+   "name": "One Year to Live, Buy a Man",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 6
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Bad Day",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Flight Risk",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 9,
+   "name": "I Don't Know You,",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Back of Shadow",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 1,
+   "name": "HONEY TRAP",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "HONEY TRAP: Season 1",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Extraordinary Attorney Minami",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "Extraordinary Attorney Minami: Season 1",
+    "weeks": 8
+   }
+  },
+  {
+   "rank": 3,
+   "name": "LOST10",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "LOST10: Season 1",
+    "weeks": 9
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Fool Night",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "Fool Night: Season 1",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 5,
+   "name": "The Apothecary Diaries",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "The Apothecary Diaries: Season 3",
+    "weeks": 10
+   }
+  },
+  {
+   "rank": 6,
+   "name": "SixTONES MILESixTONES (STADIUM)",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "SixTONES MILESixTONES (STADIUM): Season 1",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Vivant",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "Vivant: (2023)",
+    "weeks": 22
+   }
+  },
+  {
+   "rank": 8,
+   "name": "PoliticaLupin",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "PoliticaLupin: Season 1",
+    "weeks": 9
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Firefly Wedding",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "Firefly Wedding: Season 1",
+    "weeks": 8
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Ramparts of Ice",
+   "region": "JP",
+   "url": "https://www.netflix.com/tudum/top10/japan",
+   "extra": {
+    "category": "TV",
+    "season": "The Ramparts of Ice: Season 2",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Hope",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 2,
+   "name": "OK! Madam: Bon Voyage",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 3,
+   "name": "The Journey to Gyeong-ju",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Spider-Man: Brand New Day",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Nobody",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 5
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Possible Love",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 6
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Christmas Carol",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 6
+   }
+  },
+  {
+   "rank": 8,
+   "name": "V",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Steps",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 4
+   }
+  },
+  {
+   "rank": 10,
+   "name": "How to Train Your Dragon",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Tantara",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Tantara: Limited Series",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Good Partner",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Good Partner: Season 2",
+    "weeks": 4
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Gift",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Gift: Limited Series",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "100 Days of Deception",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "100 Days of Deception: Limited Series",
+    "weeks": 10
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Nine to Six",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Nine to Six: Season1",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 6,
+   "name": "The Blue Road",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "The Blue Road: Limited Series",
+    "weeks": 4
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Sword & Silence",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Sword & Silence: Season 1",
+    "weeks": 5
+   }
+  },
+  {
+   "rank": 8,
+   "name": "I am Solo",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "I am Solo: Part 34",
+    "weeks": 10
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Special Ops: Lioness",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Special Ops: Lioness: Season 1",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 10,
+   "name": "Good Partner",
+   "region": "KR",
+   "url": "https://www.netflix.com/tudum/top10/south-korea",
+   "extra": {
+    "category": "TV",
+    "season": "Good Partner: Season 1",
+    "weeks": 13
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Bad Day",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Dr. Seuss' The Grinch",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 29
+   }
+  },
+  {
+   "rank": 3,
+   "name": "In a Holidaze",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Love Actually",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 10
+   }
+  },
+  {
+   "rank": 5,
+   "name": "The Holiday",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 13
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Tyson Fury",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Nobody",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 5
+   }
+  },
+  {
+   "rank": 8,
+   "name": "How the Grinch Stole Christmas",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 26
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Nativity!",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 21
+   }
+  },
+  {
+   "rank": 10,
+   "name": "That Christmas",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 16
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Pride and Prejudice",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "Pride and Prejudice: Limited Series",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 2,
+   "name": "The Murder of JonBenét Ramsey",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "The Murder of JonBenét Ramsey: Limited Series",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Trinity",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "Trinity: Season 1",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Selling Sunset",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "Selling Sunset: Season 10",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 5,
+   "name": "The Hunting Wives",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "The Hunting Wives: Season 1",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 6,
+   "name": "The Hunting Wives",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "The Hunting Wives: Season 2",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 7,
+   "name": "The Nightmare Neighbour Next Door",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "The Nightmare Neighbour Next Door: Season 7",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 8,
+   "name": "From",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "From: Season 1",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 9,
+   "name": "Danny Go!",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "Danny Go!: Season 3",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 10,
+   "name": "Black Doves",
+   "region": "GB",
+   "url": "https://www.netflix.com/tudum/top10/united-kingdom",
+   "extra": {
+    "category": "TV",
+    "season": "Black Doves: Season 2",
+    "weeks": 6
+   }
+  },
+  {
+   "rank": 1,
+   "name": "Dr. Seuss' The Grinch",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Bad Day",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Gifted",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 4,
+   "name": "In a Holidaze",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 5,
+   "name": "The Peanuts Movie",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 6,
+   "name": "The Super Mario Galaxy Movie",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Shrek",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 24
+   }
+  },
+  {
+   "rank": 8,
+   "name": "The Kitchen",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 9,
+   "name": "The Secret Life of Bees",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 10,
+   "name": "Shrek 2",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "Films",
+    "season": null,
+    "weeks": 11
+   }
+  },
+  {
+   "rank": 1,
+   "name": "The Murder of JonBenét Ramsey",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "The Murder of JonBenét Ramsey: Limited Series",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Trinity",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "Trinity: Season 1",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 3,
+   "name": "The Hunting Wives",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "The Hunting Wives: Season 2",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Pride and Prejudice",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "Pride and Prejudice: Limited Series",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Selling Sunset",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "Selling Sunset: Season 10",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Collect & Praise",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "Collect & Praise: Season 1",
+    "weeks": 2
+   }
+  },
+  {
+   "rank": 7,
+   "name": "Raw",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "Raw: December 7, 2026",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Danny Go!",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "Danny Go!: Season 3",
+    "weeks": 3
+   }
+  },
+  {
+   "rank": 9,
+   "name": "2 Broke Girls",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "2 Broke Girls: Season 1",
+    "weeks": 1
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Hunting Wives",
+   "region": "US",
+   "url": "https://www.netflix.com/tudum/top10/united-states",
+   "extra": {
+    "category": "TV",
+    "season": "The Hunting Wives: Season 1",
+    "weeks": 9
+   }
+  }
+ ]
+}

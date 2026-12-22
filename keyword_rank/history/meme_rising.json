@@ -1,0 +1,1006 @@
+{
+ "asked_on": "2026-12-22",
+ "terms": {
+  "オギーとコキブリたち": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "애니메이션 시리즈 '오기와 바퀴벌레들' 이름. 새해 인사 문구와 함께 올라옴",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "minivlog": {
+   "meme": false,
+   "kind": "format",
+   "meaning": "짧은 일상 브이로그 영상에 붙는 장르 태그. 확산 근거는 한 채널에 집중",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "freefire": {
+   "meme": false,
+   "meaning": "게임 이름이 태그로 쓰인 것",
+   "at": "2026-12-16"
+  },
+  "lovestory": {
+   "meme": false,
+   "meaning": "사랑 이야기라는 일반 단어로 영상 소재를 설명하는 말",
+   "at": "2026-12-16"
+  },
+  "lego": {
+   "meme": false,
+   "meaning": "레고 장난감 이름이 태그로 쓰인 것",
+   "at": "2026-12-16"
+  },
+  "shortanimation": {
+   "meme": false,
+   "meaning": "짧은 애니메이션이라는 일반 설명 태그",
+   "at": "2026-12-16"
+  },
+  "dailyvlog": {
+   "meme": false,
+   "kind": "format",
+   "meaning": "일상을 찍은 브이로그 장르 태그. 여러 계정이 쓰지만 형식 이름일 뿐",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "tiktokvideo": {
+   "meme": false,
+   "meaning": "틱톡 영상이라는 출처 표시용 일반 태그",
+   "at": "2026-12-16"
+  },
+  "oggy": {
+   "meme": false,
+   "meaning": "애니 시리즈 오기(Oggy) 이름이 태그로 쓰인 것",
+   "at": "2026-12-16"
+  },
+  "オギーとコギブリたち": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "'오기와 바퀴벌레들'의 다른 표기. 새해 인사와 시리즈 클립에 붙음",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "bestscene": {
+   "meme": false,
+   "meaning": "영화 명장면을 모아 올리는 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "umbrella": {
+   "meme": false,
+   "meaning": "우산 소재 영상 제목에 쓰인 일반 단어",
+   "at": "2026-12-16"
+  },
+  "holidays": {
+   "meme": false,
+   "meaning": "연휴·명절을 뜻하는 일반 단어",
+   "at": "2026-12-16"
+  },
+  "rakshabandhan": {
+   "meme": false,
+   "meaning": "인도 명절 라크샤 반단을 축하하는 영상 태그",
+   "at": "2026-12-16"
+  },
+  "schooltest": {
+   "meme": true,
+   "meaning": "캐릭터가 학교 시험에서 커닝하거나 낙제하는 로블록스 애니 상황극",
+   "at": "2026-12-16"
+  },
+  "typography": {
+   "meme": true,
+   "meaning": "노래에 맞춰 글자가 움직이는 모션그래픽 편집 스타일 영상",
+   "at": "2026-12-16"
+  },
+  "students": {
+   "meme": false,
+   "meaning": "학생 일상을 다루는 영상에 붙는 일반 태그",
+   "at": "2026-12-16"
+  },
+  "upsidedown": {
+   "meme": true,
+   "meaning": "화면이나 사물을 거꾸로 뒤집어 보여주는 업사이드다운 챌린지·연출 영상",
+   "at": "2026-12-16"
+  },
+  "caughtcheating": {
+   "meme": false,
+   "meaning": "바람피우다 들키는 상황을 다룬 일반 표현",
+   "at": "2026-12-16"
+  },
+  "epic": {
+   "meme": false,
+   "meaning": "대단하다는 뜻의 일반 단어",
+   "at": "2026-12-16"
+  },
+  "backtoschool": {
+   "meme": false,
+   "meaning": "새 학기 시즌을 다루는 일반 말, 광고·학교 소재 영상",
+   "at": "2026-12-16"
+  },
+  "teacher": {
+   "meme": false,
+   "meaning": "선생님 관련 일반 단어, 학교 소재 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "mograph": {
+   "meme": false,
+   "meaning": "모션 그래픽 영상을 뜻하는 일반 기술 용어, 마인크래프트 편집 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "motiongraphics": {
+   "meme": false,
+   "meaning": "글자와 도형을 움직이게 만든 영상 기법 이름, 마인크래프트 편집 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "drone": {
+   "meme": false,
+   "meaning": "드론 영상이나 FPV 비행 영상, VFX 영상에 붙는 일반 단어",
+   "at": "2026-12-16"
+  },
+  "cheater": {
+   "meme": false,
+   "meaning": "반칙하는 사람이라는 일반 단어, 케빈 시리즈 제목에 나옴",
+   "at": "2026-12-16"
+  },
+  "classroom": {
+   "meme": false,
+   "meaning": "교실이라는 일반 단어, 학교 상황 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "exam": {
+   "meme": false,
+   "meaning": "시험이라는 일반 단어, 학교 상황 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "theusa": {
+   "meme": false,
+   "meaning": "미국이라는 나라 이름, 월드컵 경기나 국가 캐릭터 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "thementalist": {
+   "meme": false,
+   "meaning": "드라마 멘탈리스트 작품 이름, 패트릭 제인 장면 편집 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "patrickjane": {
+   "meme": false,
+   "meaning": "멘탈리스트 패트릭 제인 장면을 편집해 올리는 팬 에딧 영상 형식",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "hongkong": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "blue": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "animatedmovie": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "happywan": {
+   "meme": false,
+   "meaning": "Higgsfield의 Happy Wan 기능으로 만든 AI 영상에 붙는 태그",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "mecore": {
+   "meme": true,
+   "meaning": "'나 완전 이래' 식으로 캐릭터 장면에 공감을 붙이는 ~core 유행 태그",
+   "at": "2026-12-16"
+  },
+  "horrorgames": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "ghostbusters": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "student": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "isway": {
+   "meme": false,
+   "meaning": "'This is way too ~' 식으로 과장해 말하는 제목 문구, 근거 약함",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "backroom": {
+   "meme": true,
+   "meaning": "인터넷 괴담 '백룸' 분위기의 끝없는 빈 방 공포 영상·게임·애니",
+   "at": "2026-12-16"
+  },
+  "oldschool": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "animeedit": {
+   "meme": false,
+   "meaning": "애니 장면을 음악에 맞춰 편집한 짧은 팬 편집 영상",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "mukbanganimation": {
+   "meme": true,
+   "meaning": "음식 먹는 모습을 보여주는 먹방을 애니메이션으로 만든 영상",
+   "at": "2026-12-16"
+  },
+  "ragdoll": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "iceage": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "scienceexperiments": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "natal": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "tortoise": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "연애의조건": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "hanumanji": {
+   "meme": false,
+   "meaning": "힌두교 신 하누만 관련 영상에 붙는 이름 태그",
+   "at": "2026-12-16"
+  },
+  "escola": {
+   "meme": false,
+   "meaning": "포르투갈어로 학교라는 일반 단어",
+   "at": "2026-12-16"
+  },
+  "marvelstudios": {
+   "meme": false,
+   "meaning": "영화 제작사 이름",
+   "at": "2026-12-16"
+  },
+  "ferrari": {
+   "meme": false,
+   "meaning": "자동차 브랜드 이름",
+   "at": "2026-12-16"
+  },
+  "silverpalace": {
+   "meme": false,
+   "meaning": "게임 이름 Silver Palace 관련 영상 태그",
+   "at": "2026-12-16"
+  },
+  "laughter": {
+   "meme": false,
+   "meaning": "웃음이라는 일반 단어, 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "comedyshorts": {
+   "meme": false,
+   "meaning": "코미디 쇼츠라는 일반 장르 이름",
+   "at": "2026-12-16"
+  },
+  "babygirl": {
+   "meme": false,
+   "meaning": "여자 아기나 딸 영상에 붙는 일반 단어",
+   "at": "2026-12-16"
+  },
+  "thewitcher": {
+   "meme": false,
+   "meaning": "게임 시리즈 The Witcher 작품 이름",
+   "at": "2026-12-16"
+  },
+  "cricket": {
+   "meme": false,
+   "meaning": "스포츠 크리켓, 곤충 귀뚜라미 일반 단어",
+   "at": "2026-12-16"
+  },
+  "sprinkles": {
+   "meme": false,
+   "meaning": "카툰네트워크 작품 홍보용 태그(호날두 짤 영상에 붙음)",
+   "at": "2026-12-16"
+  },
+  "zenitsu": {
+   "meme": false,
+   "meaning": "귀멸의 칼날 캐릭터 이름",
+   "at": "2026-12-16"
+  },
+  "trabzonspor": {
+   "meme": false,
+   "meaning": "튀르키예 축구팀 이름",
+   "at": "2026-12-16"
+  },
+  "cinematicedits": {
+   "meme": false,
+   "meaning": "영화 장면을 극적으로 편집한 영상에 붙는 태그",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "srilankantiktok": {
+   "meme": false,
+   "meaning": "스리랑카 틱톡 지역 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "funnybaby": {
+   "meme": false,
+   "meaning": "아기가 나오는 웃긴 영상에 붙는 일반 태그",
+   "at": "2026-12-16"
+  },
+  "daisy": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "trendingonshorts": {
+   "meme": false,
+   "meaning": "쇼츠 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "redbull": {
+   "meme": false,
+   "meaning": "레드불 브랜드 이름(익스트림 스포츠 영상)",
+   "at": "2026-12-16"
+  },
+  "роблокс": {
+   "meme": false,
+   "meaning": "러시아어로 로블록스, 게임 이름",
+   "at": "2026-12-16"
+  },
+  "소맥거핀": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "christmasgiftideas": {
+   "meme": false,
+   "meaning": "크리스마스 선물 아이디어를 소개하는 일반 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "heartwarming": {
+   "meme": false,
+   "meaning": "훈훈하고 따뜻한 영상에 붙는 일반 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "lifestyle": {
+   "meme": false,
+   "meaning": "일상이나 생활 영상에 붙는 일반 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "indianfood": {
+   "meme": false,
+   "meaning": "인도 음식 먹방이나 레시피 영상에 붙는 일반 단어",
+   "at": "2026-12-16"
+  },
+  "blooper": {
+   "meme": false,
+   "meaning": "촬영 중 실수나 NG 장면을 담은 영상에 붙는 일반 태그",
+   "at": "2026-12-16"
+  },
+  "thewitcher4": {
+   "meme": false,
+   "meaning": "게임 이름이라 밈이 아님. 게임 어워드와 게임 화면 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "minecraftsounds": {
+   "meme": false,
+   "meaning": "마인크래프트 효과음이 어떻게 만들어지는지 보여주는 영상",
+   "at": "2026-12-16"
+  },
+  "sherubhaiai": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "dogmom": {
+   "meme": false,
+   "meaning": "강아지를 키우는 보호자 영상에 붙는 일반 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "gothamchess": {
+   "meme": false,
+   "meaning": "체스 유튜버 채널 이름을 단 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "istanbul": {
+   "meme": false,
+   "meaning": "도시 이름(이스탄불)",
+   "at": "2026-12-16"
+  },
+  "moviescenes": {
+   "meme": false,
+   "meaning": "영화 장면 클립에 붙는 일반 태그",
+   "at": "2026-12-16"
+  },
+  "jimcarrey": {
+   "meme": false,
+   "meaning": "배우 이름(짐 캐리)",
+   "at": "2026-12-16"
+  },
+  "robloxrant": {
+   "meme": true,
+   "meaning": "로블록스 관련 불만이나 의견을 빠르게 쏟아내는 쇼츠 형식",
+   "at": "2026-12-16"
+  },
+  "babymonkey": {
+   "meme": false,
+   "meaning": "아기 원숭이를 담은 일반 동물 영상 태그",
+   "at": "2026-12-16"
+  },
+  "punchthemonkey": {
+   "meme": false,
+   "meaning": "화제가 된 아기 원숭이 펀치의 이름, 사건·동물 이름",
+   "at": "2026-12-16"
+  },
+  "letmein": {
+   "meme": false,
+   "meaning": "문 열어달라고 두드리는 상황을 그린 애니메이션 제목",
+   "at": "2026-12-16"
+  },
+  "leftout": {
+   "meme": false,
+   "meaning": "소외된 상황을 다룬 일반 표현",
+   "at": "2026-12-16"
+  },
+  "感動する話": {
+   "meme": false,
+   "meaning": "일본어 '감동 실화' 태그, 실화 기반 감동 이야기 영상에 붙음",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "freefireindia": {
+   "meme": false,
+   "meaning": "Free Fire 게임 인도 서버 관련 영상 이름",
+   "at": "2026-12-16"
+  },
+  "theater": {
+   "meme": false,
+   "meaning": "일반 단어(극장), 밈 근거 없음",
+   "at": "2026-12-16"
+  },
+  "laliga": {
+   "meme": false,
+   "meaning": "스페인 축구 리그 이름",
+   "at": "2026-12-16"
+  },
+  "phoebe": {
+   "meme": false,
+   "meaning": "명조(Wuthering Waves) 캐릭터 이름",
+   "at": "2026-12-16"
+  },
+  "ghosttrain": {
+   "meme": false,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "strongerthanyou": {
+   "meme": true,
+   "meaning": "언더테일 팬 애니메이션 패러디에서 '나는 너보다 강해' 대사를 쓰는 형식",
+   "at": "2026-12-16"
+  },
+  "whatsappstatus": {
+   "meme": false,
+   "meaning": "짧은 영상을 왓츠앱 상태용으로 올릴 때 붙이는 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "pawpatrol": {
+   "meme": false,
+   "meaning": "포 패트롤 작품/IP 이름",
+   "at": "2026-12-16"
+  },
+  "eating": {
+   "meme": false,
+   "meaning": "먹는 영상에 붙는 일반 단어 태그",
+   "at": "2026-12-16"
+  },
+  "dicechallenge": {
+   "meme": true,
+   "meaning": "주사위를 굴려 나온 대로 음식을 먹는 먹방 챌린지",
+   "at": "2026-12-16"
+  },
+  "dailyshorts": {
+   "meme": false,
+   "meaning": "노출용 일반 해시태그",
+   "at": "2026-12-16"
+  },
+  "bambulab": {
+   "meme": false,
+   "meaning": "3D 프린터 브랜드 이름",
+   "at": "2026-12-16"
+  },
+  "catsofinstagram": {
+   "meme": false,
+   "meaning": "고양이 영상에 붙이는 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "islamicvideo": {
+   "meme": false,
+   "meaning": "이슬람 영상에 붙이는 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "tamilshorts": {
+   "meme": false,
+   "meaning": "타밀어 쇼츠에 붙이는 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "mrwpnz": {
+   "meme": false,
+   "meaning": "애니 시리즈 캐릭터 이름 (팬아트 대상)",
+   "at": "2026-12-16"
+  },
+  "rippunch": {
+   "meme": false,
+   "meaning": "원숭이 펀치의 죽음을 추모하는 애니메이션 편집 영상 태그",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "baddays": {
+   "meme": false,
+   "meaning": "일반 표현이고 영화 홍보 문구에 쓰임",
+   "at": "2026-12-16"
+  },
+  "othervsme": {
+   "meme": true,
+   "meaning": "다른 사람과 나를 비교하는 밈 영상 형식으로 보이나 확실하지 않음",
+   "at": "2026-12-16"
+  },
+  "marvelcinematicuniverse": {
+   "meme": false,
+   "meaning": "마블 영화 시리즈 이름",
+   "at": "2026-12-16"
+  },
+  "beşiktaş": {
+   "meme": false,
+   "meaning": "터키 축구 구단 이름, 노출용 해시태그",
+   "at": "2026-12-16"
+  },
+  "showoff": {
+   "meme": false,
+   "meaning": "일반 영어 표현, 유행 형식 아님",
+   "at": "2026-12-16"
+  },
+  "pc방먹방": {
+   "meme": true,
+   "meaning": "PC방에서 음식 먹는 상황을 그린 먹방 만화 영상",
+   "at": "2026-12-16"
+  },
+  "playingcards": {
+   "meme": false,
+   "meaning": "일반 단어, 마술·카드 관련 영상에 붙음",
+   "at": "2026-12-16"
+  },
+  "missingpiece": {
+   "meme": false,
+   "meaning": "노래 제목과 일반 문구",
+   "at": "2026-12-16"
+  },
+  "batrakov": {
+   "meme": false,
+   "meaning": "축구 선수 이름",
+   "at": "2026-12-16"
+  },
+  "leader": {
+   "meme": false,
+   "meaning": "일반 단어, 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "otaku": {
+   "meme": false,
+   "meaning": "오래된 일반 용어, 애니 팬을 뜻하는 태그",
+   "at": "2026-12-16"
+  },
+  "vexedits": {
+   "meme": false,
+   "meaning": "편집 채널 이름과 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "lovefamily": {
+   "meme": false,
+   "meaning": "노출용 태그",
+   "at": "2026-12-16"
+  },
+  "srilanka": {
+   "meme": false,
+   "meaning": "스리랑카 지역 이름으로 붙는 일반 지역 태그",
+   "at": "2026-12-16"
+  },
+  "anuradhaperera": {
+   "meme": false,
+   "meaning": "스리랑카 가수/인물 이름",
+   "at": "2026-12-16"
+  },
+  "akedits": {
+   "meme": false,
+   "meaning": "영화 명장면을 편집해 올리는 영상에 붙는 편집 태그",
+   "at": "2026-12-16",
+   "by": "손으로 뺌: 계정 · 도구 · 편집자 태그 · 사건 · 조각 말"
+  },
+  "silverpalacelaunch": {
+   "meme": false,
+   "meaning": "Silver Palace 관련 작품 출시 태그로 보임",
+   "at": "2026-12-16"
+  },
+  "명탐정코난": {
+   "meme": false,
+   "meaning": "애니메이션 작품 이름",
+   "at": "2026-12-16"
+  },
+  "1millionviews": {
+   "meme": false,
+   "meaning": "조회수 100만 달성을 알리는 노출용 태그",
+   "at": "2026-12-16"
+  },
+  "bambulabp3c": {
+   "meme": false,
+   "meaning": "3D 프린터 제품 모델명",
+   "at": "2026-12-16"
+  },
+  "missme": {
+   "meme": false,
+   "meaning": "노래 제목이나 일반 문구로 쓰임",
+   "at": "2026-12-16"
+  },
+  "mario": {
+   "meme": false,
+   "meaning": "마리오 캐릭터 이름. 애니메이션 쇼츠에 붙는 IP 이름",
+   "at": "2026-12-17"
+  },
+  "savagemum": {
+   "meme": true,
+   "meaning": "무서운 캐릭터가 아프리카 가정집에 들어오는 풍자 코미디 애니메이션 시리즈",
+   "at": "2026-12-17"
+  },
+  "tobeymaguire": {
+   "meme": false,
+   "meaning": "배우 이름. 어벤져스 예고편 관련 제목에 쓰임",
+   "at": "2026-12-17"
+  },
+  "christmasmovie": {
+   "meme": false,
+   "meaning": "크리스마스 영화라는 일반 장르 이름",
+   "at": "2026-12-17"
+  },
+  "trickshot": {
+   "meme": false,
+   "meaning": "묘기 샷이라는 오래된 일반 장르 이름",
+   "at": "2026-12-17"
+  },
+  "painting": {
+   "meme": false,
+   "meaning": "그림 그리기라는 일반 단어",
+   "at": "2026-12-17"
+  },
+  "musica": {
+   "meme": false,
+   "meaning": "스페인어로 음악이라는 일반 단어. 노출용 태그",
+   "at": "2026-12-17"
+  },
+  "rivals": {
+   "meme": false,
+   "meaning": "로블록스 게임 이름. 게임 플레이 애니메이션에 붙음",
+   "at": "2026-12-17"
+  },
+  "bluelock": {
+   "meme": false,
+   "meaning": "블루 락 애니메이션 작품 이름",
+   "at": "2026-12-17"
+  },
+  "dunpigeffect": {
+   "meme": true,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-17"
+  },
+  "snowman": {
+   "meme": false,
+   "meaning": "눈사람 관련 일반 단어로, 크리스마스·겨울 영상에 붙는 태그",
+   "at": "2026-12-18"
+  },
+  "richvspoor": {
+   "meme": true,
+   "meaning": "부자와 가난한 사람을 비교하는 상황극 영상 형식",
+   "at": "2026-12-18"
+  },
+  "strap": {
+   "meme": false,
+   "meaning": "함정을 뜻하는 일반 단어로, 캐릭터가 함정에 빠지는 영상에 붙음",
+   "at": "2026-12-18"
+  },
+  "melaniemartinez": {
+   "meme": false,
+   "meaning": "가수 이름으로, 노래·가사 영상에 붙는 태그",
+   "at": "2026-12-18"
+  },
+  "ageverification": {
+   "meme": false,
+   "meaning": "로블록스 나이 인증 채팅 업데이트 관련 뉴스성 말",
+   "at": "2026-12-18"
+  },
+  "civilwar": {
+   "meme": false,
+   "meaning": "내전이라는 일반 단어로, 역사·영화·애니 영상 제목에 쓰임",
+   "at": "2026-12-18"
+  },
+  "minecraftedit": {
+   "meme": true,
+   "meaning": "마인크래프트 화면으로 노래에 맞춰 만든 편집 영상 형식",
+   "at": "2026-12-18"
+  },
+  "listeningto": {
+   "meme": true,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-18"
+  },
+  "pets": {
+   "meme": false,
+   "meaning": "반려동물을 뜻하는 일반 단어로, 동물 영상에 붙는 노출용 태그",
+   "at": "2026-12-18"
+  },
+  "jvke": {
+   "meme": false,
+   "meaning": "가수 이름으로, 노래 곡에 맞춘 애니메이션·편집 영상에 붙는 태그",
+   "at": "2026-12-18"
+  },
+  "entertainment": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "애니메이션 'My Ghost Friend' 영상에 붙는 노출용 태그",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "rumi": {
+   "meme": false,
+   "meaning": "케이팝 데몬 헌터스 캐릭터 이름, 밈 형식 아님",
+   "at": "2026-12-19"
+  },
+  "worldcup": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "월드컵 관련 경기·노래·케이크 영상에 붙는 사건 이름",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "eşreftek": {
+   "meme": false,
+   "meaning": "드라마 속 인물 이름, 밈 형식 아님",
+   "at": "2026-12-19"
+  },
+  "gachalife": {
+   "meme": false,
+   "meaning": "게임·앱 이름, 오래된 일반 장르 태그",
+   "at": "2026-12-19"
+  },
+  "hard": {
+   "meme": false,
+   "meaning": "노출용 일반 단어 태그, 특정 형식 아님",
+   "at": "2026-12-19"
+  },
+  "goldstar": {
+   "meme": true,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-19"
+  },
+  "tomholland": {
+   "meme": false,
+   "meaning": "배우 이름, 웃는 영상 밈일 수 있으나 사람 이름 단독",
+   "at": "2026-12-19"
+  },
+  "italy": {
+   "meme": false,
+   "meaning": "국가 이름, 국가 의인화 영상에 붙는 일반 단어",
+   "at": "2026-12-19"
+  },
+  "beatit": {
+   "meme": false,
+   "meaning": "일반 표현이자 마이클 잭슨 노래 제목",
+   "at": "2026-12-19"
+  },
+  "süperlig": {
+   "meme": false,
+   "meaning": "튀르키예 축구 1부 리그 이름으로, 밈 형식이 아님",
+   "at": "2026-12-20"
+  },
+  "iphone": {
+   "meme": false,
+   "meaning": "제품 이름(아이폰)이라 밈 형식이 아님",
+   "at": "2026-12-20"
+  },
+  "милота": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "러시아어로 '귀여움'. 고양이 영상에 붙는 노출용 태그",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "superidol": {
+   "meme": true,
+   "meaning": "확실하지 않음",
+   "at": "2026-12-20"
+  },
+  "galaxys26": {
+   "meme": false,
+   "meaning": "삼성 스마트폰 제품 이름이며 광고성 제목이 대부분임",
+   "at": "2026-12-20"
+  },
+  "minecraftskin": {
+   "meme": false,
+   "meaning": "게임 속 캐릭터 외형 이름으로, 밈 형식이 아님",
+   "at": "2026-12-20"
+  },
+  "charliebrown": {
+   "meme": false,
+   "meaning": "만화 캐릭터 이름(IP)이라 밈 형식이 아님",
+   "at": "2026-12-20"
+  },
+  "jokes": {
+   "meme": false,
+   "meaning": "'농담'이라는 일반 단어이자 노출용 태그",
+   "at": "2026-12-20"
+  },
+  "snoopy": {
+   "meme": false,
+   "meaning": "캐릭터 이름(IP)이라 밈 형식이 아님",
+   "at": "2026-12-20"
+  },
+  "snoopdogg": {
+   "meme": false,
+   "meaning": "사람 이름(가수)이라 밈 형식이 아님",
+   "at": "2026-12-20"
+  },
+  "goodluck": {
+   "meme": true,
+   "kind": "meme",
+   "meaning": "'구독하면 7년간 행운' 문구를 단 춤 영상. 확실하지 않음",
+   "at": "2026-12-21",
+   "def": 2,
+   "team_try": "",
+   "try_at": "2026-12-21"
+  },
+  "streamer": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "스트리머 관련 클립·게임 영상에 붙는 평범한 낱말 태그",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "dadandson": {
+   "meme": true,
+   "meaning": "아빠와 아들의 일상 갈등을 웃기게 그린 가족 콩트·애니메이션 밈 영상",
+   "at": "2026-12-21"
+  },
+  "parents": {
+   "meme": false,
+   "meaning": "부모 관련 일반 단어이자 공감용 태그",
+   "at": "2026-12-21"
+  },
+  "truefriendship": {
+   "meme": true,
+   "meaning": "친구 사이의 의리를 보여주는 영상에 붙는 제목 문구",
+   "at": "2026-12-21"
+  },
+  "gumball": {
+   "meme": false,
+   "meaning": "애니메이션 작품 이름(검정고무신 아닌 거검볼 IP) 또는 일반 단어",
+   "at": "2026-12-21"
+  },
+  "digitalcircussideshow": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "디지털 서커스(TADC)의 미니시리즈 '사이드쇼' 작품 이름",
+   "at": "2026-12-21",
+   "def": 2
+  },
+  "giantfilm": {
+   "meme": false,
+   "meaning": "영화 제목과 일반 설명문, 유행 형식 아님",
+   "at": "2026-12-21"
+  },
+  "animationreel": {
+   "meme": true,
+   "meaning": "짧은 애니메이션 장면 모음 영상에 붙는 형식 태그",
+   "at": "2026-12-21"
+  },
+  "running": {
+   "meme": false,
+   "meaning": "달리기 일반 단어이자 노출용 태그",
+   "at": "2026-12-21"
+  },
+  "kling45": {
+   "meme": true,
+   "kind": "meme",
+   "meaning": "Kling 4.5 AI 도구로 만든 애니메이션 쇼츠에 붙이는 태그 (여러 계정이 같은 형식 사용)",
+   "at": "2026-12-22",
+   "def": 2,
+   "team_try": "이 밈은 우리 애니 · 만화풍 쇼츠 영상에 같은 태그를 붙여 써 볼 수 있어요.",
+   "try_at": "2026-12-22"
+  },
+  "schoollife": {
+   "meme": true,
+   "kind": "meme",
+   "meaning": "90년대 학창시절 추억을 공감 소재로 다루는 짧은 영상에 붙는 태그",
+   "at": "2026-12-22",
+   "def": 2,
+   "team_try": "이 밈은 우리 스토리형 쇼츠 영상에 학창시절 공감 이야기로 써 볼 수 있어요.",
+   "try_at": "2026-12-22"
+  },
+  "chainsawman": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "체인소맨 작품 이름. 코스프레·패러디 영상에 붙는 작품 태그",
+   "at": "2026-12-22",
+   "def": 2
+  },
+  "wuwa": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "게임 명조(Wuthering Waves) 줄임말. 캐릭터 상황극 영상에 붙는 게임 태그",
+   "at": "2026-12-22",
+   "def": 2
+  },
+  "twitchclips": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "트위치 방송 클립 영상에 붙는 노출용 태그",
+   "at": "2026-12-22",
+   "def": 2
+  },
+  "xhtiktok": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "제목 없이 노출용으로 붙이는 태그. 확실하지 않음",
+   "at": "2026-12-22",
+   "def": 2
+  },
+  "seedance26": {
+   "meme": false,
+   "kind": "format",
+   "meaning": "Seedance 2.6 AI 도구로 만든 영상에 붙는 제작 도구 태그",
+   "at": "2026-12-22",
+   "def": 2
+  },
+  "schoolcrush": {
+   "meme": true,
+   "kind": "meme",
+   "meaning": "학교 배경 짝사랑·드라마 설정의 애니메이션 영상에 붙는 태그. 확실하지 않음",
+   "at": "2026-12-22",
+   "def": 2,
+   "team_try": "이 밈은 우리 애니 · 만화풍 쇼츠 영상에 학교 짝사랑 이야기로 써 볼 수 있어요.",
+   "try_at": "2026-12-22"
+  },
+  "bachpan": {
+   "meme": true,
+   "kind": "meme",
+   "meaning": "어린 시절 형제·가족 에피소드를 코믹하게 다룬 인도식 영상에 붙는 태그",
+   "at": "2026-12-22",
+   "def": 2,
+   "team_try": "이 밈은 우리 스토리형 쇼츠 영상에 어린 시절 가족 에피소드로 써 볼 수 있어요.",
+   "try_at": "2026-12-22"
+  },
+  "ミニオンズ": {
+   "meme": false,
+   "kind": "generic",
+   "meaning": "미니언즈 영화 이름. 영화 관련 영상에 붙는 작품 태그",
+   "at": "2026-12-22",
+   "def": 2
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "at": "2026-12-22T10:10",
+ "recall": "recall_2026-12-21.json",
+ "rate": 77,
+ "checked": 30,
+ "found": 23,
+ "seedsMissing": [
+  "dqCGNrQ6N_o",
+  "vS8BYQWDlJM",
+  "i5G0qYx9_kY"
+ ],
+ "wide": {
+  "sample": 100,
+  "pool": 1361,
+  "found": 49,
+  "rate": 49,
+  "missing": [
+   {
+    "id": "letzD_C_D38",
+    "views": 121200000,
+    "month": "2026-12",
+    "src": "chartslist_youtube_shorts_global"
+   },
+   {
+    "id": "TjY5HC52pBU",
+    "views": 67573551,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "VfDuI8vif9s",
+    "views": 57360628,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "iFmr4i2EAB4",
+    "views": 56236221,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "vdA36LS3lNI",
+    "views": 55933503,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "gPRE0ll0eQ0",
+    "views": 55563267,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "iTAhIhK9Ez0",
+    "views": 54057249,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "WCV4MnYeyIk",
+    "views": 51878832,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "Gs2iW2DVUbQ",
+    "views": 48918333,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "4HOjUfI8hMg",
+    "views": 47500000,
+    "month": "2026-12",
+    "src": "chartslist_youtube_shorts_global"
+   },
+   {
+    "id": "oWINotoafIA",
+    "views": 47224658,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "8hkhkRsPu9U",
+    "views": 46700000,
+    "month": "2026-12",
+    "src": "chartslist_youtube_shorts_global"
+   },
+   {
+    "id": "eDRsAT8tZQc",
+    "views": 45982774,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "4rwVmVCK3qY",
+    "views": 45001398,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "gjUDrbMu7_s",
+    "views": 44801547,
+    "month": "2026-11",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "NO1dkOTUp8Y",
+    "views": 43155436,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "jbgD-2zTFRI",
+    "views": 42970648,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "j3s4B5mFnyU",
+    "views": 42500000,
+    "month": "2026-12",
+    "src": "chartslist_youtube_shorts_global"
+   },
+   {
+    "id": "2DmgI5x6VCE",
+    "views": 41804199,
+    "month": "2026-12",
+    "src": "vosscore_youtube_monthly"
+   },
+   {
+    "id": "nXrnjDFXnFw",
+    "views": 41800000,
+    "month": "2026-12",
+    "src": "chartslist_youtube_shorts_global"
+   }
+  ]
+ },
+ "proposal": "대조율 80% 미만 → 바깥 큰 영상은 다음 빌드에서 후보(길 o)로 직접 확인돼요. 다음날도 80% 미만이면 '전 세계' 검색 구간을 4 → 8개로 나누는 안(목록 하나 +800 · 이번 달만)을 총괄에 제안"
+}

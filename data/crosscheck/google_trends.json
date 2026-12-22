@@ -1,0 +1,1084 @@
+{
+ "source": "google_trends",
+ "label": "Google 인기 검색어",
+ "url": "https://trends.google.com/trending",
+ "fetched_at": "2026-12-21T10:04:16+09:00",
+ "kind": "search",
+ "origin": "Google Trends RSS",
+ "failed_regions": [],
+ "items": [
+  {
+   "rank": 1,
+   "name": "인터엑스",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:00:00 -0800",
+    "news": [
+     {
+      "title": "유난히 추웠던 연말 공모주 시장…인터엑스 등 4곳 상장하며 마무리",
+      "url": "https://www.mt.co.kr/stock/2026/12/20/2026121813360287335",
+      "source": "머니투데이"
+     },
+     {
+      "title": "제조 AI 플랫폼 앞세운 인터엑스, 코스닥 입성",
+      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01410406645680816",
+      "source": "마켓인"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "name": "안랩",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:00:00 -0800",
+    "news": [
+     {
+      "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
+      "url": "https://stock.mk.co.kr/news/view/1220864",
+      "source": "매일경제 마켓"
+     },
+     {
+      "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
+      "url": "https://www.sedaily.com/article/20129033",
+      "source": "서울경제"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "name": "중국",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 15:50:00 -0800",
+    "news": [
+     {
+      "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
+      "url": "https://www.yna.co.kr/view/AKR20261220031200083",
+      "source": "연합뉴스"
+     },
+     {
+      "title": "“중국과의 협력 피할 수 없어”…치열한 미·중 기술 경쟁, 한국 ‘어찌할꼬’",
+      "url": "https://www.hani.co.kr/arti/international/china/1292822.html",
+      "source": "한겨레"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "name": "저축",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 15:40:00 -0800",
+    "news": [
+     {
+      "title": "\"연말 확인 필수\" 은퇴자가 챙겨야 할 절세 혜택 4",
+      "url": "https://bravo.etoday.co.kr/view/atc_view/20777",
+      "source": "이투데이"
+     },
+     {
+      "title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
+      "url": "https://www.etnews.com/20261221000041",
+      "source": "전자신문"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "name": "우회전",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 15:40:00 -0800",
+    "news": [
+     {
+      "title": "경찰, 어린이 사망사고 잇따르자 우회전 일시정지 집중단속",
+      "url": "https://www.yna.co.kr/view/AKR20261220058100004",
+      "source": "연합뉴스"
+     },
+     {
+      "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
+      "url": "https://www.kyeonggi.com/article/20261221580002",
+      "source": "경기일보"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "name": "광주시",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 15:30:00 -0800",
+    "news": [
+     {
+      "title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
+      "url": "https://www.yna.co.kr/view/AKR20261221027300054",
+      "source": "연합뉴스"
+     },
+     {
+      "title": "[인터뷰] 손훈모 순천시장, “미래산업 ·교통·생태로 순천 도약”...국고확보 총력전",
+      "url": "https://www.etoday.co.kr/news/view/2663229",
+      "source": "이투데이"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "name": "rattle",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 15:30:00 -0800",
+    "news": [
+     {
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "source": "The New Stack"
+     },
+     {
+      "title": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
+      "url": "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/",
+      "source": "MLQ.ai"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "name": "청원경찰",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 15:20:00 -0800",
+    "news": [
+     {
+      "title": "세아이 엄마, 정부대전청사 첫 여성 청원경찰 대장 됐다",
+      "url": "https://www.donga.com/news/People/article/all/20261220/135235038/2",
+      "source": "동아일보"
+     },
+     {
+      "title": "세 아이 엄마 35세 김유진, 정부종합청사 첫 여성 청원경찰 대장 됐다",
+      "url": "https://www.news1.kr/local/moi/6392457",
+      "source": "뉴스1"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "name": "매일경제신문",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 15:20:00 -0800",
+    "news": [
+     {
+      "title": "음식료품 소비도 줄였다‥소매판매 28개월 만에 최대폭 감소",
+      "url": "https://imnews.imbc.com/news/2026/econo/article/10001994_36932.html",
+      "source": "MBC 뉴스"
+     },
+     {
+      "title": "“여보, 3년 된 패딩 올해 한 번만 더 입자”…얼어붙은 소비심리에 지갑 ‘꽁꽁’",
+      "url": "https://stock.mk.co.kr/news/view/1220929",
+      "source": "매일경제 마켓"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "name": "klasemen deportivo vs real madrid",
+   "region": "KR",
+   "url": "https://trends.google.com/trending?geo=KR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 15:10:00 -0800",
+    "news": []
+   }
+  },
+  {
+   "rank": 1,
+   "name": "nfl standings cowboys",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "20000+",
+    "started": "Sun, 20 Dec 2026 16:50:00 -0800",
+    "news": [
+     {
+      "title": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+      "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "source": "ESPN"
+     },
+     {
+      "title": "Cowboys WR George Pickens benched for opening series vs. Rams",
+      "url": "https://www.dallasnews.com/sports/cowboys/article/cowboys-wr-george-pickens-benched-opening-series-22590585.php",
+      "source": "Dallas News"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "name": "broncos nfl standings",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "200000+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+      "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+      "source": "ESPN"
+     },
+     {
+      "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+      "source": "CBS Sports"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "name": "nfl standings rams",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "5000+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Where are the Rams in the NFC Wild Card standings after Week 15?",
+      "url": "https://sports.yahoo.com/nfl/articles/where-rams-nfc-wild-card-003117457.html",
+      "source": "Yahoo Sports"
+     },
+     {
+      "title": "NFC playoff picture: Where the Rams are in the NFC Wild Card standings right now",
+      "url": "https://www.turfshowtimes.com/los-angeles-rams-nfl-playoffs/157238/nfc-playoff-picture-rams-wild-card-standings-week-15",
+      "source": "Turf Show Times"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "name": "netflix thriller streaming charts",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Netflix's (Very) R-Rated 8-Part Thriller Remains One of the Biggest Shows on Streaming",
+      "url": "https://movieweb.com/the-body-netflix-nielsen-ratings-december-2026/",
+      "source": "MovieWeb"
+     },
+     {
+      "title": "Netflix drama series ‘The Body’ draws protests",
+      "url": "https://www.osvnews.com/netflix-drama-series-the-body-draws-protests/",
+      "source": "OSV News"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "name": "lions schedule",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "2000+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "INACTIVES: Lions at Vikings",
+      "url": "https://www.detroitlions.com/news/inactives-lions-at-vikings-vaki-pacheco-miller",
+      "source": "Detroit Lions"
+     },
+     {
+      "title": "Lions rookie Keith Abney active against Vikings",
+      "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
+      "source": "The Detroit News"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "name": "franklin arias",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "How Red Sox's Franklin Arias Could Change Plans for Boston",
+      "url": "https://nesn.com/boston-red-sox/news/how-red-soxs-franklin-arias-could-change-plans-boston/5a6e38c515cd88fb2c393c92",
+      "source": "NESN"
+     },
+     {
+      "title": "Red Sox's Franklin Arias Hype Just Got a Major Boost",
+      "url": "https://sports.yahoo.com/mlb/articles/red-soxs-franklin-arias-hype-131123380.html",
+      "source": "Yahoo Sports"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "name": "skip bayless",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Despite loss, Curt Cignetti and Indiana are here to stay",
+      "url": "https://www.espn.com/college-football/story/_/id/50831941/indiana-hoosiers-curt-cignetti-cfp",
+      "source": "ESPN"
+     },
+     {
+      "title": "'Totally out of bounds': Joel Klatt bashes Paul Finebaum over Indiana take",
+      "url": "https://sports.yahoo.com/college-football/articles/totally-bounds-joel-klatt-bashes-000018647.html",
+      "source": "Yahoo Sports"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "name": "south carolina vs notre dame",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "20000+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "Despite Hannah Hidalgo heroics, Notre Dame falls to USC for first loss of season",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50836666/notre-dame-loses-usc-hannah-hidalgo-heroics",
+      "source": "ESPN"
+     },
+     {
+      "title": "Players Era Showcase: USC survives Hannah Hidalgo, South Carolina gets title game revenge and Texas escapes late Duke comeback",
+      "url": "https://sports.yahoo.com/womens-college-basketball/article/players-era-showcase-usc-survives-hannah-hidalgo-south-carolina-gets-title-game-revenge-and-texas-escapes-late-duke-comeback-062100934.html",
+      "source": "Yahoo Sports"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "name": "nfl games tonight",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "50000+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+      "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+      "source": "ESPN"
+     },
+     {
+      "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
+      "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
+      "source": "NFL.com"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "name": "russo brothers",
+   "region": "US",
+   "url": "https://trends.google.com/trending?geo=US",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+      "source": "Variety"
+     },
+     {
+      "title": "Sebastian Stan, Letitia Wright Say Russo Brothers Gave Them Conflicting Directions",
+      "url": "https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright/",
+      "source": "TheWrap"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 1,
+   "name": "車フロントガラス凍結防止",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": []
+   }
+  },
+  {
+   "rank": 2,
+   "name": "小遣い",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "「小遣いは月2万円、ランチは自分で作った握り飯を持参…」役職定年で〈年収920万円から640万円に減った〉58歳元課長、言い返せなかった「妻の正論」（THE GOLD ONLINE（ゴールドオンライン））",
+      "url": "https://news.yahoo.co.jp/articles/91d5ff30a81c45c9bced8e34bc049d0301e1a097",
+      "source": "Yahoo!ニュース"
+     },
+     {
+      "title": "役職定年で年収280万円減 58歳元課長が妻に言い返せず (2026年12月21日掲載)",
+      "url": "https://news.livedoor.com/topics/detail/33111514/",
+      "source": "ライブドアニュース"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "name": "バックス 対 ウォリアーズ",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Warriors and Bucks Agreed to a Trade Ahead of Steph Curry Extension",
+      "url": "https://athlonsports.com/nba/golden-state-warriors/steph-curry-warriors-monta-ellis-trade-bucks-2012-44-million-extension",
+      "source": "Athlon Sports"
+     },
+     {
+      "title": "Bucks try to snap six-game losing streak vs. Warriors",
+      "url": "https://sports.yahoo.com/nba/articles/bucks-try-snap-six-game-235436436.html",
+      "source": "Yahoo Sports"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "name": "ニデック 株価",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "ニデック･監査意見はまたも｢不表明｣…それでも｢AI特需｣で業績改善･株価は上昇､株式市場は異常慣れ？",
+      "url": "https://toyokeizai.net/articles/-/967913?display=b",
+      "source": "東洋経済オンライン"
+     },
+     {
+      "title": "ニデック、終わり見えぬ監査 PwC要求は徹底か過大か",
+      "url": "https://www.nikkei.com/article/DGXZQOUB1737Q0X11C26A2000000/",
+      "source": "日本経済新聞"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "name": "ちとせ研究所",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "NEDO、バイオ企業のちとせ研究所に民事再生申し立て 委託事業で虚偽",
+      "url": "https://www.nikkei.com/article/DGXZQOUC200M10Q6A221C2000000/",
+      "source": "日本経済新聞"
+     },
+     {
+      "title": "NEDOが、ちとせ研究所に対し民事再生法の適用を申し立てたことを公表（帝国データバンク）",
+      "url": "https://news.yahoo.co.jp/articles/5a8aa9788f2196b70ef09b86f337e103d5a21d5d",
+      "source": "Yahoo!ニュース"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "name": "nhkドラマ",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 16:20:00 -0800",
+    "news": [
+     {
+      "title": "史上最高のNHKドラマは？ 近年を代表する傑作（1）父を突然亡くし、母は車いす生活に…壮絶な家族もの（映画チャンネル）",
+      "url": "https://news.yahoo.co.jp/articles/f371c0dd526b7b80a8ed47b7122207903b9a064c",
+      "source": "Yahoo!ニュース"
+     },
+     {
+      "title": "もっとも面白い2020年以降に生まれたNHKドラマは？ 珠玉の名作5選（3ページ目）",
+      "url": "https://eigachannel.jp/drama/263939/3/",
+      "source": "映画チャンネル"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "name": "j2リーグ",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:20:00 -0800",
+    "news": [
+     {
+      "title": "J1クラブが大注目！？ J2で輝きを放つ選手（5）高校日本一から27日後にプロデビュー！ 高卒1年目で副主将を任された逸材",
+      "url": "https://news.yahoo.co.jp/articles/a9c31bcc462f5b4c50d14c09b2a20af3a6afce8a",
+      "source": "Yahoo!ニュース"
+     },
+     {
+      "title": "J1クラブが大注目！？ J2で輝きを放つ選手5人（2ページ目）",
+      "url": "https://www.footballchannel.jp/2026/12/18/post1062921/2/",
+      "source": "フットボールチャンネル"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "name": "セブンティーンアイス",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:20:00 -0800",
+    "news": [
+     {
+      "title": "セブンティーンアイスの魅力、何に最もひかれますか？",
+      "url": "https://news.yahoo.co.jp/polls/79861",
+      "source": "Yahoo!ニュース"
+     },
+     {
+      "title": "なぜ高校に「セブンティーンアイス」？　校内の自販機が3倍超に増えた理由（1/6） | 経済 ねとらぼ",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/4136796/",
+      "source": "ねとらぼ"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "name": "し",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:20:00 -0800",
+    "news": [
+     {
+      "title": "白髪染めを卒業して2年、50代女性がイメチェンしたら…… 「本当にカッコイイ」「想像以上に素敵になった」（ねとらぼ）",
+      "url": "https://news.yahoo.co.jp/articles/19be6d6ad9d0430090d3842984bbab4344b01015",
+      "source": "Yahoo!ニュース"
+     },
+     {
+      "title": "小学生から白髪に悩んでいた50代女性→“若作りしない”メイクしたら…… 驚きの姿に「ゴージャスでお綺麗」「若く見えます」",
+      "url": "https://news.infoseek.co.jp/article/itmedia_nlab_4148219/",
+      "source": "Infoseek"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "name": "税制改正大綱",
+   "region": "JP",
+   "url": "https://trends.google.com/trending?geo=JP",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:10:00 -0800",
+    "news": [
+     {
+      "title": "「強い経済」の実現と社会課題に対応令和9年度税制改正大綱が決定 | 政策 | ニュース",
+      "url": "https://www.jimin.jp/news/policy/214884.html",
+      "source": "自由民主党"
+     },
+     {
+      "title": "国内線の航空機燃料税、引き上げ3年先送りへ 与党税制改正大綱（Aviation Wire）",
+      "url": "https://news.yahoo.co.jp/articles/6b8db92806d312c835c8ccca105b1b1c9a8c834c",
+      "source": "Yahoo!ニュース"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 1,
+   "name": "primeiro-ministro de israel",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "'Não cederemos', diz primeiro-ministro de Israel após manifestações convocadas por Netanyahu terminarem em caos",
+      "url": "https://oglobo.globo.com/mundo/noticia/2026/12/20/nao-cederemos-diz-primeiro-ministro-de-israel-apos-manifestacoes-convocadas-por-netanyahu-terminarem-em-caos.ghtml",
+      "source": "O GLOBO"
+     },
+     {
+      "title": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
+      "source": "Folha de S.Paulo"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "name": "robert downey jr.",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Before Marvel, Robert Downey Jr. And Marisa Tomei Starred In A '90s Rom-Com Together",
+      "url": "https://www.imdb.com/news/ni66161880/?ref_=tt_nwr_1",
+      "source": "IMDb"
+     },
+     {
+      "title": "Tim Allen Has A Surprising Idea For A Shifting Gears Marvel Cameo I'm Obsessed With",
+      "url": "https://www.yahoo.com/entertainment/tv/articles/tim-allen-surprising-idea-shifting-232100280.html",
+      "source": "Yahoo"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "name": "tele sena",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Tele Sena: confira o resultado deste domingo (20/12)",
+      "url": "https://diariodonordeste.verdesmares.com.br/loterias/tele-sena-confira-o-resultado-deste-domingo-2012-1.3812906",
+      "source": "Diário do Nordeste"
+     },
+     {
+      "title": "Resultado da Tele Sena de Natal 2026: números e prêmios do 4º sorteio",
+      "url": "https://www.opovo.com.br/noticias/economia/loteria/2026/12/20/resultado-da-tele-sena-de-natal-2026-numeros-e-premios-do-4-sorteio.html",
+      "source": "O POVO"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "name": "cleveland cavaliers",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Jazz vs Cavaliers LIVE, Score Updates, Stats and NBA Play-by-Play (90-88)",
+      "url": "https://www.vavel.com/en-us/nba/2026/12/20/1284655-jazz-vs-cavaliers-live-score-updates-stats-and-nba-play-by-play.html",
+      "source": "VAVEL.com"
+     },
+     {
+      "title": "3 Players the Cavs Must Contain to Pick Up Pivotal Win Against Jazz",
+      "url": "https://www.si.com/nba/cavaliers/onsi/3-players-the-cavs-must-contain-to-pick-up-pivotal-win-against-jazz-01ma8b54jfrf",
+      "source": "Sports Illustrated"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "name": "los angeles rams x dallas cowboys",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "Cowboys vs. Rams Predictions, Player Props & Best Bets",
+      "url": "https://news.bet365.com/en-us/article/nfl-cowboys-rams-predictions-player-props-odds/2026122012380123207",
+      "source": "bet365"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "name": "quem ganhou o the voice brasil 2026",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "Amadeu Brutus vence o ‘The Voice Brasil 2026′; veja vídeos e músicas",
+      "url": "https://www.estadao.com.br/cultura/musica/amadeu-brutus-vence-o-the-voice-brasil-2026-veja-videos-e-musicas/",
+      "source": "Estadão"
+     },
+     {
+      "title": "Amadeu Brutus vence o The Voice Brasil 2026",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/amadeu-brutus-vence-o-the-voice-brasil-2026",
+      "source": "SBT News"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "name": "obituário",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "Empresário Joreslau Storer Marques morre aos 72 anos em PG; veja o Obituário desta sexta",
+      "url": "https://dcmais.com.br/ponta-grossa/empresario-joreslau-storer-marques-morre-aos-72-anos-em-pg-veja-o-obituario-desta-sexta/",
+      "source": "Diário dos Campos"
+     },
+     {
+      "title": "Falecimentos: obituário deste domingo (20) - aRede",
+      "url": "https://arede.info/obituario/700550/falecimentos-obituario-deste-domingo-20",
+      "source": "aRede"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "name": "caio dantas",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:30:00 -0800",
+    "news": [
+     {
+      "title": "Náutico anuncia contratação do atacante Caio Dantas",
+      "url": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/18/nautico-anuncia-contratacao-do-atacante-caio-dantas.ghtml",
+      "source": "ge"
+     },
+     {
+      "title": "Campeão olímpico em 2016 ao lado de Douglas Santos, Zeca comenta relação com lateral ex-Náutico",
+      "url": "https://www.folhape.com.br/esportes/campeao-olimpico-em-2016-ao-lado-de-douglas-santos-zeca-comenta/530483/",
+      "source": "Folha PE"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "name": "celtics x pistons",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 16:10:00 -0800",
+    "news": [
+     {
+      "title": "Boston Celtics x Detroit Pistons: horário e onde assistir ao vivo pela NBA",
+      "url": "https://www.itatiaia.com.br/esportes/basquete/nba/boston-celtics-x-detroit-pistons-horario-e-onde-assistir-ao-vivo-pela-nba/",
+      "source": "Rádio Itatiaia"
+     },
+     {
+      "title": "Palpite Boston Celtics x Detroit Pistons - NBA, 20/12/2026",
+      "url": "https://www.sportytrader.com/pt-br/palpites/boston-celtics-detroit-pistons-395725/",
+      "source": "SportyTrader"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "name": "serra de são vicente",
+   "region": "BR",
+   "url": "https://trends.google.com/trending?geo=BR",
+   "extra": {
+    "traffic": "2000+",
+    "started": "Sun, 20 Dec 2026 16:10:00 -0800",
+    "news": [
+     {
+      "title": "Serra de São Vicente tem interdição para retirada de gás de caminhão que pegou fogo na BR-364",
+      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/serra-de-sao-vicente-tem-interdicao-para-retirada-de-gas-de-caminhao-que-pegou-fogo-na-br-364.ghtml",
+      "source": "G1"
+     },
+     {
+      "title": "Após vazamento de gás e incêndio, Serra de São Vicente terá tráfego restrito",
+      "url": "https://www.vgnoticias.com.br/cidades/apos-vazamento-de-gas-e-incendio-serra-de-sao-vicente-tera-trafego-restrito/156755",
+      "source": "VG Notícias"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 1,
+   "name": "hawks vs thunder",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 16:50:00 -0800",
+    "news": [
+     {
+      "title": "Oklahoma City Thunder vs Atlanta Hawks Prediction, Picks & Odds | NBA Sunday",
+      "url": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-atlanta-hawks-prediction-odds-6019979/",
+      "source": "Sportsgambler"
+     },
+     {
+      "title": "It’s all in the family as cousins clash in Thunder-Hawks matchup",
+      "url": "https://www.joxfm.com/2026/12/20/its-all-in-the-family-as-cousins-clash-in-thunder-hawks-matchup/",
+      "source": "WJOX-FM"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "name": "eurostar cyber attack",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:40:00 -0800",
+    "news": [
+     {
+      "title": "Eurostar hit by cyber attack",
+      "url": "https://www.telegraph.co.uk/business/2026/12/20/eurostar-hit-by-cyber-attack/",
+      "source": "The Telegraph"
+     },
+     {
+      "title": "Eurostar is second train company in a week to be hacked",
+      "url": "https://www.thetimes.com/uk/transport/article/eurostar-train-company-hacked-brblrpph2",
+      "source": "The Times"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "name": "the other bennet sister mrs hayward",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 16:20:00 -0800",
+    "news": [
+     {
+      "title": "The Other Bennet Sister: Becoming Mrs Hayward review – forget Pride and Prejudice … this is belting TV",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/the-other-bennet-sister-becoming-mrs-hayward-review-forget-pride-and-prejudice-this-is-belting-tv",
+      "source": "The Guardian"
+     },
+     {
+      "title": "‘Olivia Colman had us round for Sunday lunch!’ Ella Bruccoleri on a breakout year and her world-conquering Jane Austen drama",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview",
+      "source": "The Guardian"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "name": "pelicans vs spurs",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 16:00:00 -0800",
+    "news": [
+     {
+      "title": "San Antonio Spurs vs New Orleans Pelicans Prediction, Picks & Odds | NBA Sunday",
+      "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-orleans-pelicans-prediction-odds-6019958/",
+      "source": "Sportsgambler"
+     },
+     {
+      "title": "Photos: Pelicans vs. Spurs | Game Action 12/20/26",
+      "url": "https://www.nba.com/pelicans/photos/pelicans-vs-spurs-photos-game-action-12-20-2026",
+      "source": "NBA.com"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "name": "liverpool transfer news",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 16:00:00 -0800",
+    "news": [
+     {
+      "title": "Football gossip: Ngumoha, Woltemade, Diallo, Stones, Zirkzee, Livramento",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo",
+      "source": "BBC"
+     },
+     {
+      "title": "European giants’ Rio Ngumoha transfer hopes revealed and bid could come in January",
+      "url": "https://talksport.com/football/4778435/rio-ngumoha-bayern-munich-transfer-january-liverpool/",
+      "source": "talkSPORT"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "name": "airline",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 15:40:00 -0800",
+    "news": [
+     {
+      "title": "38-year-old budget airline shuts down forever, cancels all flights",
+      "url": "https://www.thestreet.com/travel/38-year-old-budget-airline-shuts-down-forever-cancels-all-flights",
+      "source": "TheStreet"
+     },
+     {
+      "title": "Asiana Airlines fades into aviation history",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261216/asiana-airlines-fades-into-aviation-history",
+      "source": "The Korea Times"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "name": "iceland polar bears",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 15:30:00 -0800",
+    "news": [
+     {
+      "title": "Polar bear sighting prompts stay-at-home warning in northwest Iceland",
+      "url": "https://periskopi.com/en/2026/12/polar-bear-sighting-prompts-stay-warning-northwest-iceland",
+      "source": "Periskopi"
+     },
+     {
+      "title": "Search for polar bear continues after cub was shot",
+      "url": "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/20/search_for_polar_bear_continues_after_cub_was_shot/",
+      "source": "Iceland Monitor"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "name": "heat vs kings",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 15:30:00 -0800",
+    "news": [
+     {
+      "title": "Sacramento Kings vs Miami Heat Prediction, Picks & Odds | NBA Sunday",
+      "url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-miami-heat-prediction-odds-6019956/",
+      "source": "Sportsgambler"
+     },
+     {
+      "title": "Tari Eason starts second half vs. Toronto",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/tari-eason-starts-second-half-vs-toronto",
+      "source": "NBC Sports"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "name": "nazaré portugal waves",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 15:20:00 -0800",
+    "news": [
+     {
+      "title": "Monster Nazare Swell Could See 100-Foot Waves This Weekend",
+      "url": "https://www.surfer.com/news/monster-nazare-swell-100-foot-waves-this-weekend",
+      "source": "SURFER Magazine"
+     },
+     {
+      "title": "Did anyone surf Nazaré during Storm Diane? Nic von Rupp caught a tow-in wave on Sunday",
+      "url": "https://www.nacionale.com/en/articles/did-anyone-surf-nazare-storm-diane-nic-von-rupp-tow-in-wave",
+      "source": "Nacionale"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "name": "denis villeneuve",
+   "region": "GB",
+   "url": "https://trends.google.com/trending?geo=GB",
+   "extra": {
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 15:20:00 -0800",
+    "news": [
+     {
+      "title": "China pulls 'Dune' screenings in reported Dalai Lama furore",
+      "url": "https://uk.news.yahoo.com/china-pulls-dune-screenings-reported-073349534.html",
+      "source": "Yahoo News UK"
+     },
+     {
+      "title": "Dune: Part Three China premiere cancelled",
+      "url": "https://www.femalefirst.co.uk/movies/movie-news/dune-part-three-china-premiere-cancelled-1455452.html",
+      "source": "Female First"
+     }
+    ]
+   }
+  }
+ ]
+}

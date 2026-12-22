@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.ghs.comment-ext</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/opt/homebrew/bin/python3</string>
+		<string>-B</string>
+		<string>/Users/anhyojun/Downloads/트렌드 분석/tiktok_tool/server.py</string>
+		<string>--no-open</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/anhyojun/Downloads/트렌드 분석/tiktok_tool</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+		<key>PYTHONUNBUFFERED</key>
+		<string>1</string>
+		<key>EXT_ONLY</key>
+		<string>1</string>
+		<key>HOST</key>
+		<string>127.0.0.1</string>
+		<key>PORT</key>
+		<string>8792</string>
+		<key>NO_CLAUDE_CLI</key>
+		<string>1</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/anhyojun/Downloads/트렌드 분석/tiktok_tool/logs/ext.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/anhyojun/Downloads/트렌드 분석/tiktok_tool/logs/ext.err.log</string>
+</dict>
+</plist>

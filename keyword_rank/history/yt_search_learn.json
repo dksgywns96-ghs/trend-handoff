@@ -1,0 +1,306 @@
+{
+ "terms": {
+  "shorts": {
+   "runs": 23,
+   "only": 111,
+   "last": "2026-12-22"
+  },
+  "funny": {
+   "runs": 23,
+   "only": 81,
+   "last": "2026-12-22"
+  },
+  "animation": {
+   "runs": 23,
+   "only": 2,
+   "last": "2026-12-22"
+  },
+  "story": {
+   "runs": 23,
+   "only": 5,
+   "last": "2026-12-22"
+  },
+  "motivation": {
+   "runs": 23,
+   "only": 1,
+   "last": "2026-12-22"
+  },
+  "prank": {
+   "runs": 27,
+   "only": 3,
+   "last": "2026-12-22"
+  },
+  "satisfying": {
+   "runs": 32,
+   "only": 4,
+   "last": "2026-12-22"
+  },
+  "cozy": {
+   "runs": 4,
+   "only": 0,
+   "last": "2026-12-17"
+  },
+  "coupe": {
+   "runs": 2,
+   "only": 0,
+   "last": "2026-12-17"
+  },
+  "widebody": {
+   "runs": 4,
+   "only": 0,
+   "last": "2026-12-17"
+  },
+  "cat": {
+   "runs": 23,
+   "only": 6,
+   "last": "2026-12-22"
+  },
+  "dog": {
+   "runs": 23,
+   "only": 12,
+   "last": "2026-12-22"
+  },
+  "baby": {
+   "runs": 23,
+   "only": 10,
+   "last": "2026-12-22"
+  },
+  "kids": {
+   "runs": 27,
+   "only": 1,
+   "last": "2026-12-22"
+  },
+  "roblox": {
+   "runs": 23,
+   "only": 4,
+   "last": "2026-12-22"
+  },
+  "minecraft": {
+   "runs": 23,
+   "only": 2,
+   "last": "2026-12-22"
+  },
+  "anime": {
+   "runs": 23,
+   "only": 3,
+   "last": "2026-12-22"
+  },
+  "game": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "challenge": {
+   "runs": 24,
+   "only": 7,
+   "last": "2026-12-22"
+  },
+  "bedroom": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-18"
+  },
+  "pink": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-18"
+  },
+  "쇼츠": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "웃긴": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "애니": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "게임": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "로블록스": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "ショート": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "面白い": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "アニメ": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "ゲーム": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "猫": {
+   "runs": 23,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "christmas": {
+   "runs": 14,
+   "only": 3,
+   "last": "2026-12-22"
+  },
+  "chess": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-19"
+  },
+  "gothamchess": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-18"
+  },
+  "puppy": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-20"
+  },
+  "brother": {
+   "runs": 5,
+   "only": 0,
+   "last": "2026-12-18"
+  },
+  "hack": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-20"
+  },
+  "military": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-19"
+  },
+  "star": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-19"
+  },
+  "wall": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "idea": {
+   "runs": 4,
+   "only": 0,
+   "last": "2026-12-20"
+  },
+  "world": {
+   "runs": 6,
+   "only": 0,
+   "last": "2026-12-21"
+  },
+  "easy": {
+   "runs": 2,
+   "only": 0,
+   "last": "2026-12-20"
+  },
+  "works": {
+   "runs": 1,
+   "only": 0,
+   "last": "2026-12-20"
+  },
+  "race": {
+   "runs": 4,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "james": {
+   "runs": 5,
+   "only": 1,
+   "last": "2026-12-22"
+  },
+  "tiny": {
+   "runs": 4,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "house": {
+   "runs": 4,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "craft": {
+   "runs": 2,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "gift": {
+   "runs": 1,
+   "only": 0,
+   "last": "2026-12-21"
+  },
+  "comedy": {
+   "runs": 1,
+   "only": 0,
+   "last": "2026-12-21"
+  },
+  "food": {
+   "runs": 2,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "recipe": {
+   "runs": 1,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "생기는": {
+   "runs": 2,
+   "only": 0,
+   "last": "2026-12-22"
+  },
+  "벌어진": {
+   "runs": 2,
+   "only": 0,
+   "last": "2026-12-22"
+  }
+ },
+ "regions": {
+  "GB": {
+   "runs": 4,
+   "only": 16,
+   "last": "2026-12-22"
+  },
+  "KR": {
+   "runs": 7,
+   "only": 22,
+   "last": "2026-12-20"
+  },
+  "JP": {
+   "runs": 6,
+   "only": 19,
+   "last": "2026-12-21"
+  },
+  "BR": {
+   "runs": 2,
+   "only": 13,
+   "last": "2026-12-17"
+  },
+  "US": {
+   "runs": 4,
+   "only": 26,
+   "last": "2026-12-22"
+  }
+ }
+}

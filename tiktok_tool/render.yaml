@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: comment-analyzer
+    runtime: docker
+    plan: free
+    envVars:
+      - key: ACCESS_KEY      # 접속 키: 배포 화면에서 직접 입력 (없으면 누구나 번역 한도를 쓸 수 있음)
+        sync: false
+      - key: GEMINI_API_KEY  # Gemini 키: 배포 화면에서 직접 입력
+        sync: false
+      - key: GROQ_API_KEY    # Groq 키: 배포 화면에서 직접 입력 (Gemini 한도가 찼을 때 대신 번역)
+        sync: false
+      - key: YOUTUBE_API_KEY # YouTube Data API 키: 배포 화면에서 직접 입력 (없거나 실패하면 yt-dlp로 수집)
+        sync: false

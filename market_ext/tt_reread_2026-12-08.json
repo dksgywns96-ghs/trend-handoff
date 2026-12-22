@@ -1,0 +1,336 @@
+{
+ "read_at": "2026-12-08T16:54+09:00",
+ "source": "yt-dlp(계정 추적 맥 · 공개 정보 · 쿠키 X)",
+ "rule": "vosscore · buzzlytics TikTok 주간 최신 파일의 @작성자/video/번호 · 순위 순 합쳐 20개까지 · 하루 1번 · 5~9초 쉼 · 막힘 2번이면 그날 멈춤",
+ "items": {
+  "7715653287764102431": {
+   "url": "https://www.tiktok.com/@ishowspeed/video/7715653287764102431",
+   "views": 71300000,
+   "likes": 12500000,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 1,
+     "views": 66100000,
+     "likes": 11900000,
+     "posted": "2026-12-05"
+    },
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 2,
+     "views": 58000000,
+     "likes": null,
+     "posted": null
+    }
+   }
+  },
+  "7714392424071630094": {
+   "url": "https://www.tiktok.com/@khaby.lame/video/7714392424071630094",
+   "views": 89200000,
+   "likes": 5500000,
+   "published": "2026-12-02",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 1,
+     "views": 86100000,
+     "likes": null,
+     "posted": null
+    }
+   }
+  },
+  "7715697126772198695": {
+   "url": "https://www.tiktok.com/@axel_dudee/video/7715697126772198695",
+   "views": 57100000,
+   "likes": 7700000,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 2,
+     "views": 54400000,
+     "likes": 7400000,
+     "posted": "2026-12-05"
+    }
+   }
+  },
+  "7715807271749553414": {
+   "url": "https://www.tiktok.com/@sabah/video/7715807271749553414",
+   "views": 20400000,
+   "likes": 476600,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 3,
+     "views": 19700000,
+     "likes": 453000,
+     "posted": "2026-12-05"
+    }
+   }
+  },
+  "7714290953221098770": {
+   "url": "https://www.tiktok.com/@ideralves1/video/7714290953221098770",
+   "views": 27100000,
+   "likes": 439100,
+   "published": "2026-12-01",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 3,
+     "views": 24300000,
+     "likes": null,
+     "posted": null
+    }
+   }
+  },
+  "7715737135311129876": {
+   "url": "https://www.tiktok.com/@rickhairstudio/video/7715737135311129876",
+   "views": 10400000,
+   "likes": 418400,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 4,
+     "views": 9800000,
+     "likes": 397800,
+     "posted": "2026-12-05"
+    }
+   }
+  },
+  "7714651985550527764": {
+   "url": "https://www.tiktok.com/@dubbers17/video/7714651985550527764",
+   "views": 14300000,
+   "likes": 1300000,
+   "published": "2026-12-02",
+   "read_at": "2026-12-08T16:51+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 4,
+     "views": 12500000,
+     "likes": 1300000,
+     "posted": "2026-12-02"
+    }
+   }
+  },
+  "7715998726996626740": {
+   "url": "https://www.tiktok.com/@junglworld/video/7715998726996626740",
+   "views": 5100000,
+   "likes": 621700,
+   "published": "2026-12-06",
+   "read_at": "2026-12-08T16:52+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 5,
+     "views": 4800000,
+     "likes": 583400,
+     "posted": "2026-12-06"
+    }
+   }
+  },
+  "7714450830065257742": {
+   "url": "https://www.tiktok.com/@mikaylanogueira/video/7714450830065257742",
+   "views": 12000000,
+   "likes": 938400,
+   "published": "2026-12-02",
+   "read_at": "2026-12-08T16:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 5,
+     "views": 11100000,
+     "likes": 891000,
+     "posted": "2026-12-01"
+    }
+   }
+  },
+  "7715556447043538183": {
+   "url": "https://www.tiktok.com/@yanepridumaluser/video/7715556447043538183",
+   "views": 7300000,
+   "likes": 1700000,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:52+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 6,
+     "views": 7200000,
+     "likes": 1700000,
+     "posted": "2026-12-04"
+    }
+   }
+  },
+  "7714059894126611726": {
+   "url": "https://www.tiktok.com/@charlidamelio/video/7714059894126611726",
+   "views": 11400000,
+   "likes": 1600000,
+   "published": "2026-12-01",
+   "read_at": "2026-12-08T16:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 6,
+     "views": 5200000,
+     "likes": 841000,
+     "posted": "2026-11-30"
+    }
+   }
+  },
+  "7715470691558018337": {
+   "url": "https://www.tiktok.com/@stellllz99/video/7715470691558018337",
+   "views": 4000000,
+   "likes": 753500,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:52+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 7,
+     "views": 3700000,
+     "likes": 716900,
+     "posted": "2026-12-04"
+    }
+   }
+  },
+  "7714428612379823399": {
+   "url": "https://www.tiktok.com/@evening.eva/video/7714428612379823399",
+   "views": 6600000,
+   "likes": 881300,
+   "published": "2026-12-02",
+   "read_at": "2026-12-08T16:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 7,
+     "views": 4600000,
+     "likes": 631000,
+     "posted": "2026-12-01"
+    }
+   }
+  },
+  "7715132668161166631": {
+   "url": "https://www.tiktok.com/@hamiltonxvz/video/7715132668161166631",
+   "views": 3700000,
+   "likes": 1100000,
+   "published": "2026-12-04",
+   "read_at": "2026-12-08T16:53+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 8,
+     "views": 3600000,
+     "likes": 1100000,
+     "posted": "2026-12-03"
+    }
+   }
+  },
+  "7713979741656632606": {
+   "url": "https://www.tiktok.com/@espn/video/7713979741656632606",
+   "views": 9000000,
+   "likes": 1300000,
+   "published": "2026-12-01",
+   "read_at": "2026-12-08T16:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 8,
+     "views": 3600000,
+     "likes": 510000,
+     "posted": "2026-11-30"
+    }
+   }
+  },
+  "7715274805221559566": {
+   "url": "https://www.tiktok.com/@harmoniveronica7/video/7715274805221559566",
+   "views": null,
+   "likes": null,
+   "published": null,
+   "read_at": "2026-12-08T16:53+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 9,
+     "views": 3100000,
+     "likes": 692500,
+     "posted": "2026-12-04"
+    }
+   },
+   "error": "ERROR: [TikTok] 7715274805221559566: Video not available, status code 10231; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling o"
+  },
+  "7714106875842743566": {
+   "url": "https://www.tiktok.com/@nypost/video/7714106875842743566",
+   "views": 3100000,
+   "likes": 250200,
+   "published": "2026-12-01",
+   "read_at": "2026-12-08T16:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 9,
+     "views": 2900000,
+     "likes": 238000,
+     "posted": "2026-11-30"
+    }
+   }
+  },
+  "7715576558827719975": {
+   "url": "https://www.tiktok.com/@daysoum.a/video/7715576558827719975",
+   "views": 1200000,
+   "likes": 433100,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:53+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 10,
+     "views": 1100000,
+     "likes": 430800,
+     "posted": "2026-12-04"
+    }
+   }
+  },
+  "7715507678621158669": {
+   "url": "https://www.tiktok.com/@mariahcrose/video/7715507678621158669",
+   "views": 2800000,
+   "likes": 376500,
+   "published": "2026-12-05",
+   "read_at": "2026-12-08T16:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "file": "buzzlytics_tiktok_weekly_2026-12-08.json",
+     "rank": 10,
+     "views": 2600000,
+     "likes": 352000,
+     "posted": "2026-12-04"
+    }
+   }
+  },
+  "7715866123828317462": {
+   "url": "https://www.tiktok.com/@ayzanmusicofficial/video/7715866123828317462",
+   "views": 660700,
+   "likes": 75200,
+   "published": "2026-12-06",
+   "read_at": "2026-12-08T16:54+09:00",
+   "listed": {
+    "vosscore": {
+     "file": "vosscore_tiktok_weekly_2026-12-08.json",
+     "rank": 11,
+     "views": 657100,
+     "likes": 74900,
+     "posted": "2026-12-05"
+    }
+   }
+  }
+ },
+ "blocked": null
+}

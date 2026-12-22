@@ -1,0 +1,43 @@
+{
+ "url": "https://www.youtube.com/shorts/syzIEMBT6DI",
+ "platform": "YouTube",
+ "title": "When you meet your bro after 10 years #roblox #robloxanimation",
+ "account": "YourNoobDude",
+ "secs": 21,
+ "model": "gemini-flash-latest",
+ "took_s": 12,
+ "tokens": {
+  "in": 2236,
+  "out": 373
+ },
+ "at": "2026-12-14T15:47:33",
+ "title_only": {
+  "ko_title": "10년 만에 형제를 만났을 때",
+  "what": "로블록스 캐릭터로 만든 짧은 애니메이션입니다. 10년 만에 만난 친구나 형제를 소재로 한 개그로 보입니다.",
+  "why": "이번 달 추천 유튜브 1위이고 12월 월간 TOP 24위입니다. 조회수는 약 1,157만입니다.",
+  "context": "로블록스(Roblox)는 유저가 만든 게임을 즐기는 플랫폼입니다. 로블록스 캐릭터로 만든 짧은 개그 애니메이션이 숏폼에서 하나의 장르로 자리 잡았습니다.",
+  "genre": "게임"
+ },
+ "vision": {
+  "what": "10년 만에 만난 친구(브로)가 여자가 되어 나타나 당황하고 충격에 빠진 남자의 상황을 연출한 로블록스 영상입니다.\n선물을 받거나 함께 춤을 추고 식사를 하는 과정에서 남자의 멍하고 당황스러운 표정 변화가 코믹하게 이어집니다.",
+  "hook_3s": "'10년 후 친구를 다시 만났을 때' 자막과 함께 예전 투샷 사진을 보며 멍때리는 도입부",
+  "genre": "게임",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "로블록스(Roblox) 게임 엔진 기반의 3D 캐릭터 모델링 및 키프레임 애니메이션 영상입니다."
+  },
+  "characters_ip_memes": [
+   "로블록스(Roblox)",
+   "공룡 모자를 쓴 로블록스 아바타",
+   "회색 머리 여성 아바타",
+   "애니메이션 밈 표정들(경악·멘붕 페이스)"
+  ],
+  "sound": {
+   "speech": "없음",
+   "music": "비트감과 보컬이 어우러진 팝/R&B 풍의 배경음악",
+   "mood": "코믹함"
+  },
+  "format": "3D 애니메이션(로블록스 롤플레잉 상황극)",
+  "length_note": "약 22초 길이로, 장면마다 과장된 표정 전환이 빠르게 이어지는 숏폼 형식"
+ }
+}

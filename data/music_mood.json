@@ -1,0 +1,2401 @@
+{
+ "version": 1,
+ "updated": "2026-12-21",
+ "moods": [
+  "creepy",
+  "indie",
+  "phonk",
+  "jpop",
+  "meme"
+ ],
+ "songs": {
+  "12 o clock - jeonghan joshua": {
+   "mood": null,
+   "team_match": false
+  },
+  "300 no 7 mc gp mc luuky e mc jvila": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "5am - koresawa": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "a - got7": {
+   "mood": null,
+   "team_match": false
+  },
+  "a beautiful farewell": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "a little girl - ohhyuk": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "a maior resenha das américas ao vivo verão agroplay resenha dos amigos": {
+   "mood": null,
+   "team_match": false
+  },
+  "a maior resenha do mundo ao vivo resenha 011 dg e batidão stronda e convidados": {
+   "mood": null,
+   "team_match": false
+  },
+  "a maior resenha do mundo ao vivo resenha 011 dg e batidão stronda mc jvila e convidados": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "a2o soul dancing in the dark music": {
+   "mood": null,
+   "team_match": false
+  },
+  "abm 귀귀 강강술래": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "acontece tarcísio do acordeon": {
+   "mood": null,
+   "team_match": false
+  },
+  "acoustic 優里 matty 川崎鷹也": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "addicted": {
+   "mood": null,
+   "team_match": false
+  },
+  "after a long time": {
+   "mood": null,
+   "team_match": false
+  },
+  "ain t goin": {
+   "mood": null,
+   "team_match": false
+  },
+  "aiuta": {
+   "mood": null,
+   "team_match": false
+  },
+  "ak 69 seasons": {
+   "mood": null,
+   "team_match": false
+  },
+  "akcent i m sorry afro house afro sense": {
+   "mood": null,
+   "team_match": false
+  },
+  "al millón código fn el rabbanito": {
+   "mood": null,
+   "team_match": false
+  },
+  "alaakaa loova song om dhanush mammootty sai pallavi rajkumar sai": {
+   "mood": null,
+   "team_match": false
+  },
+  "all i want for christmas is you - mariah carey": {
+   "mood": null,
+   "team_match": false
+  },
+  "all i want is jerseyclub - whyslow carpe pxrker": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "alô dono do bar devinho": {
+   "mood": null,
+   "team_match": false
+  },
+  "amanece": {
+   "mood": null,
+   "team_match": false
+  },
+  "amor malvadinho - toque dez": {
+   "mood": null,
+   "team_match": false
+  },
+  "angel bite - tomorrow x together": {
+   "mood": null,
+   "team_match": false
+  },
+  "angel of my dreams - jade": {
+   "mood": null,
+   "team_match": false
+  },
+  "anuel aa": {
+   "mood": null,
+   "team_match": false
+  },
+  "apple pie - back number": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ayumu imazu 告白": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "b zai live tour 2026 rock n dol in 日本武道館 より": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "baba marley cheema y gur sidhu punjabi song 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "back number ヒロイン from": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "baco exu do blues marina sena mon amour": {
+   "mood": null,
+   "team_match": false
+  },
+  "bad - ateez": {
+   "mood": null,
+   "team_match": false
+  },
+  "bandoleira - mc ryan sp nego trufa dj glenner dj daltin no beat": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "bate coxa - pedro sampaio mc iguinho ct gordinho bolado mc marsha": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "be first dance on christmas from tbs系": {
+   "mood": null,
+   "team_match": false
+  },
+  "be first dance on christmas music": {
+   "mood": null,
+   "team_match": false
+  },
+  "be first missing from 読売テレビ": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "be first now u know music": {
+   "mood": null,
+   "team_match": false
+  },
+  "beauty school dropout from grease - frankie avalon": {
+   "mood": null,
+   "team_match": false
+  },
+  "beef": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "belly gang kushington ok": {
+   "mood": null,
+   "team_match": false
+  },
+  "bigbang 기립 performance": {
+   "mood": null,
+   "team_match": false
+  },
+  "bigxthaplug give it all": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "bogdan dlp iubire mare": {
+   "mood": null,
+   "team_match": false
+  },
+  "bossman dlow verified": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "bound 2 - kanye west": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "bow bow bow - zeddy will": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "bring me the horizon sega bodega sonic 4 soundtrack prototype": {
+   "mood": null,
+   "team_match": false
+  },
+  "brotou la no borel - mc fantxma mago rlk dj gabriel do borel pocah": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "bruno rosa até você voltar alô porteiro": {
+   "mood": null,
+   "team_match": false
+  },
+  "bruno rosa primeiro de abril a culpa é sua": {
+   "mood": null,
+   "team_match": false
+  },
+  "burn this shit down - travis scott": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "cafetinagem completa mc ig": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "call my name": {
+   "mood": null,
+   "team_match": false
+  },
+  "can i ride - very good": {
+   "mood": null,
+   "team_match": false
+  },
+  "carns hill x k trap apple watch": {
+   "mood": null,
+   "team_match": false
+  },
+  "clave especial maña": {
+   "mood": null,
+   "team_match": false
+  },
+  "cocoș de la călărași dorinta de crăciun prea târziu moșule oficial 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "coming up roses - harry styles": {
+   "mood": null,
+   "team_match": false
+  },
+  "costel biju se distreaza sefele club oxya 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "could it be you": {
+   "mood": null,
+   "team_match": false
+  },
+  "count to love - boynextdoor": {
+   "mood": null,
+   "team_match": false
+  },
+  "cura me senhor louvor para receber cura e restauração hoje": {
+   "mood": null,
+   "team_match": false
+  },
+  "cutie street": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "cynthia erivo travis barker perform phil collins in the air tonight rock hall 2026 induction": {
+   "mood": null,
+   "team_match": false
+  },
+  "d block europe graduation baby": {
+   "mood": null,
+   "team_match": false
+  },
+  "d block europe what u wanna do": {
+   "mood": null,
+   "team_match": false
+  },
+  "d e a t h m e t a l - panchiko": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "daddy cool shah rukh khan kareena sachin jigar arijit boney m shilpa kumaar": {
+   "mood": null,
+   "team_match": false
+  },
+  "daddy yankee and diljit dosanjh pokito": {
+   "mood": null,
+   "team_match": false
+  },
+  "dainty flower song - holidays in united states": {
+   "mood": null,
+   "team_match": false
+  },
+  "dancing in the dark": {
+   "mood": null,
+   "team_match": false
+  },
+  "deadpool ado ado ado 3": {
+   "mood": null,
+   "team_match": false
+  },
+  "dennis luísa sonza melody picolé": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "deserve - babymonster": {
+   "mood": null,
+   "team_match": false
+  },
+  "desfile bélico - tokiodk pietro zucaratto": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "did you forget - 이승철": {
+   "mood": null,
+   "team_match": false
+  },
+  "did you miss me": {
+   "mood": null,
+   "team_match": false
+  },
+  "dilsinho e yan displicente 22 minutos bipolar": {
+   "mood": null,
+   "team_match": false
+  },
+  "diovane severo vai matar papai": {
+   "mood": null,
+   "team_match": false
+  },
+  "disturbia x where them girls at": {
+   "mood": null,
+   "team_match": false
+  },
+  "dj monster tell it to my heart": {
+   "mood": null,
+   "team_match": false
+  },
+  "dj party 71 call of the sun tropical house slap house eurodance 2026music": {
+   "mood": null,
+   "team_match": false
+  },
+  "dod - jt": {
+   "mood": null,
+   "team_match": false
+  },
+  "don xhoni haram": {
+   "mood": null,
+   "team_match": false
+  },
+  "dried flower - imase": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "drip": {
+   "mood": null,
+   "team_match": false
+  },
+  "drip - ateez": {
+   "mood": null,
+   "team_match": false
+  },
+  "drunk": {
+   "mood": null,
+   "team_match": false
+  },
+  "ef moon me gan gan": {
+   "mood": null,
+   "team_match": false
+  },
+  "el dueño de tu amor by los jrs": {
+   "mood": null,
+   "team_match": false
+  },
+  "el gallo mas grande": {
+   "mood": null,
+   "team_match": false
+  },
+  "erica western teleport - emperor x": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "esubalew yitayew leyetu gize new እሱባለው ይታየው ለየቱ ጊዜ ነው new music 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "eve s warning": {
+   "mood": null,
+   "team_match": false
+  },
+  "even if i wake up alone": {
+   "mood": null,
+   "team_match": false
+  },
+  "face - nu est": {
+   "mood": null,
+   "team_match": false
+  },
+  "fall out boy aces": {
+   "mood": null,
+   "team_match": false
+  },
+  "felipe rodrigo cuidar de mim nosentimento": {
+   "mood": null,
+   "team_match": false
+  },
+  "felipe rodrigo eu me rendo nosentimento": {
+   "mood": null,
+   "team_match": false
+  },
+  "felipe rodrigo fala pra sua saudade nosentimento": {
+   "mood": null,
+   "team_match": false
+  },
+  "ferrugem a loba": {
+   "mood": null,
+   "team_match": false
+  },
+  "ferrugem além da cama": {
+   "mood": null,
+   "team_match": false
+  },
+  "ferrugem faz uma loucura por mim": {
+   "mood": null,
+   "team_match": false
+  },
+  "ferrugem o que eu faço amanhã": {
+   "mood": null,
+   "team_match": false
+  },
+  "ferrugem sufoco": {
+   "mood": null,
+   "team_match": false
+  },
+  "ferrugem você me vira a cabeça": {
+   "mood": null,
+   "team_match": false
+  },
+  "finest thing": {
+   "mood": null,
+   "team_match": false
+  },
+  "florin cercel doctore 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "flower in a hurricane": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "flower in a hurricane - justice tame impala sza king gizzard the lizard wizard": {
+   "mood": null,
+   "team_match": false
+  },
+  "fly away pt 2": {
+   "mood": null,
+   "team_match": false
+  },
+  "follow me - rochelle jordan": {
+   "mood": null,
+   "team_match": false
+  },
+  "foogiano the misunderstood truth": {
+   "mood": null,
+   "team_match": false
+  },
+  "fool": {
+   "mood": null,
+   "team_match": false
+  },
+  "for okinawa - yao": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "fox bd klive khristian": {
+   "mood": null,
+   "team_match": false
+  },
+  "fox bd ytb fatt chicken pimpin": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "fredo bang blame fredo": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "fredo bang they hate my": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "free your mind x show me love": {
+   "mood": null,
+   "team_match": false
+  },
+  "freya skye crushed": {
+   "mood": null,
+   "team_match": false
+  },
+  "from 超特急 bullet train 1st dome live": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida el próximo viernes": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida piensa en mí": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida por mujeres cómo tú": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida que no quede huella": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida sentimental": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida suzuki": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida te juro que te amo": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida x neton vega la noche perfecta": {
+   "mood": null,
+   "team_match": false
+  },
+  "fuerza regida y todo para qué": {
+   "mood": null,
+   "team_match": false
+  },
+  "fujii kaze hachikō from pre prema tour": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "fullychop wya": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "gastando verdes": {
+   "mood": null,
+   "team_match": false
+  },
+  "gee - girls generation": {
+   "mood": null,
+   "team_match": false
+  },
+  "geme baixo - mc jvila menor mc dj dael g a": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "geme baixo mc jvila menor mc e g a": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "giiirip": {
+   "mood": null,
+   "team_match": false
+  },
+  "giiirip - bigbang": {
+   "mood": null,
+   "team_match": false
+  },
+  "glorilla jiggly bow bow": {
+   "mood": null,
+   "team_match": false
+  },
+  "go with the flow": {
+   "mood": null,
+   "team_match": false
+  },
+  "good night": {
+   "mood": null,
+   "team_match": false
+  },
+  "goon god freaky holidays": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "gre4n boyz": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "growing for a dream - waka": {
+   "mood": null,
+   "team_match": false
+  },
+  "grupo benzadeus ainda gosto de você coração deserto por tão pouco": {
+   "mood": null,
+   "team_match": false
+  },
+  "grupo benzadeus cantorfarias quem será para tudo 1 metro e 65": {
+   "mood": null,
+   "team_match": false
+  },
+  "grupo firme el esparza cuando yo me muera": {
+   "mood": null,
+   "team_match": false
+  },
+  "h s k t - lee hi": {
+   "mood": null,
+   "team_match": false
+  },
+  "hana slidin music": {
+   "mood": null,
+   "team_match": false
+  },
+  "hana special dance break": {
+   "mood": null,
+   "team_match": false
+  },
+  "harry styles coming up roses": {
+   "mood": null,
+   "team_match": false
+  },
+  "harugatomori when spring glows": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "hayawn day": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "hey say jump romeo juliet": {
+   "mood": null,
+   "team_match": false
+  },
+  "hiltz stash house": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "hold on - filix wang": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "housewife - tate mcrae": {
+   "mood": null,
+   "team_match": false
+  },
+  "hugo e guilherme zé vaqueiro flash": {
+   "mood": null,
+   "team_match": false
+  },
+  "hump back 拝啓 少年よ the first take": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "huss huss tweenslop - h11t": {
+   "mood": null,
+   "team_match": false
+  },
+  "i don t mind": {
+   "mood": null,
+   "team_match": false
+  },
+  "i m gonna toesa - soyeon": {
+   "mood": null,
+   "team_match": false
+  },
+  "i tried to unlove you": {
+   "mood": null,
+   "team_match": false
+  },
+  "i want to be loved - yumcha": {
+   "mood": null,
+   "team_match": false
+  },
+  "illit 체포하겠어 tbs": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "imp period": {
+   "mood": null,
+   "team_match": false
+  },
+  "impulsive - thekidszn": {
+   "mood": null,
+   "team_match": false
+  },
+  "in my head": {
+   "mood": null,
+   "team_match": false
+  },
+  "inside out": {
+   "mood": null,
+   "team_match": false
+  },
+  "insomniac - memo boy": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "ionut florea hohavau": {
+   "mood": null,
+   "team_match": false
+  },
+  "irmãs pina em meu condomínio ela me ignora": {
+   "mood": null,
+   "team_match": false
+  },
+  "isegye idol rebels": {
+   "mood": null,
+   "team_match": false
+  },
+  "james blunt another year": {
+   "mood": null,
+   "team_match": false
+  },
+  "jamie miller babydoll": {
+   "mood": null,
+   "team_match": false
+  },
+  "jeezy al pacino": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "jeezy pledge allegiance": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "jo1 matcha performance": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "jozi one of one prod mb music": {
+   "mood": null,
+   "team_match": false
+  },
+  "jux tiwa savage shoday tension": {
+   "mood": null,
+   "team_match": false
+  },
+  "jyt which one": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "kash doll i m the prize": {
+   "mood": null,
+   "team_match": false
+  },
+  "kaylee": {
+   "mood": null,
+   "team_match": false
+  },
+  "kaymuni kryptonite": {
+   "mood": null,
+   "team_match": false
+  },
+  "kenshi yonezu lemon music 10億回記念 celebrating 1 billion views": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "kevin gates this dat": {
+   "mood": null,
+   "team_match": false
+  },
+  "king tu mil jaaye shah rukh khan deepika sachin jigar arijit ed sheeran madhubanti kumaar": {
+   "mood": null,
+   "team_match": false
+  },
+  "ko1keyz celebrate dance practice fix": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ko1keyz white love": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "kodak black picture me": {
+   "mood": null,
+   "team_match": false
+  },
+  "kohakuironomachi syanhaiganinoasa - quruli": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "koi hajimemashita - love": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "koko ni aru - d hack": {
+   "mood": null,
+   "team_match": false
+  },
+  "kokuhaku": {
+   "mood": null,
+   "team_match": false
+  },
+  "kokuhaku - ayumu imazu": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "krept konan you know": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "kyawa poppin doo - ilife": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "la noche perfecta": {
+   "mood": null,
+   "team_match": false
+  },
+  "laja x anuel aa tussi": {
+   "mood": null,
+   "team_match": false
+  },
+  "last christmas - wham": {
+   "mood": null,
+   "team_match": false
+  },
+  "last christmas music rivals disney uk": {
+   "mood": null,
+   "team_match": false
+  },
+  "last thing you need": {
+   "mood": null,
+   "team_match": false
+  },
+  "leo de la rosiori adnana habar n ai tu cat te iubesc": {
+   "mood": null,
+   "team_match": false
+  },
+  "life is beautiful - ryukku to soine gohan": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "lil baby mr do something": {
+   "mood": null,
+   "team_match": false
+  },
+  "lil baby young thug rylo rodriguez all my partnas": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "lnmldm hades66": {
+   "mood": null,
+   "team_match": false
+  },
+  "looks can kill": {
+   "mood": null,
+   "team_match": false
+  },
+  "looks can kill - ive": {
+   "mood": null,
+   "team_match": false
+  },
+  "louis v cheema y gur sidhu gurlez akhtar punjabi song 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "louise - tv girl": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "love is blind": {
+   "mood": null,
+   "team_match": false
+  },
+  "love isn t a weapon": {
+   "mood": null,
+   "team_match": false
+  },
+  "love options - bestie": {
+   "mood": null,
+   "team_match": false
+  },
+  "love two": {
+   "mood": null,
+   "team_match": false
+  },
+  "love 恋 はじめました from 9th anniversary premium concert": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "lowkey": {
+   "mood": null,
+   "team_match": false
+  },
+  "ludmilla puterrier hitmaker bi festinha": {
+   "mood": null,
+   "team_match": false
+  },
+  "luxury cheema y": {
+   "mood": null,
+   "team_match": false
+  },
+  "luxury cheema y gur sidhu punjabi song 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "m huncho lifetime": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "m lk": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "m lk しおざきわんだーらんど": {
+   "mood": null,
+   "team_match": false
+  },
+  "m lk ザッツ 超常": {
+   "mood": null,
+   "team_match": false
+  },
+  "m lk 好きすぎて滅": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "machine gun kelly": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "mahiya badshah x shreya ghoshal mahiya": {
+   "mood": null,
+   "team_match": false
+  },
+  "maratona educativa lava a mão zum zum zum escove o dentinho começar e terminar música": {
+   "mood": null,
+   "team_match": false
+  },
+  "mari fernandez e eduardinho dos teclados farra é comigo": {
+   "mood": null,
+   "team_match": false
+  },
+  "marnz malone december 10th": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "maru maru mori mori - kaoruto tomoki tamani mukku": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "masicka peppa pot": {
+   "mood": null,
+   "team_match": false
+  },
+  "mazza l20 crazy story": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "mazza_l20 trackhawks": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "mazzel only you from mazzel 1st arena tour 2026 shall we hit the banquet": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "meme tonight": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "meow meow meow - koresawa": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "meus dedinhos música infantil e aprendizado": {
+   "mood": null,
+   "team_match": false
+  },
+  "milkshake emilly vick e void": {
+   "mood": null,
+   "team_match": false
+  },
+  "mooo - doja cat": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "music all over her body - finn askew": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "must have love - brown eyed girls sg wannabe": {
+   "mood": null,
+   "team_match": false
+  },
+  "musubi - ayumu imazu": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "my moon my man - finneas": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "my wish": {
+   "mood": null,
+   "team_match": false
+  },
+  "natanael cano x tito double p x victor mendivil x ovi dmx": {
+   "mood": null,
+   "team_match": false
+  },
+  "natanzinho lima ela só pensa em beijar na favela": {
+   "mood": null,
+   "team_match": false
+  },
+  "nct dream 엔시티 드림 boogie woogie": {
+   "mood": null,
+   "team_match": false
+  },
+  "neon": {
+   "mood": null,
+   "team_match": false
+  },
+  "neon - a2o a2o lite": {
+   "mood": null,
+   "team_match": false
+  },
+  "new life": {
+   "mood": null,
+   "team_match": false
+  },
+  "nichiyoubi - back number": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "nicole kidman - adéla": {
+   "mood": null,
+   "team_match": false
+  },
+  "night stage": {
+   "mood": null,
+   "team_match": false
+  },
+  "niziu jolly jolly m v": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "no fuckery": {
+   "mood": null,
+   "team_match": false
+  },
+  "nocap close the curtains": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "nothing - steve lacy": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "november kid echo": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "number_i a t w": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "não sabe se é - lywie mc jhey": {
+   "mood": null,
+   "team_match": false
+  },
+  "o holy night beautiful irish celtic christmas carol gaelic whispers": {
+   "mood": null,
+   "team_match": false
+  },
+  "o maior encontro do ano ao vivo resenha 062 funk e sertanejo juntos": {
+   "mood": null,
+   "team_match": false
+  },
+  "o recalque da ex eu vou ter que comer a tal da lais - mc nauan mc marofa dj mau mau gorila mutante badola": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "ok ok ok": {
+   "mood": null,
+   "team_match": false
+  },
+  "olha só onde eu tô": {
+   "mood": null,
+   "team_match": false
+  },
+  "olivia rodrigo take me home": {
+   "mood": null,
+   "team_match": false
+  },
+  "on the street - leellamarz": {
+   "mood": null,
+   "team_match": false
+  },
+  "one": {
+   "mood": null,
+   "team_match": false
+  },
+  "one day": {
+   "mood": null,
+   "team_match": false
+  },
+  "one last breath": {
+   "mood": null,
+   "team_match": false
+  },
+  "one love heals another": {
+   "mood": null,
+   "team_match": false
+  },
+  "one n only samba de night fever music": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "one small day": {
+   "mood": null,
+   "team_match": false
+  },
+  "only - lee hi": {
+   "mood": null,
+   "team_match": false
+  },
+  "only lover": {
+   "mood": null,
+   "team_match": false
+  },
+  "ozuna x de la rose malas ideas": {
+   "mood": null,
+   "team_match": false
+  },
+  "para que regreses": {
+   "mood": null,
+   "team_match": false
+  },
+  "pastel": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "pedro sampaio mc marsha mc iguinho ct gordinho bolado bate coxa": {
+   "mood": null,
+   "team_match": false
+  },
+  "perfume árabe michele andrade e netto brito": {
+   "mood": null,
+   "team_match": false
+  },
+  "pink - akasick": {
+   "mood": null,
+   "team_match": false
+  },
+  "pop - illit": {
+   "mood": null,
+   "team_match": false
+  },
+  "pra não pensar em você zezé di camargo luciano": {
+   "mood": null,
+   "team_match": false
+  },
+  "prankstar": {
+   "mood": null,
+   "team_match": false
+  },
+  "pregúntale": {
+   "mood": null,
+   "team_match": false
+  },
+  "prelude": {
+   "mood": null,
+   "team_match": false
+  },
+  "pretty girl - rescene": {
+   "mood": null,
+   "team_match": false
+  },
+  "prometiste volver": {
+   "mood": null,
+   "team_match": false
+  },
+  "pull up cheema y gur sidhu punjabi song 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "pump up the jam x lose my breath": {
+   "mood": null,
+   "team_match": false
+  },
+  "purple rain - prince the revolution": {
+   "mood": null,
+   "team_match": false
+  },
+  "question mark": {
+   "mood": null,
+   "team_match": false
+  },
+  "racin to the grave": {
+   "mood": null,
+   "team_match": false
+  },
+  "racionais mc s mano brown o chefe ii": {
+   "mood": null,
+   "team_match": false
+  },
+  "radwimps 娑婆堕罵 shabadaba": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ramalama - róisín murphy": {
+   "mood": null,
+   "team_match": false
+  },
+  "real one s never break": {
+   "mood": null,
+   "team_match": false
+  },
+  "rechazame - prince royce": {
+   "mood": null,
+   "team_match": false
+  },
+  "ren falling down again": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "ren i m not afraid of anything": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "ren state of the arts": {
+   "mood": null,
+   "team_match": false
+  },
+  "ren the revolution will be televised": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "resenha 011": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha 011 - dg e batidão stronda mc livinho mc jvila mc don juan dlima7 davi motta iguzin mc davi mc dricka mc mari mc lele jp gaab": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha 031 dj win delano mc l da vinte mc cj mc josh ws da leste kost e granfino": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "resenha 062 - dg e batidão stronda sofia reis mc livinho humberto ronaldo camila miranda mc don juan mc mari panda davi motta mc jvila iguzin mc dricka mc luuky mc kevinho joão neto frederico gaab bruno denner mc marks thiago brava vitti mc davi dlima7": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha das resenhas videoclipe oficial": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha dos amigos 2 0 - joão pedro": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha dos amigos 4 0": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha dos amigos 4 0 - dg e batidão stronda luan pereira zé vaqueiro felipe amorim": {
+   "mood": null,
+   "team_match": false
+  },
+  "resenha dos amigos 4 0 j eskine zé vaqueiro davi motta iguzin ana liz sofia reis camila": {
+   "mood": null,
+   "team_match": false
+  },
+  "rihanna stay": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "rm invite only": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "romeo santos prince royce la última bachata": {
+   "mood": null,
+   "team_match": false
+  },
+  "rubi": {
+   "mood": null,
+   "team_match": false
+  },
+  "ryosuke yamada jeonghan afterglow": {
+   "mood": null,
+   "team_match": false
+  },
+  "sakuranbo - yena": {
+   "mood": null,
+   "team_match": false
+  },
+  "santa tell me - ariana grande": {
+   "mood": null,
+   "team_match": false
+  },
+  "savndo county lines 4": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "sayonara baby - miliyah": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "sazón dany ome y kevincito el 13": {
+   "mood": null,
+   "team_match": false
+  },
+  "seesaw - crush": {
+   "mood": null,
+   "team_match": false
+  },
+  "seishun sick": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "selling radio - sukihana": {
+   "mood": null,
+   "team_match": false
+  },
+  "sentimental": {
+   "mood": null,
+   "team_match": false
+  },
+  "shakin stevens merry christmas everyone": {
+   "mood": null,
+   "team_match": false
+  },
+  "shiwaawase - vaundy": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "shotta s": {
+   "mood": null,
+   "team_match": false
+  },
+  "shotta s - season 25": {
+   "mood": null,
+   "team_match": false
+  },
+  "show me heaven": {
+   "mood": null,
+   "team_match": false
+  },
+  "shuuds everyone s uptopk": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "sia snowman": {
+   "mood": null,
+   "team_match": false
+  },
+  "sidhu moose wala phantom ferrari intense new punjabi song 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "sienna spiro the end of the world": {
+   "mood": null,
+   "team_match": false
+  },
+  "simaria como você fazia": {
+   "mood": null,
+   "team_match": false
+  },
+  "simaria whisky com saudade": {
+   "mood": null,
+   "team_match": false
+  },
+  "simone mendes cada volta é um recomeço part olucianocamargo": {
+   "mood": null,
+   "team_match": false
+  },
+  "simone mendes passou da conta part brunoemarroneoficial": {
+   "mood": null,
+   "team_match": false
+  },
+  "simone mendes só da você na minha vida part danieloficial": {
+   "mood": null,
+   "team_match": false
+  },
+  "sinho": {
+   "mood": null,
+   "team_match": false
+  },
+  "sixtones 6thアルバム 初回盤b収録ユニット曲digest": {
+   "mood": null,
+   "team_match": false
+  },
+  "sixtones closer": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "sixtones バディーズ story movie": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "slidin choreography": {
+   "mood": null,
+   "team_match": false
+  },
+  "slim 2r2d": {
+   "mood": null,
+   "team_match": false
+  },
+  "snowy forest café cozy indoor jazz": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "solo recording": {
+   "mood": null,
+   "team_match": false
+  },
+  "spring after winter": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "squash shame on you music": {
+   "mood": null,
+   "team_match": false
+  },
+  "still waiting for your reply ojisan style text - yoshimoto ojisan": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "stolen from each other - nova charisma": {
+   "mood": null,
+   "team_match": false
+  },
+  "stop stop it - got7": {
+   "mood": null,
+   "team_match": false
+  },
+  "straight up karan aujla mxrci aujla szn 1": {
+   "mood": null,
+   "team_match": false
+  },
+  "stt navaan sandhu bajwa rxtro": {
+   "mood": null,
+   "team_match": false
+  },
+  "suiatsu": {
+   "mood": null,
+   "team_match": false
+  },
+  "super ski - lucki": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "sutekinanitiyoubigyu gyu good day - mana ashida": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "suzuki": {
+   "mood": null,
+   "team_match": false
+  },
+  "takara 篩 music": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "tamagawa de koi shitai - yuu ichijo": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "tayrone e natanzinho lima alô como vai bregão do tayrone": {
+   "mood": null,
+   "team_match": false
+  },
+  "team c yolo you only live once music": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "tee grizzley merry christmas": {
+   "mood": null,
+   "team_match": false
+  },
+  "tell me it s okay": {
+   "mood": null,
+   "team_match": false
+  },
+  "the feeling - steve lacy": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "the guest": {
+   "mood": null,
+   "team_match": false
+  },
+  "the weeknd michael mcdonald justice my only vice starting from zero gtavi the game awards": {
+   "mood": null,
+   "team_match": false
+  },
+  "through the seasons": {
+   "mood": null,
+   "team_match": false
+  },
+  "thursday - coogie leellamarz crush": {
+   "mood": null,
+   "team_match": false
+  },
+  "timelesz": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "tiësto reflekt": {
+   "mood": null,
+   "team_match": false
+  },
+  "tom macdonald talk to god": {
+   "mood": null,
+   "team_match": false
+  },
+  "toni de la brasov scrie i moșului de mine ce sarbatoare mișto oficial 2026": {
+   "mood": null,
+   "team_match": false
+  },
+  "top uh it": {
+   "mood": null,
+   "team_match": false
+  },
+  "touched by the bbc": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "training season - dua lipa": {
+   "mood": null,
+   "team_match": false
+  },
+  "triple": {
+   "mood": null,
+   "team_match": false
+  },
+  "tsumyoki lorna fuego love": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "tzanca uraganu mi am pus inima pe masa oficial": {
+   "mood": null,
+   "team_match": false
+  },
+  "unmei sagashi - マカロニえんぴつ": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "unprepared breakup": {
+   "mood": null,
+   "team_match": false
+  },
+  "unspecial": {
+   "mood": null,
+   "team_match": false
+  },
+  "upside down original chic - diana ross": {
+   "mood": null,
+   "team_match": false
+  },
+  "vai matar papai": {
+   "mood": null,
+   "team_match": false
+  },
+  "very special - debra laws": {
+   "mood": null,
+   "team_match": false
+  },
+  "vetri maaran s arasan fire glimpse silambarasan tr anirudh kalaippuli s thanu manish shah": {
+   "mood": null,
+   "team_match": false
+  },
+  "vibin - wxoda": {
+   "mood": null,
+   "team_match": false
+  },
+  "vitória souza vou me levantar": {
+   "mood": null,
+   "team_match": false
+  },
+  "você me vira a cabeça": {
+   "mood": null,
+   "team_match": false
+  },
+  "vogue": {
+   "mood": null,
+   "team_match": false
+  },
+  "vogue - don toliver": {
+   "mood": null,
+   "team_match": false
+  },
+  "vonoff1700 or sum": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "wesley safadão baile do w viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão bicicletinha viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão boy do carrão viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão devagarinho viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão farra de verão viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão louquinha viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão na frente do cabaré to nem aí cachorrão na madrugada que swing é esse": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão praia de jacumã viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão ritmo do encaixa viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "wesley safadão vai toma viva ws no modo prime": {
+   "mood": null,
+   "team_match": false
+  },
+  "what i want to hear from you": {
+   "mood": null,
+   "team_match": false
+  },
+  "what s up - ari": {
+   "mood": null,
+   "team_match": false
+  },
+  "when it snows - lee mujin": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "when you miss me": {
+   "mood": null,
+   "team_match": false
+  },
+  "white snow": {
+   "mood": null,
+   "team_match": false
+  },
+  "why do you love me": {
+   "mood": null,
+   "team_match": false
+  },
+  "with": {
+   "mood": null,
+   "team_match": false
+  },
+  "words i didn t mean": {
+   "mood": null,
+   "team_match": false
+  },
+  "wyw my sweetie jerseyclub - nissi 25hzz": {
+   "mood": "phonk",
+   "team_match": false
+  },
+  "xg depends": {
+   "mood": null,
+   "team_match": false
+  },
+  "y no es mentira": {
+   "mood": null,
+   "team_match": false
+  },
+  "ya fue": {
+   "mood": null,
+   "team_match": false
+  },
+  "ya hit": {
+   "mood": null,
+   "team_match": false
+  },
+  "yes tokyo - ebidan ebisu gakuen boys club": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "yfn lucci exposed": {
+   "mood": null,
+   "team_match": false
+  },
+  "yoasobi music": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "you i - akasick": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "you re under arrest": {
+   "mood": null,
+   "team_match": false
+  },
+  "you re under arrest - illit": {
+   "mood": null,
+   "team_match": false
+  },
+  "you say it s not love": {
+   "mood": null,
+   "team_match": false
+  },
+  "youngboy never broke again exit": {
+   "mood": "meme",
+   "team_match": false
+  },
+  "ytb fatt zai on da otherline": {
+   "mood": null,
+   "team_match": false
+  },
+  "zavyre don t let go": {
+   "mood": null,
+   "team_match": false
+  },
+  "zezé di camargo espelho das recordações dvd canta mirosmar": {
+   "mood": null,
+   "team_match": false
+  },
+  "zlatan peruzzi shoday inferno": {
+   "mood": null,
+   "team_match": false
+  },
+  "zé felipe felipeamorim acerteiproducõess ai bebê": {
+   "mood": null,
+   "team_match": false
+  },
+  "zé vaqueiro joão gomes tempo perdido": {
+   "mood": null,
+   "team_match": false
+  },
+  "zé vaqueiro wesley safadão melatonina": {
+   "mood": null,
+   "team_match": false
+  },
+  "あいみょん 桑田佳祐 なごり雪": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "こんこんクシャンのうた 童謡": {
+   "mood": null,
+   "team_match": false
+  },
+  "だって僕は": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "だって僕は 星街すいせい": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ふぉ ゆ": {
+   "mood": null,
+   "team_match": false
+  },
+  "めいちゃん nqrse": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "アンハッピーリフレイン 星導ショウ": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "エバーグリーン": {
+   "mood": null,
+   "team_match": false
+  },
+  "ゴダイゴ モンキー マジック the first take": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ゴダイゴ 銀河鉄道999 the first take": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "セレナーデ なとり covered by シェリン バーガンディ ジョー 力一": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "バディーズ": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ブロッコリーアイスクリームはすき - super simple 日本語": {
+   "mood": null,
+   "team_match": false
+  },
+  "プレイバック": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "ラブリーズン 原因は自分にある": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "乃木坂46 music": {
+   "mood": null,
+   "team_match": false
+  },
+  "吉田仁人 愛の形": {
+   "mood": null,
+   "team_match": false
+  },
+  "君と生きて君と死にたい キタニタツヤ wanna live and die with you tatsuya kitani": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "恋の前ならえ - official髭男dism": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "星街すいせい ビビデバ the first take": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "春が灯り when spring glows": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "桜井和寿 桑田佳祐 奇跡の地球": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "米津玄師 春が灯り kenshi yonezu harugatomori": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "脳漿炸裂ガール 歌ってみた めいちゃん ツバサ てんぱ 弱酸性": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "超特急 halloween 2026 日本の妖怪": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "그때 우린": {
+   "mood": null,
+   "team_match": false
+  },
+  "그해 겨울은 - 포지션": {
+   "mood": null,
+   "team_match": false
+  },
+  "꿈꾸던 어른이 되었나요": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "머무르 꿈꾸던 어른이 되었나요 원곡자 등장 노래 한 소절에 난리 난 주변 반응ᄃᄃ": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "반창꼬": {
+   "mood": null,
+   "team_match": false
+  },
+  "삐그덕": {
+   "mood": null,
+   "team_match": false
+  },
+  "사랑하지 않아서 그랬어": {
+   "mood": null,
+   "team_match": false
+  },
+  "영원을 너와 함께": {
+   "mood": null,
+   "team_match": false
+  },
+  "유령열차 하츠네 미쿠 카사네 테토": {
+   "mood": "jpop",
+   "team_match": false
+  },
+  "은하는 억천만 - d hack": {
+   "mood": null,
+   "team_match": false
+  },
+  "참을 수 없는 건 이별뿐이라서": {
+   "mood": "indie",
+   "team_match": false
+  },
+  "충돌 collision - stray kids": {
+   "mood": null,
+   "team_match": false
+  }
+ },
+ "ids": {
+  "-3n0Po1zOqU": "hey say jump romeo juliet",
+  "-Hi8eywg9cE": "flower in a hurricane",
+  "-I9EFJ-jHs8": "olha só onde eu tô",
+  "-Of8jeQ_6s8": "ラブリーズン 原因は自分にある",
+  "-kJi9bWZXIk": "だって僕は",
+  "-kXmc3SG5Zc": "meus dedinhos música infantil e aprendizado",
+  "-ov83ClxtSI": "unspecial",
+  "03dREIqp0l4": "irmãs pina em meu condomínio ela me ignora",
+  "0YUf_KhU1-U": "bruno rosa primeiro de abril a culpa é sua",
+  "1-hn5_xwh6E": "バディーズ",
+  "12s3TIigzeI": "love is blind",
+  "13SIThoH_54": "사랑하지 않아서 그랬어",
+  "1KH0WvbAufg": "one small day",
+  "1THMm8vHYPM": "timelesz",
+  "1_RRbUO-wtg": "d block europe graduation baby",
+  "1mad1SxvQek": "桜井和寿 桑田佳祐 奇跡の地球",
+  "1zK8m3hPjjQ": "slidin choreography",
+  "214_iL5BQrI": "luxury cheema y gur sidhu punjabi song 2026",
+  "222454852260487168": "all i want for christmas is you - mariah carey",
+  "223332957908934657": "rechazame - prince royce",
+  "2Q7A8fFKjzA": "from 超特急 bullet train 1st dome live",
+  "2_k3Z0QY9zY": "resenha das resenhas videoclipe oficial",
+  "2pIRdpQhvpU": "daddy cool shah rukh khan kareena sachin jigar arijit boney m shilpa kumaar",
+  "2zg2_mUQjEM": "when you miss me",
+  "3EeJub4m1-E": "lil baby mr do something",
+  "3WRzO0nFX4A": "vogue",
+  "3eId1eZ0TxM": "fuerza regida sentimental",
+  "3ojUPaBrsOI": "one love heals another",
+  "4L-SOQIJaUU": "超特急 halloween 2026 日本の妖怪",
+  "4P1mCQC9sBg": "zezé di camargo espelho das recordações dvd canta mirosmar",
+  "4XfdFK1ZxG8": "diovane severo vai matar papai",
+  "4Y4hZ1s1atA": "rm invite only",
+  "4ZZ5oRgF5qw": "stt navaan sandhu bajwa rxtro",
+  "4d0Yeie4c7c": "rubi",
+  "4lbiJey7BDU": "anuel aa",
+  "4m_xJMXBIWE": "marnz malone december 10th",
+  "50lYGY3F8_s": "꿈꾸던 어른이 되었나요",
+  "5goR0LozZvY": "aiuta",
+  "5ww7EojtJyY": "why do you love me",
+  "6-JFGIkpfxg": "dj monster tell it to my heart",
+  "6479997002225552141": "you i - akasick",
+  "6642207277117410049": "nichiyoubi - back number",
+  "6654340338213194497": "apple pie - back number",
+  "6683038906285295618": "pink - akasick",
+  "6691266021686250242": "mooo - doja cat",
+  "6696416485675370498": "last christmas - wham",
+  "6698820905470003205": "kohakuironomachi syanhaiganinoasa - quruli",
+  "6698829890117961734": "kohakuironomachi syanhaiganinoasa - quruli",
+  "6704981669079681026": "you i - akasick",
+  "6705084124861827073": "very special - debra laws",
+  "6787732528389163009": "louise - tv girl",
+  "6791240601619662849": "santa tell me - ariana grande",
+  "6859707993320065026": "koko ni aru - d hack",
+  "6870951356190967809": "love options - bestie",
+  "6874986969026267137": "face - nu est",
+  "6881565866190702593": "gee - girls generation",
+  "6913594368003688450": "a - got7",
+  "6913628344814667778": "a little girl - ohhyuk",
+  "6913639396306585602": "stop stop it - got7",
+  "6919100601457215489": "ramalama - róisín murphy",
+  "6927279337717401601": "upside down original chic - diana ross",
+  "6928634453870774273": "bound 2 - kanye west",
+  "6931035436601870337": "sutekinanitiyoubigyu gyu good day - mana ashida",
+  "6931068848372205570": "maru maru mori mori - kaoruto tomoki tamani mukku",
+  "6939022211827943426": "sayonara baby - miliyah",
+  "6947530099001182210": "shiwaawase - vaundy",
+  "6950942462173186049": "insomniac - memo boy",
+  "6963553764586309634": "ブロッコリーアイスクリームはすき - super simple 日本語",
+  "6980525954456094721": "그해 겨울은 - 포지션",
+  "6R17UPuUdyg": "pedro sampaio mc marsha mc iguinho ct gordinho bolado bate coxa",
+  "6v8iaDNgP6E": "ferrugem o que eu faço amanhã",
+  "7001023039190075394": "only - lee hi",
+  "7006140925487384577": "h s k t - lee hi",
+  "7016313555595855873": "은하는 억천만 - d hack",
+  "7037281203833014274": "amor malvadinho - toque dez",
+  "7037415190756853761": "when it snows - lee mujin",
+  "7039636729310545922": "must have love - brown eyed girls sg wannabe",
+  "7110078193066854402": "恋の前ならえ - official髭男dism",
+  "7137719140295149570": "last christmas - wham",
+  "7140421880682383362": "d e a t h m e t a l - panchiko",
+  "7170387724325619714": "did you forget - 이승철",
+  "7194432311318808578": "meow meow meow - koresawa",
+  "7211105586333632514": "beauty school dropout from grease - frankie avalon",
+  "7223723135362304001": "growing for a dream - waka",
+  "7234252424070891522": "충돌 collision - stray kids",
+  "7239848717925943298": "follow me - rochelle jordan",
+  "7250318045363832833": "super ski - lucki",
+  "7265895723914184706": "on the street - leellamarz",
+  "7336534306036845313": "meow meow meow - koresawa",
+  "7343016593004251138": "selling radio - sukihana",
+  "7369728644731635713": "purple rain - prince the revolution",
+  "7370364561877321729": "stolen from each other - nova charisma",
+  "7392295886560167953": "dod - jt",
+  "7393199330905262096": "angel of my dreams - jade",
+  "7421705438985652240": "dried flower - imase",
+  "7431695214953482256": "i want to be loved - yumcha",
+  "7445345666976631558": "training season - dua lipa",
+  "7511161791681316881": "still waiting for your reply ojisan style text - yoshimoto ojisan",
+  "7597832011098589200": "life is beautiful - ryukku to soine gohan",
+  "7605387094776662054": "impulsive - thekidszn",
+  "7613798254214187009": "coming up roses - harry styles",
+  "7641080354007664657": "bad - ateez",
+  "7644119804865808400": "kyawa poppin doo - ilife",
+  "7646503537715611649": "the feeling - steve lacy",
+  "7646573656474961936": "can i ride - very good",
+  "7654277067778279425": "yes tokyo - ebidan ebisu gakuen boys club",
+  "7657504367117289473": "pretty girl - rescene",
+  "7662052657323313153": "nothing - steve lacy",
+  "7662843473591535633": "thursday - coogie leellamarz crush",
+  "7664476386841741313": "koi hajimemashita - love",
+  "7670998268944353296": "5am - koresawa",
+  "7672323644488632321": "unmei sagashi - マカロニえんぴつ",
+  "7673756633457362945": "dainty flower song - holidays in united states",
+  "7675336966669518864": "i m gonna toesa - soyeon",
+  "7678781752288495633": "wyw my sweetie jerseyclub - nissi 25hzz",
+  "7679445127987759120": "for okinawa - yao",
+  "7680148458142255879": "musubi - ayumu imazu",
+  "7680715246777501713": "nicole kidman - adéla",
+  "7682713080577657621": "all i want is jerseyclub - whyslow carpe pxrker",
+  "7682898643435554832": "music all over her body - finn askew",
+  "7683550930130257937": "bow bow bow - zeddy will",
+  "7685278391612246033": "what s up - ari",
+  "7688203344549185552": "tamagawa de koi shitai - yuu ichijo",
+  "7689241541298555681": "shotta s - season 25",
+  "7689586231114942470": "my moon my man - finneas",
+  "7690525483931486209": "count to love - boynextdoor",
+  "7690951523102132245": "erica western teleport - emperor x",
+  "7691571167316363265": "looks can kill - ive",
+  "7691831442377148417": "geme baixo - mc jvila menor mc dj dael g a",
+  "7693457272290543617": "o recalque da ex eu vou ter que comer a tal da lais - mc nauan mc marofa dj mau mau gorila mutante badola",
+  "7693472826812844033": "drip - ateez",
+  "7693483161800149044": "vibin - wxoda",
+  "7693697225445246977": "flower in a hurricane - justice tame impala sza king gizzard the lizard wizard",
+  "7694212705587120180": "neon - a2o a2o lite",
+  "7695336447939184646": "hold on - filix wang",
+  "7695345537806026753": "bandoleira - mc ryan sp nego trufa dj glenner dj daltin no beat",
+  "7696483778710210612": "deserve - babymonster",
+  "7696600654545963060": "seesaw - crush",
+  "7696745720070850566": "12 o clock - jeonghan joshua",
+  "7696835094917548033": "you re under arrest - illit",
+  "7697010651306838068": "housewife - tate mcrae",
+  "7700941355434084358": "pop - illit",
+  "7701470265163712513": "resenha dos amigos 2 0 - joão pedro",
+  "7703787396237068294": "desfile bélico - tokiodk pietro zucaratto",
+  "7704110454595979316": "angel bite - tomorrow x together",
+  "7707225794753399560": "kokuhaku - ayumu imazu",
+  "7707273351147866118": "sakuranbo - yena",
+  "7707729482472753153": "giiirip - bigbang",
+  "7709028064324438022": "bate coxa - pedro sampaio mc iguinho ct gordinho bolado mc marsha",
+  "7710007897186584628": "não sabe se é - lywie mc jhey",
+  "7710397611806558260": "burn this shit down - travis scott",
+  "7711394628579493894": "huss huss tweenslop - h11t",
+  "7712167566790658100": "resenha 011 - dg e batidão stronda mc livinho mc jvila mc don juan dlima7 davi motta iguzin mc davi mc dricka mc mari mc lele jp gaab",
+  "7713001709992167430": "brotou la no borel - mc fantxma mago rlk dj gabriel do borel pocah",
+  "7714589615749171207": "kokuhaku - ayumu imazu",
+  "7715244567897491462": "vogue - don toliver",
+  "7715328972654430209": "resenha dos amigos 4 0 - dg e batidão stronda luan pereira zé vaqueiro felipe amorim",
+  "7716729413162010625": "resenha 062 - dg e batidão stronda sofia reis mc livinho humberto ronaldo camila miranda mc don juan mc mari panda davi motta mc jvila iguzin mc dricka mc luuky mc kevinho joão neto frederico gaab bruno denner mc marks thiago brava vitti mc davi dlima7",
+  "78iVnV4HU9Y": "straight up karan aujla mxrci aujla szn 1",
+  "7ETzUN2mxS0": "mazzel only you from mazzel 1st arena tour 2026 shall we hit the banquet",
+  "7dIDWELh0T0": "hump back 拝啓 少年よ the first take",
+  "7qCrVYnpLF8": "wesley safadão vai toma viva ws no modo prime",
+  "8WNKpC18PK0": "fuerza regida y todo para qué",
+  "8aoYUxGMz3E": "君と生きて君と死にたい キタニタツヤ wanna live and die with you tatsuya kitani",
+  "8bYeqF9EqN8": "after a long time",
+  "8eCstqv4zSo": "ya hit",
+  "8eP2y9CqhlQ": "jux tiwa savage shoday tension",
+  "8oiyutRI3nI": "プレイバック",
+  "9EjJSngEar8": "kaymuni kryptonite",
+  "9YqBc0zc-LU": "freya skye crushed",
+  "9_00Hs38C5c": "don xhoni haram",
+  "9asQCHyZo_M": "louis v cheema y gur sidhu gurlez akhtar punjabi song 2026",
+  "9soFGyRwvcM": "triple",
+  "A5m6naJdDWU": "did you miss me",
+  "AE8HrVUTqaU": "niziu jolly jolly m v",
+  "AYukwXNWXZY": "akcent i m sorry afro house afro sense",
+  "AdY4Py_RwtM": "머무르 꿈꾸던 어른이 되었나요 원곡자 등장 노래 한 소절에 난리 난 주변 반응ᄃᄃ",
+  "AekoreVSvXw": "cafetinagem completa mc ig",
+  "BKXA1s0fmL0": "be first dance on christmas from tbs系",
+  "BPZkZpGMpXA": "king tu mil jaaye shah rukh khan deepika sachin jigar arijit ed sheeran madhubanti kumaar",
+  "BP_h600LJ5s": "a maior resenha do mundo ao vivo resenha 011 dg e batidão stronda mc jvila e convidados",
+  "C0wD-cPkOjo": "racin to the grave",
+  "C2_wNCBQAk8": "こんこんクシャンのうた 童謡",
+  "C2lUdXXLDWQ": "fuerza regida el próximo viernes",
+  "CA8QHCRv3Ek": "ren falling down again",
+  "CPs1FSFN38E": "ko1keyz white love",
+  "CXEYs5NzXEg": "wesley safadão farra de verão viva ws no modo prime",
+  "CbqGuHboaDI": "m lk",
+  "Cf8vPNr_9nM": "ren the revolution will be televised",
+  "CmcQx1_oR7M": "only lover",
+  "DCOohrOPgFI": "free your mind x show me love",
+  "DCqHjkDmwjc": "foogiano the misunderstood truth",
+  "DDuNMxDZ0l4": "ryosuke yamada jeonghan afterglow",
+  "DV3A98T6ERo": "simaria whisky com saudade",
+  "Dog4cKZ-EXc": "sidhu moose wala phantom ferrari intense new punjabi song 2026",
+  "E1CWaZo8I74": "wesley safadão praia de jacumã viva ws no modo prime",
+  "E4OM2WacaWY": "春が灯り when spring glows",
+  "EAnOKe_B4k8": "looks can kill",
+  "EQKMq9Zdz20": "sentimental",
+  "EWLIVoDJ26s": "bigbang 기립 performance",
+  "EbJShaJGVOk": "ren i m not afraid of anything",
+  "EgXkduRe9ZU": "mahiya badshah x shreya ghoshal mahiya",
+  "EiFrCzWnQz0": "ef moon me gan gan",
+  "EjcP7B2FyXU": "hayawn day",
+  "F8YyP5wtvVw": "m lk ザッツ 超常",
+  "FPWXzIMeHpc": "resenha 031 dj win delano mc l da vinte mc cj mc josh ws da leste kost e granfino",
+  "FPl3OLmWLCY": "sazón dany ome y kevincito el 13",
+  "Fu8HvqpAkyc": "shakin stevens merry christmas everyone",
+  "G2F1cA0cGVk": "fox bd ytb fatt chicken pimpin",
+  "GA0krf5-X-k": "ferrugem você me vira a cabeça",
+  "GAlsKVvJ-lM": "one",
+  "GH_Mt5m68sU": "perfume árabe michele andrade e netto brito",
+  "GPNePSlf62U": "kevin gates this dat",
+  "GQHoSAnzsRg": "300 no 7 mc gp mc luuky e mc jvila",
+  "GQmCfmCH4ak": "wesley safadão ritmo do encaixa viva ws no modo prime",
+  "GleqB38b8YU": "cynthia erivo travis barker perform phil collins in the air tonight rock hall 2026 induction",
+  "GloRdus61bw": "a beautiful farewell",
+  "HFKpIXxb9gk": "fuerza regida por mujeres cómo tú",
+  "HN9tgwyWEQQ": "touched by the bbc",
+  "HQoB61gvVOw": "jamie miller babydoll",
+  "HZYCRInBHF0": "bruno rosa até você voltar alô porteiro",
+  "HddRXCXK-jk": "nocap close the curtains",
+  "HhZsa-hM1eE": "cura me senhor louvor para receber cura e restauração hoje",
+  "HlT6mxxt6Ek": "addicted",
+  "Hn0IiJlBV8Y": "kenshi yonezu lemon music 10億回記念 celebrating 1 billion views",
+  "HsJEpOH20SU": "o holy night beautiful irish celtic christmas carol gaelic whispers",
+  "I4lgL7W_NNA": "jeezy al pacino",
+  "I83-uq6iwcM": "be first now u know music",
+  "IBQHG9_auBE": "costel biju se distreaza sefele club oxya 2026",
+  "IJWy1CBVeAk": "shakin stevens merry christmas everyone",
+  "IOoPL_zmLqk": "baba marley cheema y gur sidhu punjabi song 2026",
+  "IQI2qaqHFlg": "giiirip",
+  "InsmU1XAyeo": "hiltz stash house",
+  "J1IzMlgkjSw": "a maior resenha das américas ao vivo verão agroplay resenha dos amigos",
+  "JBl3zhHpnzo": "o maior encontro do ano ao vivo resenha 062 funk e sertanejo juntos",
+  "JKtfFMmOsFc": "go with the flow",
+  "JP2kVv1hABw": "pump up the jam x lose my breath",
+  "JPJokqIoIJI": "a2o soul dancing in the dark music",
+  "JRQAPPCV4tw": "snowy forest café cozy indoor jazz",
+  "JwY-gRQ57ys": "pedro sampaio mc marsha mc iguinho ct gordinho bolado bate coxa",
+  "K1Y5YLdt6n0": "acoustic 優里 matty 川崎鷹也",
+  "K52lKbQymHg": "yoasobi music",
+  "KNxOsXS837E": "beef",
+  "KcXLhOIRtDo": "one last breath",
+  "KccAOdiy4SU": "call my name",
+  "Ke_LBZnJZ6A": "fuerza regida te juro que te amo",
+  "KoCaq2SAKxI": "wesley safadão boy do carrão viva ws no modo prime",
+  "KqU_w7pb8g8": "アンハッピーリフレイン 星導ショウ",
+  "L-WkxnJHujw": "mari fernandez e eduardinho dos teclados farra é comigo",
+  "LIs8CEefTpE": "el gallo mas grande",
+  "Ln5KC1DWQpA": "ak 69 seasons",
+  "M3ubvEQqq-o": "영원을 너와 함께",
+  "M4qX5wzx-wY": "harry styles coming up roses",
+  "M77MbbdVcsI": "fullychop wya",
+  "MJcs8odpuBY": "zé vaqueiro wesley safadão melatonina",
+  "MXjqt0XBw9s": "めいちゃん nqrse",
+  "MZXtFVDkWEo": "grupo benzadeus cantorfarias quem será para tudo 1 metro e 65",
+  "MjsZNCn89OA": "sixtones バディーズ story movie",
+  "MvnjVVUggIc": "goon god freaky holidays",
+  "MyNQKAH30N8": "ferrugem sufoco",
+  "N5QSESETuKE": "radwimps 娑婆堕罵 shabadaba",
+  "NUCu7Y7CfAc": "luxury cheema y",
+  "NWj18SzBAPI": "sixtones closer",
+  "NjGPGcZpmtc": "sinho",
+  "NtvF_KPUU-Y": "kodak black picture me",
+  "OBgqMAF09mg": "m lk しおざきわんだーらんど",
+  "OLpUvNGm124": "love two",
+  "ORBpWqevWQE": "savndo county lines 4",
+  "OidxaixiUyY": "ferrugem além da cama",
+  "OkWueN59pWM": "new life",
+  "OzhgQxSoljI": "乃木坂46 music",
+  "PQcROaeJmlA": "wesley safadão louquinha viva ws no modo prime",
+  "PhosUTeQREA": "tell me it s okay",
+  "PuJRiSCuOnI": "in my head",
+  "QTES-Ku-Cb0": "脳漿炸裂ガール 歌ってみた めいちゃん ツバサ てんぱ 弱酸性",
+  "QVlxd68Wqa0": "bigxthaplug give it all",
+  "Qj6pFa0LMB8": "vonoff1700 or sum",
+  "Qkfdl-udUxA": "be first dance on christmas music",
+  "Qm6q2WES9rg": "fool",
+  "R7cHKQ2rw7w": "good night",
+  "R7xuG7Ps_xk": "jo1 matcha performance",
+  "RMXe4RnC-m8": "shotta s",
+  "RPdxVpaHjHA": "rihanna stay",
+  "RbFJ-eb_7vs": "hana slidin music",
+  "RoWBsYWLBxk": "leo de la rosiori adnana habar n ai tu cat te iubesc",
+  "RsbwaXJJssQ": "kaylee",
+  "Rv_unO1n6U8": "ふぉ ゆ",
+  "Rw3ekit855g": "glorilla jiggly bow bow",
+  "RwOj0vVcLFk": "zavyre don t let go",
+  "SGunf5z9czI": "white snow",
+  "SqYqwF-0ye4": "natanzinho lima ela só pensa em beijar na favela",
+  "SsUU0-rysY4": "drip",
+  "T0rVuheJOp8": "laja x anuel aa tussi",
+  "TCShwfX8oJI": "anuel aa",
+  "TGPA37jWtJg": "참을 수 없는 건 이별뿐이라서",
+  "TQLVa3iVtTw": "ok ok ok",
+  "TpxDbf0dHl0": "ferrugem a loba",
+  "UCX3RpNsc6Y": "zé vaqueiro joão gomes tempo perdido",
+  "UWCwaMY6Uo4": "sia snowman",
+  "UbvEn0qDZuU": "el dueño de tu amor by los jrs",
+  "UhgzAZ6u7so": "solo recording",
+  "Ulrx6WsSwkA": "bossman dlow verified",
+  "Upwv_9hJbAs": "ozuna x de la rose malas ideas",
+  "V0BL03EMZbI": "ferrugem faz uma loucura por mim",
+  "VHhF4tS839c": "você me vira a cabeça",
+  "V_kzqTam8lQ": "finest thing",
+  "Vt-iCfowxfI": "유령열차 하츠네 미쿠 카사네 테토",
+  "VtbHMLZgrPU": "dj party 71 call of the sun tropical house slap house eurodance 2026music",
+  "VutL4kLijHM": "shuuds everyone s uptopk",
+  "W6JmUf7vaSU": "cocoș de la călărași dorinta de crăciun prea târziu moșule oficial 2026",
+  "WA680_At8NQ": "disturbia x where them girls at",
+  "WAdnYzdROQc": "tom macdonald talk to god",
+  "WJsW1LmLNNY": "love 恋 はじめました from 9th anniversary premium concert",
+  "W_Z1abJ6des": "toni de la brasov scrie i moșului de mine ce sarbatoare mișto oficial 2026",
+  "WaRaeA7RlGg": "la noche perfecta",
+  "Wc1XvAvyl0U": "one day",
+  "Wq_iqOyOgv8": "felipe rodrigo cuidar de mim nosentimento",
+  "XDZgfLuslXI": "i tried to unlove you",
+  "XFmoMUIjrvA": "jozi one of one prod mb music",
+  "XMPVhbO2YaE": "milkshake emilly vick e void",
+  "XO1h5G6xytU": "daddy yankee and diljit dosanjh pokito",
+  "XdrBvXrDOrg": "jamie miller babydoll",
+  "Xm2c0L-Xgdg": "dancing in the dark",
+  "Y4nJWY4FXd0": "geme baixo mc jvila menor mc e g a",
+  "Y7FBXiPpfDo": "ayumu imazu 告白",
+  "YK7MEcvpHnA": "kokuhaku",
+  "YNtgQdfvhag": "fall out boy aces",
+  "Yl-nQ_V-bAA": "vetri maaran s arasan fire glimpse silambarasan tr anirudh kalaippuli s thanu manish shah",
+  "YlfnMZCLUVI": "wesley safadão devagarinho viva ws no modo prime",
+  "YtQfjSscRZA": "natanael cano x tito double p x victor mendivil x ovi dmx",
+  "ZVvlCy99AQg": "james blunt another year",
+  "ZiKayKXggHA": "b zai live tour 2026 rock n dol in 日本武道館 より",
+  "ZpCegSZwM7s": "squash shame on you music",
+  "_D792AVbESU": "m lk 好きすぎて滅",
+  "_SzCMbcoD8k": "para que regreses",
+  "_e2zsZGYQ_g": "sienna spiro the end of the world",
+  "_m47swxun0c": "kash doll i m the prize",
+  "_pkO0foYi_Y": "fredo bang they hate my",
+  "_wbZvsDvzI4": "show me heaven",
+  "a0cjLAQv20s": "suiatsu",
+  "aEh0-zAhyLI": "ludmilla puterrier hitmaker bi festinha",
+  "aHR_u2_1Gno": "carns hill x k trap apple watch",
+  "aOy2eaALf9M": "ytb fatt zai on da otherline",
+  "aUgaXs3F62M": "ゴダイゴ モンキー マジック the first take",
+  "aXV0lWLBCu0": "even if i wake up alone",
+  "aXaxQKDbyRM": "al millón código fn el rabbanito",
+  "akkCnFdhPWo": "hugo e guilherme zé vaqueiro flash",
+  "aoPw-zA3KxU": "mazza l20 crazy story",
+  "aqc7Le9biKA": "y no es mentira",
+  "asEeZLgTrM8": "ionut florea hohavau",
+  "b2tM4bt4v24": "星街すいせい ビビデバ the first take",
+  "bB8rDZPNjyI": "삐그덕",
+  "bCDiytEKOPs": "harugatomori when spring glows",
+  "bUJ9rnVYQ0M": "acontece tarcísio do acordeon",
+  "bUzqUwIa0Po": "fuerza regida piensa en mí",
+  "bWKbN-Kswg4": "fuerza regida que no quede huella",
+  "bu-b9b_xfAk": "grupo benzadeus ainda gosto de você coração deserto por tão pouco",
+  "cCpBqHKPh-E": "abm 귀귀 강강술래",
+  "cIXnslm1D9Y": "suzuki",
+  "cKx9TeXMx1M": "zlatan peruzzi shoday inferno",
+  "cQXuZ6RxdU0": "racionais mc s mano brown o chefe ii",
+  "casgaAIJcSs": "the weeknd michael mcdonald justice my only vice starting from zero gtavi the game awards",
+  "cehi0vYK9hQ": "cutie street",
+  "cluNgJHvjME": "vitória souza vou me levantar",
+  "dKfRwHimEmo": "one n only samba de night fever music",
+  "dRhZs-8nMyA": "could it be you",
+  "dfd7eeivxLE": "jyt which one",
+  "djeymlHkHEo": "my wish",
+  "eF4IF7qG9d0": "pra não pensar em você zezé di camargo luciano",
+  "eGEHubiSgXg": "flower in a hurricane",
+  "eHeZ354hKsE": "fuerza regida suzuki",
+  "efMH1vkJ9xM": "florin cercel doctore 2026",
+  "ehmpKCnX10w": "ren state of the arts",
+  "f93eEcyr7c8": "d block europe what u wanna do",
+  "f9LbbxIJPLo": "ゴダイゴ 銀河鉄道999 the first take",
+  "fHzGOXzIlGs": "m huncho lifetime",
+  "fKUKduhTP9I": "prankstar",
+  "fa0CE20a_9o": "prelude",
+  "feFu8JlE9kc": "through the seasons",
+  "fggf2ZZOTlA": "pull up cheema y gur sidhu punjabi song 2026",
+  "ftDNJhhJ22k": "xg depends",
+  "g9S18fcpNSQ": "night stage",
+  "gTWAJRwfb6M": "felipe rodrigo fala pra sua saudade nosentimento",
+  "gyaQwL86G_o": "deadpool ado ado ado 3",
+  "hYgM1BLkIhs": "tzanca uraganu mi am pus inima pe masa oficial",
+  "hdpP_cEts5c": "lnmldm hades66",
+  "i-z6xtJuZEM": "resenha dos amigos 4 0",
+  "iOKafiw3Erw": "takara 篩 music",
+  "iQlmY22gMII": "lil baby young thug rylo rodriguez all my partnas",
+  "iWr6sKxuArE": "dennis luísa sonza melody picolé",
+  "iXIv2XoADUo": "november kid echo",
+  "im45iuYwIZg": "a maior resenha do mundo ao vivo resenha 011 dg e batidão stronda e convidados",
+  "iwTMmPiktvY": "maratona educativa lava a mão zum zum zum escove o dentinho começar e terminar música",
+  "izDBFPw7JHg": "felipe rodrigo eu me rendo nosentimento",
+  "j9zK2cWrDKE": "anuel aa",
+  "jLU9OJI9YZ4": "eve s warning",
+  "jOXClDxfeHw": "wesley safadão baile do w viva ws no modo prime",
+  "jQkTSnx7n8I": "vai matar papai",
+  "jc8Vi11Pn2E": "jeezy pledge allegiance",
+  "k7dKLYE_NaY": "spring after winter",
+  "kSWGPxFDCuk": "fly away pt 2",
+  "kZgOmSgareI": "alô dono do bar devinho",
+  "kah_mp9tCtE": "吉田仁人 愛の形",
+  "kf4KuQvd8eY": "i don t mind",
+  "khwBi-fJ1Wo": "米津玄師 春が灯り kenshi yonezu harugatomori",
+  "kqNJ79SBLic": "last thing you need",
+  "kqW00xucSkU": "words i didn t mean",
+  "l21Q9UFl-Ac": "wesley safadão bicicletinha viva ws no modo prime",
+  "lBZ8ZW0pBNc": "tsumyoki lorna fuego love",
+  "lQUp5niLGiE": "gre4n boyz",
+  "lYXRhyvS0gM": "belly gang kushington ok",
+  "m9r6zW9vvnE": "resenha 011",
+  "mSeXTKI8Dzs": "youngboy never broke again exit",
+  "mV-jCLgpqHA": "suzuki",
+  "mkUF-ZHpb-0": "machine gun kelly",
+  "mmls-x8fVRs": "you say it s not love",
+  "mtdHlDa8kCs": "simaria como você fazia",
+  "nh3wjJ0mZc8": "resenha dos amigos 4 0 j eskine zé vaqueiro davi motta iguzin ana liz sofia reis camila",
+  "nqu_-c9WubI": "ラブリーズン 原因は自分にある",
+  "nrBsmCzbE0U": "inside out",
+  "nuxdOhAKTbU": "wesley safadão na frente do cabaré to nem aí cachorrão na madrugada que swing é esse",
+  "oAxI-KF4GNs": "セレナーデ なとり covered by シェリン バーガンディ ジョー 力一",
+  "o_iqqiJFSyY": "pastel",
+  "ohUHIShswkU": "krept konan you know",
+  "orEaBAoZoTk": "romeo santos prince royce la última bachata",
+  "owz0bYK5L-M": "real one s never break",
+  "pYhbFj-nMuA": "love isn t a weapon",
+  "pozGekTOAGs": "baco exu do blues marina sena mon amour",
+  "pqC23yN6ZxY": "masicka peppa pot",
+  "qQ4sal1iPTs": "mazza_l20 trackhawks",
+  "q_lNkzv0eA4": "b zai live tour 2026 rock n dol in 日本武道館 より",
+  "qohPx8aQES8": "amanece",
+  "qqzq7svqWCM": "hana special dance break",
+  "qsqvJpOgrWw": "you re under arrest",
+  "qsupgsXpQg4": "meme tonight",
+  "quTbRIWcrg4": "tayrone e natanzinho lima alô como vai bregão do tayrone",
+  "rChk58FS-ws": "yfn lucci exposed",
+  "rIYlA2j5WBI": "unprepared breakup",
+  "rhpcH2IwNYg": "the guest",
+  "rlYOsUfpi3M": "neon",
+  "rodFpxo7wkE": "with",
+  "sIsWvrJQhMw": "imp period",
+  "sSicwfq9EjA": "tiësto reflekt",
+  "sXsY9gj5zXk": "top uh it",
+  "sftYnRnOHCg": "dilsinho e yan displicente 22 minutos bipolar",
+  "srSGDJOz4BM": "alaakaa loova song om dhanush mammootty sai pallavi rajkumar sai",
+  "t23bUf0YU4k": "반창꼬",
+  "t2_6KkREZ1E": "bogdan dlp iubire mare",
+  "t_U1Llo9S9w": "sixtones 6thアルバム 初回盤b収録ユニット曲digest",
+  "tjNEsUV9JRk": "number_i a t w",
+  "tvNRE7SfBSQ": "a beautiful farewell",
+  "u-TzjtCCrOU": "tee grizzley merry christmas",
+  "u5EsL0n69-g": "slim 2r2d",
+  "uCl4gadbjHY": "fox bd klive khristian",
+  "uISnliKwvu8": "bring me the horizon sega bodega sonic 4 soundtrack prototype",
+  "uVJbAiQjSbs": "fredo bang blame fredo",
+  "uXymCnWk9LI": "olivia rodrigo take me home",
+  "v08NK0Fccj8": "grupo firme el esparza cuando yo me muera",
+  "v3XAAzPOWyg": "drunk",
+  "vA5S5FsVz-c": "question mark",
+  "vPuFd6XJcM4": "だって僕は 星街すいせい",
+  "vWh1ExXztHU": "vai matar papai",
+  "vZpKZDieK00": "gastando verdes",
+  "vg0cFEA2qHo": "fujii kaze hachikō from pre prema tour",
+  "vxOrZmq_doQ": "prometiste volver",
+  "wG7pnZttup8": "nct dream 엔시티 드림 boogie woogie",
+  "wMGpj3HZjHE": "illit 체포하겠어 tbs",
+  "x2kVWJDsJgQ": "あいみょん 桑田佳祐 なごり雪",
+  "xDiYQl0XfYo": "back number ヒロイン from",
+  "xWZI00gkFRk": "team c yolo you only live once music",
+  "x_yewL43bPQ": "ain t goin",
+  "xiDCjDYmlW8": "simone mendes cada volta é um recomeço part olucianocamargo",
+  "xnuWLmWmkyQ": "simone mendes passou da conta part brunoemarroneoficial",
+  "xww9riQ0TKE": "ko1keyz celebrate dance practice fix",
+  "y-klhPVFblg": "isegye idol rebels",
+  "yBLebDvxH_U": "fuerza regida x neton vega la noche perfecta",
+  "yJwkbD6beKc": "ya fue",
+  "yKOdHTJB9IM": "last christmas music rivals disney uk",
+  "yiDDQ3jltCE": "esubalew yitayew leyetu gize new እሱባለው ይታየው ለየቱ ጊዜ ነው new music 2026",
+  "yictJ7koMwM": "pregúntale",
+  "yoeae5c7y0U": "be first missing from 読売テレビ",
+  "z-eMSH7Jaek": "エバーグリーン",
+  "z0em-2fqIZE": "no fuckery",
+  "zKsrs73wLJ8": "seishun sick",
+  "zNqXPy2iou8": "simone mendes só da você na minha vida part danieloficial",
+  "zQhJGoSvyAg": "lowkey",
+  "zS-SjbX_GZs": "그때 우린",
+  "z_yOtIX4Atw": "what i want to hear from you",
+  "zbX0rOT4swc": "zé felipe felipeamorim acerteiproducõess ai bebê",
+  "zuCwBjDnpFg": "clave especial maña"
+ }
+}

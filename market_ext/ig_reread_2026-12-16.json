@@ -1,0 +1,455 @@
+{
+ "read_at": "2026-12-16T12:53+09:00",
+ "source": "Instagram Graph API business_discovery(계정 추적 맥 · 공개 프로페셔널 계정만)",
+ "rule": "vosscore · buzzlytics IG 주간 최신 파일 위 20 합집합 · 조회수 큰 순 30 · 계정당 1회(최근 50개에서 shortcode 맞춤) · 하루 1번 · 한도 · 막힘이면 멈춤",
+ "calls": 18,
+ "stop": "Meta 사용률 80%",
+ "items": {
+  "DgyKAGoR50H": {
+   "url": "https://www.instagram.com/reel/DgyKAGoR50H/",
+   "account": "therock",
+   "views": null,
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 1,
+     "views": 32200000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "최근 50개 밖"
+  },
+  "Dg14I8egGTe": {
+   "url": "https://www.instagram.com/reel/Dg14I8egGTe/",
+   "account": "nateassets",
+   "views": null,
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 2,
+     "views": 30500000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "최근 50개 밖"
+  },
+  "Dgu8A_IxR0H": {
+   "url": "https://www.instagram.com/reel/Dgu8A_IxR0H/",
+   "account": "selenagomez",
+   "views": null,
+   "likes": 1699477,
+   "comments": 4563,
+   "published": "2026-12-09T16:00:56+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 3,
+     "views": 29100000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8KSUMRAWp": {
+   "url": "https://www.instagram.com/reel/Dg8KSUMRAWp/",
+   "account": "abbusif",
+   "views": 22386803,
+   "likes": 881474,
+   "comments": 3515,
+   "published": "2026-12-14T19:04:58+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 2,
+     "views": 18559959,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8k38lTtP-": {
+   "url": "https://www.instagram.com/reel/Dg8k38lTtP-/",
+   "account": "jozzoh12",
+   "views": 21420751,
+   "likes": 534790,
+   "comments": 610,
+   "published": "2026-12-14T22:57:29+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 5,
+     "views": 18162533,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8ZGbbyasM": {
+   "url": "https://www.instagram.com/reel/Dg8ZGbbyasM/",
+   "account": "espn",
+   "views": 19858486,
+   "likes": 922301,
+   "comments": 3556,
+   "published": "2026-12-14T21:14:08+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 7,
+     "views": 17709542,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "DgtTGzfBfbj": {
+   "url": "https://www.instagram.com/reel/DgtTGzfBfbj/",
+   "account": "brutamerica",
+   "views": null,
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 4,
+     "views": 15100000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "최근 50개 밖"
+  },
+  "Dg9Fz3wyDdp": {
+   "url": "https://www.instagram.com/reel/Dg9Fz3wyDdp/",
+   "account": "toxicpallavi",
+   "views": null,
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 4,
+     "views": 14968588,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "최근 50개 밖"
+  },
+  "DgzzWjwN0Pd": {
+   "url": "https://www.instagram.com/reel/DgzzWjwN0Pd/",
+   "account": "dogalyasamreels",
+   "views": 14469451,
+   "likes": 98580,
+   "comments": 242,
+   "published": "2026-12-11T13:18:06+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 1,
+     "views": 14395623,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8nBtrIFNL": {
+   "url": "https://www.instagram.com/reel/Dg8nBtrIFNL/",
+   "account": "_sweetzori",
+   "views": 13791803,
+   "likes": 364269,
+   "comments": 257,
+   "published": "2026-12-14T23:19:17+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 9,
+     "views": 12034597,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg0h4ExN4Hx": {
+   "url": "https://www.instagram.com/reel/Dg0h4ExN4Hx/",
+   "account": "lior",
+   "views": 13459236,
+   "likes": 831581,
+   "comments": 2401,
+   "published": "2026-12-11T19:57:03+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 5,
+     "views": 11900000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "DgzATFnx3fX": {
+   "url": "https://www.instagram.com/reel/DgzATFnx3fX/",
+   "account": "official_gilli_nata",
+   "views": 16736285,
+   "likes": 1233244,
+   "comments": 6288,
+   "published": "2026-12-11T05:47:20+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 6,
+     "views": 11400000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8hLQDv1Wg": {
+   "url": "https://www.instagram.com/reel/Dg8hLQDv1Wg/",
+   "account": "jennnyslin",
+   "views": 12890611,
+   "likes": 442412,
+   "comments": 867,
+   "published": "2026-12-14T22:24:24+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 11,
+     "views": 10897385,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8lbrUsjxi": {
+   "url": "https://www.instagram.com/reel/Dg8lbrUsjxi/",
+   "account": "picklesquad320",
+   "views": null,
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 12,
+     "views": 10535052,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "개인 · 비공개 · 없는 계정(건너뜀)"
+  },
+  "Dg9T1jgCAdg": {
+   "url": "https://www.instagram.com/reel/Dg9T1jgCAdg/",
+   "account": "_imprem241",
+   "views": 15884617,
+   "likes": 917508,
+   "comments": 12310,
+   "published": "2026-12-15T05:48:40+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 8,
+     "views": 10527466,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg-NYHfxJ4Y": {
+   "url": "https://www.instagram.com/reel/Dg-NYHfxJ4Y/",
+   "account": "rjnaved",
+   "views": 18434452,
+   "likes": 533343,
+   "comments": 8270,
+   "published": "2026-12-15T14:12:26+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 3,
+     "views": 10405785,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dgig__XB0JJ": {
+   "url": "https://www.instagram.com/reel/Dgig__XB0JJ/",
+   "account": "everybody_hatechriss",
+   "views": 9665972,
+   "likes": 134512,
+   "comments": 763,
+   "published": "2026-12-04T20:04:32+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 7,
+     "views": 9600000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "Dg8f2DNo4Mu": {
+   "url": "https://www.instagram.com/reel/Dg8f2DNo4Mu/",
+   "account": "top1.cmb",
+   "views": 14099274,
+   "likes": 1723392,
+   "comments": 5271,
+   "published": "2026-12-14T22:12:24+0000",
+   "read_at": "2026-12-16T12:52+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 15,
+     "views": 8797150,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   }
+  },
+  "DgsjEclxWwa": {
+   "url": "https://www.instagram.com/reel/DgsjEclxWwa/",
+   "account": "duolingobrasil",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 8,
+     "views": 8600000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg8vWzvTgV_": {
+   "url": "https://www.instagram.com/reel/Dg8vWzvTgV_/",
+   "account": "dozan_kumar",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 14,
+     "views": 8467112,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg80mYdza6f": {
+   "url": "https://www.instagram.com/reel/Dg80mYdza6f/",
+   "account": "gansuflavor",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 13,
+     "views": 8450227,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg7nwAmIpSC": {
+   "url": "https://www.instagram.com/reel/Dg7nwAmIpSC/",
+   "account": "being_amsal_",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 6,
+     "views": 7773183,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg81x1xJQcW": {
+   "url": "https://www.instagram.com/reel/Dg81x1xJQcW/",
+   "account": "cookming__",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 16,
+     "views": 7731108,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg4L6zWhRAK": {
+   "url": "https://www.instagram.com/reel/Dg4L6zWhRAK/",
+   "account": "lucavlad10",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 18,
+     "views": 5977388,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg9SDIet-qN": {
+   "url": "https://www.instagram.com/reel/Dg9SDIet-qN/",
+   "account": "ljka.shsj101",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 19,
+     "views": 5879393,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg9YVZbuC_Y": {
+   "url": "https://www.instagram.com/reel/Dg9YVZbuC_Y/",
+   "account": "cheetah.69216321",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "vosscore": {
+     "rank": 17,
+     "views": 5764725,
+     "file": "vosscore_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "DgshSNRulGu": {
+   "url": "https://www.instagram.com/reel/DgshSNRulGu/",
+   "account": "mrbeast",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 9,
+     "views": 5600000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dgss-Jdvww5": {
+   "url": "https://www.instagram.com/reel/Dgss-Jdvww5/",
+   "account": "chloearnoldtaps",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 11,
+     "views": 5000000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "DgsOFrtIrEv": {
+   "url": "https://www.instagram.com/reel/DgsOFrtIrEv/",
+   "account": "guardian",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 12,
+     "views": 5000000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  },
+  "Dg306IzxvFw": {
+   "url": "https://www.instagram.com/reel/Dg306IzxvFw/",
+   "account": "lany",
+   "views": null,
+   "read_at": "2026-12-16T12:53+09:00",
+   "listed": {
+    "buzzlytics": {
+     "rank": 13,
+     "views": 4800000,
+     "file": "buzzlytics_instagram_weekly_2026-12-16.json"
+    }
+   },
+   "error": "멈춤: Meta 사용률 80%"
+  }
+ }
+}

@@ -1,0 +1,778 @@
+{
+ "source": "anilist_ip_candidates",
+ "label": "AniList IP 사전 후보",
+ "url": "https://anilist.co/search/anime/trending",
+ "fetched_at": "2026-12-21T10:04:17+09:00",
+ "kind": "ip",
+ "origin": "AniList GraphQL (IP 사전 후보 · 방영 중 트렌딩)",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Black Clover Season 2",
+   "url": "https://anilist.co/anime/195604",
+   "aliases": [
+    "Black Clover 2nd Season",
+    "ブラッククローバー 第2期"
+   ],
+   "extra": {
+    "started": "2026-10-3",
+    "popularity": 122092
+   }
+  },
+  {
+   "rank": 2,
+   "name": "Full Clearing Another World under a Goddess with Zero Believers",
+   "url": "https://anilist.co/anime/205896",
+   "aliases": [
+    "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "信者ゼロの女神サマと始める異世界攻略",
+    "Clear the World Like a Game with the Zero Believer Goddess",
+    "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
+   ],
+   "extra": {
+    "started": "2026-10-11",
+    "popularity": 31045
+   }
+  },
+  {
+   "rank": 3,
+   "name": "Blue Box Season 2",
+   "url": "https://anilist.co/anime/189123",
+   "aliases": [
+    "Ao no Hako Season 2",
+    "アオのハコ Season２",
+    "Ao no Hako 2nd Season",
+    "アオのハコ 第2期"
+   ],
+   "extra": {
+    "started": "2026-10-4",
+    "popularity": 58762
+   }
+  },
+  {
+   "rank": 4,
+   "name": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "url": "https://anilist.co/anime/186541",
+   "aliases": [
+    "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+    "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+    "Saikyosoubi",
+    "めざめざ",
+    "ตื่นมาพร้อมอุปกรณ์ขั้นเทพกับยานอวกาศรอบนี้ พี่ขอเป็นทหารรับจ้างเสรี หาที่ซื้อบ้านเดี่ยวสักหลัง"
+   ],
+   "extra": {
+    "started": "2026-10-4",
+    "popularity": 36846
+   }
+  },
+  {
+   "rank": 5,
+   "name": "Dragon Ball Super: Beerus",
+   "url": "https://anilist.co/anime/206814",
+   "aliases": [
+    "ドラゴンボール超 ビルス",
+    "DBS Beerus",
+    "ดราก้อนบอล ซูเปอร์: บีรุส"
+   ],
+   "extra": {
+    "started": "2026-10-11",
+    "popularity": 35414
+   }
+  },
+  {
+   "rank": 6,
+   "name": "Even the Student Council Has Its Holes!",
+   "url": "https://anilist.co/anime/191656",
+   "aliases": [
+    "Seitokai ni mo Ana wa Aru!",
+    "生徒会にも穴はある！",
+    "生穴る",
+    "NamaAnaru",
+    "สภานักเรียนฉบับรั่ว!"
+   ],
+   "extra": {
+    "started": "2026-10-4",
+    "popularity": 66729
+   }
+  },
+  {
+   "rank": 7,
+   "name": "ONE PIECE",
+   "url": "https://anilist.co/anime/21",
+   "aliases": [
+    "ワンピース",
+    "海贼王",
+    "וואן פיס",
+    "ون بيس",
+    "วันพีซ",
+    "Vua Hải Tặc",
+    "All'arrembaggio!",
+    "Tutti all'arrembaggio!"
+   ],
+   "extra": {
+    "started": "1999-10-20",
+    "popularity": 779001
+   }
+  },
+  {
+   "rank": 8,
+   "name": "Firefly Wedding",
+   "url": "https://anilist.co/anime/205909",
+   "aliases": [
+    "Hotaru no Yomeiri",
+    "ホタルの嫁入り",
+    "Les Noces des Lucioles",
+    "วิวาห์แห่งหิ่งห้อย"
+   ],
+   "extra": {
+    "started": "2026-10-9",
+    "popularity": 70638
+   }
+  },
+  {
+   "rank": 9,
+   "name": "The Ramparts of Ice Season 2",
+   "url": "https://anilist.co/anime/213805",
+   "aliases": [
+    "Koori no Jouheki 2nd Season",
+    "氷の城壁 第2期",
+    "ปราการน้ำแข็งแห่งหัวใจ ซีซั่น 2"
+   ],
+   "extra": {
+    "started": "2026-10-2",
+    "popularity": 47666
+   }
+  },
+  {
+   "rank": 10,
+   "name": "The Exiled Heavy Knight Knows How to Game the System",
+   "url": "https://anilist.co/anime/180136",
+   "aliases": [
+    "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+    "追放された転生重騎士はゲーム知識で無双する",
+    "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+    "Juukishi",
+    "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan Jadi Tanpa Tanding Dengan Pengetahuan Gimnya",
+    "เกิดใหม่เป็นอัศวินเกราะหนักผู้ถูกขับไล่แต่ใช้ความรู้จากเกมจนไร้เทียมทาน",
+    "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры"
+   ],
+   "extra": {
+    "started": "2026-7-3",
+    "popularity": 83406
+   }
+  },
+  {
+   "rank": 11,
+   "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+   "url": "https://anilist.co/anime/207329",
+   "aliases": [
+    "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+    "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
+    "Chii-Fuyo",
+    "チー付与",
+    "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+    "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข",
+    "Изгнанный читер-чародей наслаждается беззаботной второй жизнью"
+   ],
+   "extra": {
+    "started": "2026-10-7",
+    "popularity": 64109
+   }
+  },
+  {
+   "rank": 12,
+   "name": "Tokyo Revengers: War of the Three Titans Arc",
+   "url": "https://anilist.co/anime/178083",
+   "aliases": [
+    "Tokyo Revengers: Santen Sensou-hen",
+    "東京リベンジャーズ 三天戦争編",
+    "Tokyo Revengers (Sequel)",
+    "Tokyo Revengers: Wojna trzech tytanów"
+   ],
+   "extra": {
+    "started": "2026-10-3",
+    "popularity": 44183
+   }
+  },
+  {
+   "rank": 13,
+   "name": "Mission: Yozakura Family Season 2 Part 2",
+   "url": "https://anilist.co/anime/213657",
+   "aliases": [
+    "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "夜桜さんちの大作戦 第2期 第2クール"
+   ],
+   "extra": {
+    "started": "2026-10-11",
+    "popularity": 12265
+   }
+  },
+  {
+   "rank": 14,
+   "name": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+   "url": "https://anilist.co/anime/207191",
+   "aliases": [
+    "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+    "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
+    "I'm a witch who's crush requested a love potion",
+    "惚れ魔女",
+    "Horemajo",
+    "Love Potion, la sorcière mal-aimée",
+    "สวัสดีค่ะ ฉันคือแม่มดที่ถูกคนที่แอบชอบขอร้องให้ทำยาเสน่ห์"
+   ],
+   "extra": {
+    "started": "2026-10-5",
+    "popularity": 41558
+   }
+  },
+  {
+   "rank": 15,
+   "name": "Ace of the Diamond act II -Second Season-",
+   "url": "https://anilist.co/anime/213658",
+   "aliases": [
+    "Diamond no Ace act II: Second Season Part 2",
+    "ダイヤのA actⅡ -Second Season- 第2クール"
+   ],
+   "extra": {
+    "started": "2026-10-11",
+    "popularity": 5515
+   }
+  },
+  {
+   "rank": 16,
+   "name": "A Returner's Magic Should be Special Season 2",
+   "url": "https://anilist.co/anime/172192",
+   "aliases": [
+    "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+    "帰還者の魔法は特別です 第2期",
+    "Gwihwanjaui Mabeobeun",
+    "Teukbyeolhaeya Hamnida",
+    "귀환자의 마법은 특별해야 합니다",
+    "พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2"
+   ],
+   "extra": {
+    "started": "2026-10-8",
+    "popularity": 40305
+   }
+  },
+  {
+   "rank": 17,
+   "name": "The Vermilion Mask",
+   "url": "https://anilist.co/anime/195571",
+   "aliases": [
+    "Shuiro no Kamen",
+    "朱色の仮面",
+    "หน้ากากสีชาด"
+   ],
+   "extra": {
+    "started": "2026-10-10",
+    "popularity": 21375
+   }
+  },
+  {
+   "rank": 18,
+   "name": "From Far Away",
+   "url": "https://anilist.co/anime/209463",
+   "aliases": [
+    "Kanata Kara",
+    "彼方から"
+   ],
+   "extra": {
+    "started": "2026-10-5",
+    "popularity": 7113
+   }
+  },
+  {
+   "rank": 19,
+   "name": "The World's Strongest Witch",
+   "url": "https://anilist.co/anime/211778",
+   "aliases": [
+    "Sekai Saikyou no Majo, Hajimemashita",
+    "世界最強の魔女、始めました",
+    "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
+    "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
+    "Sekamajo",
+    "せかまじょ",
+    "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
+   ],
+   "extra": {
+    "started": "2026-10-7",
+    "popularity": 27980
+   }
+  },
+  {
+   "rank": 20,
+   "name": "Nia Liston: The Merciless Maiden",
+   "url": "https://anilist.co/anime/206949",
+   "aliases": [
+    "Kyouran Reijou Nia Liston",
+    "凶乱令嬢ニア・リストン",
+    "คุณหนูจอมคลั่ง เนีย ลิสตัน"
+   ],
+   "extra": {
+    "started": "2026-10-6",
+    "popularity": 38170
+   }
+  },
+  {
+   "rank": 21,
+   "name": "So What's Wrong with Getting Reborn as a Goblin?",
+   "url": "https://anilist.co/anime/209219",
+   "aliases": [
+    "Tensei Goblin Dakedo Shitsumon Aru?",
+    "転生ゴブリンだけど質問ある？",
+    "転ゴブ",
+    "เกิดใหม่เป็นก็อบลินแล้วไง มีคำถามอะไรไหม?",
+    "Tengobu"
+   ],
+   "extra": {
+    "started": "2026-10-5",
+    "popularity": 27944
+   }
+  },
+  {
+   "rank": 22,
+   "name": "Devils' Crest",
+   "url": "https://anilist.co/anime/203275",
+   "aliases": [
+    "Demons' Crest",
+    "デモンズ・クレスト",
+    "デモクレ",
+    "DemoKure",
+    "Diabelska pieczęć",
+    "ปริศนาตราปีศาจ"
+   ],
+   "extra": {
+    "started": "2026-11-6",
+    "popularity": 15622
+   }
+  },
+  {
+   "rank": 23,
+   "name": "A Certain Dark Item",
+   "url": "https://anilist.co/anime/186742",
+   "aliases": [
+    "Toaru Anbu no ITEM",
+    "とある暗部の少女共棲",
+    "A Certain Dark Side's Item",
+    "ไอเทม ปฏิบัติการลับด้านมืด"
+   ],
+   "extra": {
+    "started": "2026-10-9",
+    "popularity": 20146
+   }
+  },
+  {
+   "rank": 24,
+   "name": "Sasaki and Peeps Season 2",
+   "url": "https://anilist.co/anime/176314",
+   "aliases": [
+    "Sasaki to Pii-chan Season 2",
+    "佐々木とピーちゃん シーズン２",
+    "佐々木とピーちゃん 第２期",
+    "Sasaki to Pii-chan 2nd Season",
+    "ささピー 2",
+    "SasaPii 2",
+    "ซาซากิกับพีจัง ซีซั่น 2"
+   ],
+   "extra": {
+    "started": "2026-10-7",
+    "popularity": 18113
+   }
+  },
+  {
+   "rank": 25,
+   "name": "The Cold Sato-san is Only Sweet to Me",
+   "url": "https://anilist.co/anime/209502",
+   "aliases": [
+    "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "塩対応の佐藤さんが俺にだけ甘い",
+    "しおあま",
+    "ShioAma",
+    "The Salty Koharu Has a Soft Spot for Me",
+    "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว",
+    "Не слишком ли ты сладкая, Бог соли Сато?"
+   ],
+   "extra": {
+    "started": "2026-10-6",
+    "popularity": 27676
+   }
+  },
+  {
+   "rank": 26,
+   "name": "#I'm Looking For a Zombie",
+   "url": "https://anilist.co/anime/199007",
+   "aliases": [
+    "#Zombie Sagashitemasu",
+    "#ゾンビさがしてます",
+    "Zommasu",
+    "ゾンます",
+    "#ตามหาซอมบี้",
+    "В поисках зомби"
+   ],
+   "extra": {
+    "started": "2026-10-3",
+    "popularity": 13753
+   }
+  },
+  {
+   "rank": 27,
+   "name": "The Iceblade Sorcerer Shall Rule the World II",
+   "url": "https://anilist.co/anime/212503",
+   "aliases": [
+    "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "冰剣の魔術師が世界を統べるⅡ",
+    "The Iceblade Sorcerer Shall Rule the World Season 2",
+    "เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์ ภาคที่ 2"
+   ],
+   "extra": {
+    "started": "2026-10-9",
+    "popularity": 27239
+   }
+  },
+  {
+   "rank": 28,
+   "name": "Star Detective Precure!",
+   "url": "https://anilist.co/anime/202957",
+   "aliases": [
+    "Meitantei Precure!",
+    "名探偵プリキュア！",
+    "TanPre",
+    "たんプリ"
+   ],
+   "extra": {
+    "started": "2026-2-1",
+    "popularity": 7230
+   }
+  },
+  {
+   "rank": 29,
+   "name": "Umayuru: Full Gate!",
+   "url": "https://anilist.co/anime/215835",
+   "aliases": [
+    "うまゆるふるげ〜と!"
+   ],
+   "extra": {
+    "started": "2026-9-27",
+    "popularity": 3403
+   }
+  },
+  {
+   "rank": 30,
+   "name": "HOTEL INHUMANS Season 2",
+   "url": "https://anilist.co/anime/199426",
+   "aliases": [
+    "Hotel Inhumans 2nd Season",
+    "ホテル・インヒューマンズ 第2期",
+    "โรงแรมเพชฌฆาต ซีซัน 2"
+   ],
+   "extra": {
+    "started": "2026-10-4",
+    "popularity": 4299
+   }
+  },
+  {
+   "rank": 31,
+   "name": "PSYREN",
+   "url": "https://anilist.co/anime/204011",
+   "aliases": [
+    "PSYЯEN",
+    "PSYREN -サイレン-",
+    "САЙРЕН"
+   ],
+   "extra": {
+    "started": "2026-10-5",
+    "popularity": 27472
+   }
+  },
+  {
+   "rank": 32,
+   "name": "Detective Conan",
+   "url": "https://anilist.co/anime/235",
+   "aliases": [
+    "Meitantei Conan",
+    "名探偵コナン",
+    "Case Closed",
+    "Detectiu Conan",
+    "הבלש קונאן",
+    "Detektyw Conan",
+    "المحقق كونان",
+    "名侦探柯南"
+   ],
+   "extra": {
+    "started": "1996-1-8",
+    "popularity": 82510
+   }
+  },
+  {
+   "rank": 33,
+   "name": "Chitose Is in the Ramune Bottle 2nd Cour",
+   "url": "https://anilist.co/anime/198727",
+   "aliases": [
+    "Chitose-kun wa Ramune Bin no Naka Part 2",
+    "千歳くんはラムネ瓶のなか 2クール",
+    "Chiramune",
+    "チラムネ",
+    "Chitose Is in the Ramune Bottle Part 2",
+    "ชีวิตรสโซดาของจิโตเสะคุง 2"
+   ],
+   "extra": {
+    "started": "2026-10-13",
+    "popularity": 19232
+   }
+  },
+  {
+   "rank": 34,
+   "name": "The Seven Knights of the Marronnier Kingdom",
+   "url": "https://anilist.co/anime/212799",
+   "aliases": [
+    "Marronnier Oukoku no Shichinin no Kishi",
+    "マロニエ王国の七人の騎士",
+    "Siedmiu Rycerzy Królestwa Marronnier",
+    "Os Sete Cavaleiros do Reino Marronnier",
+    "Los siete caballeros del Reino Marronnier",
+    "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+   ],
+   "extra": {
+    "started": "2026-10-3",
+    "popularity": 8797
+   }
+  },
+  {
+   "rank": 35,
+   "name": "The Detective Is Already Dead Season 2",
+   "url": "https://anilist.co/anime/152677",
+   "aliases": [
+    "Tantei wa Mou, Shindeiru. Season 2",
+    "探偵はもう、死んでいる。Season2",
+    "La detective esta muerta. 2",
+    "Tanmoshi 2",
+    "นักสืบตายเเล้ว ภาค 2",
+    "たんもし 2"
+   ],
+   "extra": {
+    "started": "2026-10-7",
+    "popularity": 28922
+   }
+  },
+  {
+   "rank": 36,
+   "name": "Chiikawa",
+   "url": "https://anilist.co/anime/140842",
+   "aliases": [
+    "ちいかわ",
+    "Nanka Chiisakute Kawaii Yatsu",
+    "なんか小さくてかわいいやつ",
+    "吉伊卡哇"
+   ],
+   "extra": {
+    "started": "2022-4-4",
+    "popularity": 13503
+   }
+  },
+  {
+   "rank": 37,
+   "name": "Magic Knight Rayearth (2026)",
+   "url": "https://anilist.co/anime/178868",
+   "aliases": [
+    "魔法騎士レイアース (2026)",
+    "Magical Knight Rayearth New Project",
+    "เมจิกไนต์ เรย์เอิร์ธ"
+   ],
+   "extra": {
+    "started": "2026-10-7",
+    "popularity": 13595
+   }
+  },
+  {
+   "rank": 38,
+   "name": "DemVAMPS",
+   "url": "https://anilist.co/anime/218039",
+   "aliases": [
+    "デヴァンプス"
+   ],
+   "extra": {
+    "started": "2026-12-11",
+    "popularity": 8932
+   }
+  },
+  {
+   "rank": 39,
+   "name": "Holo no Graffiti",
+   "url": "https://anilist.co/anime/118123",
+   "aliases": [
+    "ホロのぐらふぃてぃ",
+    "Hologra 3D Short Animation",
+    "Hologra",
+    "ホロぐら",
+    "Hololive",
+    "הולולייב"
+   ],
+   "extra": {
+    "started": "2019-5-5",
+    "popularity": 15005
+   }
+  },
+  {
+   "rank": 40,
+   "name": "Super Psychic Policeman Chojo",
+   "url": "https://anilist.co/anime/200294",
+   "aliases": [
+    "Choujun! Choujou Senpai",
+    "超巡！超条先輩",
+    "ตำรวจคู่หูพลังจิต",
+    "Патрульный-экстрасенс Тёдзё"
+   ],
+   "extra": {
+    "started": "2026-10-6",
+    "popularity": 8695
+   }
+  },
+  {
+   "rank": 41,
+   "name": "HORROR COLLECTOR",
+   "url": "https://anilist.co/anime/203473",
+   "aliases": [
+    "Kyoufu Collector",
+    "恐怖コレクター",
+    "Horror Collector"
+   ],
+   "extra": {
+    "started": "2026-10-10",
+    "popularity": 8358
+   }
+  },
+  {
+   "rank": 42,
+   "name": "Renegade Immortal",
+   "url": "https://anilist.co/anime/137653",
+   "aliases": [
+    "Xian Ni",
+    "仙逆",
+    "Pemberontak Abadi"
+   ],
+   "extra": {
+    "started": "2023-9-25",
+    "popularity": 7078
+   }
+  },
+  {
+   "rank": 43,
+   "name": "Suikoden",
+   "url": "https://anilist.co/anime/187316",
+   "aliases": [
+    "Gensou Suikoden",
+    "幻想水滸伝",
+    "Suikoden: The Anime"
+   ],
+   "extra": {
+    "started": "2026-10-3",
+    "popularity": 8708
+   }
+  },
+  {
+   "rank": 44,
+   "name": "Huo Wang",
+   "url": "https://anilist.co/anime/205907",
+   "aliases": [
+    "火旺",
+    "Dao of the Bizarre Immortal ",
+    "Dao Gui Yi Xian",
+    "道诡异仙"
+   ],
+   "extra": {
+    "started": "2026-12-5",
+    "popularity": 885
+   }
+  },
+  {
+   "rank": 45,
+   "name": "KERORO☆",
+   "url": "https://anilist.co/anime/216557",
+   "aliases": [
+    "Keroro Gunsou☆",
+    "ケロロ軍曹☆",
+    "Sgt. Frog☆"
+   ],
+   "extra": {
+    "started": "2026-10-3",
+    "popularity": 2158
+   }
+  },
+  {
+   "rank": 46,
+   "name": "MAGICAL GIRL RAISING PROJECT restart",
+   "url": "https://anilist.co/anime/160803",
+   "aliases": [
+    "Mahou Shoujo Ikusei Keikaku: restart",
+    "魔法少女育成計画 restart",
+    "まほいく",
+    "MahoIku"
+   ],
+   "extra": {
+    "started": "2026-10-6",
+    "popularity": 8421
+   }
+  },
+  {
+   "rank": 47,
+   "name": "I’m Dating a Dark Summoner Omake Shorts",
+   "url": "https://anilist.co/anime/218217",
+   "aliases": [
+    "JK Dark Summoner to Deki......Dei Nai!?",
+    "JKダークサモナーとデキ。。。。。。でいない!?",
+    "Dark Summoner to Dekiteiru Mini Anime Gekijou",
+    "ダークサモナーとできているミニアニメ劇場"
+   ],
+   "extra": {
+    "started": "2026-10-5",
+    "popularity": 569
+   }
+  },
+  {
+   "rank": 48,
+   "name": "Warriors Brisk in Snow",
+   "url": "https://anilist.co/anime/122510",
+   "aliases": [
+    "Xue Zhong Han Dao Xíng",
+    "雪中悍刀行",
+    "Fierce Sabre in the Snow"
+   ],
+   "extra": {
+    "started": "2026-12-17",
+    "popularity": 169
+   }
+  },
+  {
+   "rank": 49,
+   "name": "Soul Land 2: The Peerless Tang Clan",
+   "url": "https://anilist.co/anime/137683",
+   "aliases": [
+    "Douluo Dalu 2: Jueshi Tangmen",
+    "斗罗大陆2绝世唐门",
+    "Soul Land 2: The Unrivaled Tang Sect",
+    "斗罗大陆Ⅱ绝世唐门",
+    "Soul Land 2: Peerless Tang Sect"
+   ],
+   "extra": {
+    "started": "2023-6-24",
+    "popularity": 3213
+   }
+  },
+  {
+   "rank": 50,
+   "name": "DARK MACHINE THE ANIMATION",
+   "url": "https://anilist.co/anime/179876",
+   "aliases": [
+    "DARK MACHINE: The Animation",
+    "DARK MACHINE -The Animation-"
+   ],
+   "extra": {
+    "started": "2026-10-14",
+    "popularity": 3958
+   }
+  }
+ ]
+}

@@ -1,0 +1,1243 @@
+{
+ "GTA 6 / GTA": {
+  "qid": "Q23648408",
+  "search": "GTA 6",
+  "desc": "2026 video game developed and published by Rockstar Games",
+  "names": [
+   "Grand Theft Auto VI",
+   "グランド・セフト・オートVI",
+   "グランド・セフト・オート6",
+   "그랜드 테프트 오토 VI"
+  ],
+  "wiki": {
+   "en": "Grand Theft Auto VI",
+   "ja": "グランド・セフト・オートVI",
+   "ko": "그랜드 테프트 오토 VI"
+  }
+ },
+ "Marvel Rivals": {
+  "qid": "Q125175413",
+  "search": "Marvel Rivals",
+  "desc": "2024 video game by NetEase Games",
+  "names": [
+   "Marvel Rivals",
+   "마블 라이벌즈"
+  ],
+  "wiki": {
+   "en": "Marvel Rivals",
+   "ko": "마블 라이벌즈"
+  }
+ },
+ "Fortnite": {
+  "qid": "Q349375",
+  "search": "Fortnite",
+  "desc": "2017 video game developed by Epic Games",
+  "names": [
+   "フォートナイト",
+   "フォトナ",
+   "포트나이트"
+  ],
+  "wiki": {
+   "en": "Fortnite",
+   "ja": "フォートナイト (ゲーム)",
+   "ko": "포트나이트"
+  }
+ },
+ "Roblox": {
+  "qid": "Q692989",
+  "search": "Roblox",
+  "desc": "multiplayer game creation platform",
+  "names": [
+   "Roblox",
+   "ロブロックス",
+   "로블록스"
+  ],
+  "wiki": {
+   "en": "Roblox",
+   "ja": "Roblox",
+   "ko": "로블록스"
+  }
+ },
+ "Minecraft": {
+  "qid": "Q49740",
+  "search": "Minecraft",
+  "desc": "2011 video game",
+  "names": [
+   "Minecraft",
+   "マイクラ",
+   "マインクラフト",
+   "마인크래프트"
+  ],
+  "wiki": {
+   "en": "Minecraft",
+   "ja": "Minecraft",
+   "ko": "마인크래프트"
+  }
+ },
+ "Brawl Stars": {
+  "qid": "Q30330493",
+  "search": "Brawl Stars",
+  "desc": "2018 video game",
+  "names": [
+   "ブロスタ",
+   "브롤스타즈"
+  ],
+  "wiki": {
+   "en": "Brawl Stars",
+   "ja": "ブロスタ",
+   "ko": "브롤스타즈"
+  }
+ },
+ "VALORANT": {
+  "qid": "Q86919275",
+  "search": "VALORANT",
+  "desc": "2020 free-to-play multiplayer first-person shooter video game developed by Riot Games",
+  "names": [
+   "Valorant",
+   "Project A",
+   "VALORANT",
+   "ヴァロラント",
+   "プロジェクトA",
+   "ヴァロ",
+   "발로란트"
+  ],
+  "wiki": {
+   "en": "Valorant",
+   "ja": "VALORANT",
+   "ko": "발로란트"
+  },
+  "skip": [
+   "Project A",
+   "プロジェクトA"
+  ]
+ },
+ "League of Legends: Wild Rift": {
+  "qid": "Q75230763",
+  "search": "League of Legends: Wild Rift",
+  "desc": "multiplayer online battle arena video game",
+  "names": [
+   "League of Legends: Wild Rift",
+   "LoL: WR",
+   "Wild Rift",
+   "リーグ・オブ・レジェンド:ワイルドリフト",
+   "LoL:ワイルドリフト",
+   "ワイルドリフト",
+   "ワイリフ",
+   "리그 오브 레전드: 와일드 리프트",
+   "리그 오브 레전드:와일드 리프트"
+  ],
+  "wiki": {
+   "en": "League of Legends: Wild Rift",
+   "ja": "リーグ・オブ・レジェンド:ワイルドリフト",
+   "ko": "리그 오브 레전드: 와일드 리프트"
+  }
+ },
+ "Honor of Kings": {
+  "qid": "Q28360116",
+  "search": "Honor of Kings",
+  "desc": "2015 Chinese MOBA video game",
+  "names": [
+   "Honor of Kings",
+   "wzry",
+   "King of Glory",
+   "Kings of Glory",
+   "Honor of King",
+   "Honour of King",
+   "Wangzhe Rongyao",
+   "Wángzhě Róngyào",
+   "King's Glory",
+   "王者栄耀",
+   "オナー・オブ・キングス",
+   "펜타스톰",
+   "아레나 오브 발러"
+  ],
+  "wiki": {
+   "en": "Honor of Kings",
+   "ja": "Honor of Kings",
+   "ko": "왕자영요"
+  },
+  "skip": [
+   "아레나 오브 발러",
+   "펜타스톰"
+  ]
+ },
+ "Azur Lane": {
+  "qid": "Q42404311",
+  "search": "Azur Lane",
+  "desc": "2017 Chinese shoot-'em-up video game for iOS and Android",
+  "names": [
+   "Azur Lane",
+   "アズールレーン",
+   "アズレン",
+   "벽람항로",
+   "碧藍航路"
+  ],
+  "wiki": {
+   "en": "Azur Lane",
+   "ja": "アズールレーン",
+   "ko": "벽람항로"
+  }
+ },
+ "Blue Archive": {
+  "qid": "Q105344455",
+  "search": "Blue Archive",
+  "desc": "2021 role-playing game developed by Nexon Games",
+  "names": [
+   "Blue Archive",
+   "ブルーアーカイブ -Blue Archive-",
+   "ブルアカ",
+   "블루 아카이브"
+  ],
+  "wiki": {
+   "en": "Blue Archive",
+   "ja": "ブルーアーカイブ -Blue Archive-",
+   "ko": "블루 아카이브"
+  }
+ },
+ "NIKKE": {
+  "qid": "Q137731022",
+  "search": "NIKKE",
+  "desc": "fictional cyborg soldiers from the video game Goddess of Victory: Nikke",
+  "names": [
+   "Nikke"
+  ],
+  "wiki": {}
+ },
+ "Arknights": {
+  "qid": "Q63789030",
+  "search": "Arknights",
+  "desc": "2019 video game",
+  "names": [
+   "Arknights",
+   "アークナイツ",
+   "明日方舟",
+   "명일방주"
+  ],
+  "wiki": {
+   "en": "Arknights",
+   "ja": "アークナイツ",
+   "ko": "명일방주"
+  }
+ },
+ "Delta Force": {
+  "qid": "Q4037172",
+  "search": "Delta Force",
+  "desc": "2007 mobile game",
+  "names": [
+   "Delta Force",
+   "Delta Force Mobile"
+  ],
+  "wiki": {}
+ },
+ "PUBG": {
+  "qid": "Q63595820",
+  "search": "PUBG",
+  "desc": "2018 mobile video game developed by Tencent Games and Bluehole",
+  "names": [
+   "PUBG Mobile",
+   "PlayerUnknown's Battlegrounds Mobile",
+   "PUBGM"
+  ],
+  "wiki": {
+   "en": "PUBG Mobile",
+   "ko": "배틀그라운드 모바일"
+  }
+ },
+ "Phantom Blade Zero": {
+  "qid": "Q118645482",
+  "search": "Phantom Blade Zero",
+  "desc": "2026 video game developed by S-Game",
+  "names": [
+   "팬텀 블레이드 제로"
+  ],
+  "wiki": {
+   "en": "Phantom Blade Zero",
+   "ko": "팬텀 블레이드 제로"
+  }
+ },
+ "Arena of Valor (RoV)": {
+  "qid": "Q55812491",
+  "search": "Arena of Valor",
+  "desc": "2018 multiplayer online battle arena video game",
+  "names": [
+   "Arena of Valor",
+   "Realm of Valor",
+   "Strike of Kings",
+   "AoV",
+   "ROV",
+   "AOV",
+   "アリーナ・オブ・ヴァラー",
+   "伝説対決",
+   "펜타스톰"
+  ],
+  "wiki": {
+   "en": "Arena of Valor",
+   "ja": "アリーナ・オブ・ヴァラー",
+   "ko": "펜타스톰"
+  }
+ },
+ "eFootball": {
+  "qid": "Q97388790",
+  "search": "eFootball",
+  "desc": "2021 football simulation video game developed by Konami",
+  "names": [
+   "eFootball",
+   "eFootball 2022",
+   "eFootball 2023",
+   "eFootball 2024",
+   "이풋볼"
+  ],
+  "wiki": {
+   "en": "EFootball",
+   "ja": "EFootball",
+   "ko": "이풋볼"
+  }
+ },
+ "Sky: Children of the Light": {
+  "qid": "Q64547527",
+  "search": "Sky: Children of the Light",
+  "desc": "2019 video game",
+  "names": [
+   "Sky: Children of the Light",
+   "thatskygame",
+   "Sky",
+   "Sky 星を紡ぐ子どもたち",
+   "Sky: 빛의 아이들"
+  ],
+  "wiki": {
+   "en": "Sky: Children of the Light",
+   "ja": "Sky 星を紡ぐ子どもたち",
+   "ko": "Sky: 빛의 아이들"
+  }
+ },
+ "Dragon Quest": {
+  "qid": "Q2313869",
+  "search": "Dragon Quest",
+  "desc": "1986 role-playing video game",
+  "names": [
+   "Dragon Quest",
+   "Dragon Quest I",
+   "Dragon Warrior",
+   "DQ",
+   "DQI",
+   "Dragon Quest 1",
+   "ドラゴンクエスト",
+   "드래곤 퀘스트",
+   "드래곤 퀘스트 1",
+   "드퀘1"
+  ],
+  "wiki": {
+   "en": "Dragon Quest (video game)",
+   "ja": "ドラゴンクエスト",
+   "ko": "드래곤 퀘스트 (비디오 게임)"
+  }
+ },
+ "Monster Hunter": {
+  "qid": "Q56906869",
+  "search": "Monster Hunter",
+  "desc": "2020 film directed by Paul W. S. Anderson",
+  "names": [
+   "Monster Hunter",
+   "モンスターハンター",
+   "몬스터 헌터"
+  ],
+  "wiki": {
+   "en": "Monster Hunter (film)",
+   "ja": "モンスターハンター (映画)",
+   "ko": "몬스터 헌터 (영화)"
+  }
+ },
+ "The Legend of Zelda": {
+  "qid": "Q861205",
+  "search": "The Legend of Zelda",
+  "desc": "2011 video game on the Nintendo Wii",
+  "names": [
+   "The Legend of Zelda: Skyward Sword",
+   "2011 Skyward Sword",
+   "ゼルダの伝説 スカイウォードソード",
+   "スカイウォードソード",
+   "젤다의 전설 스카이워드 소드",
+   "스카이워드 소드",
+   "스소"
+  ],
+  "wiki": {
+   "en": "The Legend of Zelda: Skyward Sword",
+   "ja": "ゼルダの伝説 スカイウォードソード",
+   "ko": "젤다의 전설 스카이워드 소드"
+  }
+ },
+ "Petit Planet": {
+  "qid": "Q136373824",
+  "search": "Petit Planet",
+  "desc": "2026 video game",
+  "names": [
+   "Petit Planet",
+   "プチプラネット",
+   "쁘띠플래닛",
+   "쁘띠 플래닛"
+  ],
+  "wiki": {
+   "en": "Petit Planet",
+   "ja": "プチプラネット",
+   "ko": "쁘띠플래닛"
+  }
+ },
+ "Aikatsu!": {
+  "qid": "Q113675111",
+  "search": "Aikatsu!",
+  "desc": "2012 arcade video game",
+  "names": [
+   "Aikatsu!",
+   "Aikatsu! Idol Activity",
+   "Data Carddass Aikatsu!",
+   "アイカツ! アイドルカツドウ"
+  ],
+  "wiki": {}
+ },
+ "Pokémon": {
+  "qid": "Q864",
+  "search": "Pokémon",
+  "desc": "Japanese media franchise",
+  "names": [
+   "Pokémon",
+   "ポケットモンスター",
+   "ポケモン",
+   "포켓몬스터",
+   "포켓몬",
+   "포케몬"
+  ],
+  "wiki": {
+   "en": "Pokémon",
+   "ja": "ポケットモンスター",
+   "ko": "포켓몬스터"
+  }
+ },
+ "SPY×FAMILY": {
+  "qid": "Q65231576",
+  "search": "SPY×FAMILY",
+  "desc": "Japanese manga series",
+  "names": [
+   "Spy × Family",
+   "S×F",
+   "SxF",
+   "Spy x Family",
+   "SPY FAMILY",
+   "Spy Family",
+   "SPY×FAMILY",
+   "スパイファミリー",
+   "스파이 패밀리"
+  ],
+  "wiki": {
+   "en": "Spy × Family",
+   "ja": "SPY×FAMILY",
+   "ko": "스파이 패밀리"
+  }
+ },
+ "약사의 혼잣말": {
+  "qid": "Q48751907",
+  "search": "약사의 혼잣말",
+  "desc": "Japanese light novel series",
+  "names": [
+   "The Apothecary Diaries",
+   "Kusuriya no Hitorigoto",
+   "Apothecary Diaries",
+   "薬屋のひとりごと",
+   "약사의 혼잣말"
+  ],
+  "wiki": {
+   "en": "The Apothecary Diaries",
+   "ja": "薬屋のひとりごと",
+   "ko": "약사의 혼잣말"
+  }
+ },
+ "주술회전": {
+  "qid": "Q55522899",
+  "search": "주술회전",
+  "desc": "Japanese manga series",
+  "names": [
+   "Jujutsu Kaisen",
+   "Sorcery Fight",
+   "JJK",
+   "呪術廻戦",
+   "じゅじゅつかいせん",
+   "주술회전"
+  ],
+  "wiki": {
+   "en": "Jujutsu Kaisen",
+   "ja": "呪術廻戦",
+   "ko": "주술회전"
+  }
+ },
+ "귀멸의 칼날": {
+  "qid": "Q24862683",
+  "search": "귀멸의 칼날",
+  "desc": "Japanese manga series",
+  "names": [
+   "Demon Slayer: Kimetsu no Yaiba",
+   "Demon Slayer",
+   "Kimetsu no Yaiba",
+   "DS",
+   "KnY",
+   "kny",
+   "KNY",
+   "ds",
+   "鬼滅の刃",
+   "きめつのやいば",
+   "귀멸의 칼날"
+  ],
+  "wiki": {
+   "en": "Demon Slayer: Kimetsu no Yaiba",
+   "ja": "鬼滅の刃",
+   "ko": "귀멸의 칼날"
+  }
+ },
+ "나루토": {
+  "qid": "Q26971382",
+  "search": "나루토",
+  "desc": "Japanese manga series",
+  "names": [
+   "Naruto",
+   "NARUTO -ナルト-",
+   "나루토"
+  ],
+  "wiki": {
+   "en": "Naruto",
+   "ja": "NARUTO -ナルト-",
+   "ko": "나루토"
+  }
+ },
+ "원피스": {
+  "qid": "Q710324",
+  "search": "원피스",
+  "desc": "Japanese anime television series",
+  "names": [
+   "One Piece",
+   "OP",
+   "Wanpi",
+   "ONE PIECE",
+   "ワンピース",
+   "ワンピ",
+   "원피스"
+  ],
+  "wiki": {
+   "en": "One Piece (1999 TV series)",
+   "ja": "ONE PIECE (アニメ)",
+   "ko": "원피스 (애니메이션)"
+  }
+ },
+ "하이큐!!": {
+  "qid": "Q326642",
+  "search": "하이큐!!",
+  "desc": "Japanese manga series",
+  "names": [
+   "Haikyu!!",
+   "Haikyuu!!",
+   "Haikyū!!",
+   "Haikyuu",
+   "ハイキュー!!",
+   "ハイキュー",
+   "ハイキュウ",
+   "하이큐!!"
+  ],
+  "wiki": {
+   "en": "Haikyu!!",
+   "ja": "ハイキュー!!",
+   "ko": "하이큐!!"
+  }
+ },
+ "블루 록": {
+  "qid": "Q62414782",
+  "search": "블루 록",
+  "desc": "Japanese manga series",
+  "names": [
+   "Blue Lock",
+   "ブルーロック",
+   "블루 록"
+  ],
+  "wiki": {
+   "en": "Blue Lock",
+   "ja": "ブルーロック",
+   "ko": "블루 록"
+  }
+ },
+ "나 혼자만 레벨업": {
+  "qid": "Q65551313",
+  "search": "나 혼자만 레벨업",
+  "desc": "South Korean web novel series",
+  "names": [
+   "Solo Leveling",
+   "I Alone Level-Up",
+   "Na Honjaman Lebel-eop",
+   "Na Honjaman Level-up",
+   "Na honjaman rebereop",
+   "Only I Level Up",
+   "Na Honjaman Reber-eop",
+   "俺だけレベルアップな件",
+   "俺レベ",
+   "おれだけレベルアップなけん",
+   "나 혼자만 레벨업",
+   "나 혼자만 레벨 업",
+   "나 혼자만 레벨업(소설)",
+   "나 혼자만 레벨업(웹소설)",
+   "나 혼자만 레벨 업(소설)",
+   "나 혼자만 레벨 업(웹소설)"
+  ],
+  "wiki": {
+   "en": "Solo Leveling",
+   "ja": "俺だけレベルアップな件",
+   "ko": "나 혼자만 레벨업"
+  }
+ },
+ "헌터×헌터": {
+  "qid": null,
+  "search": "헌터×헌터"
+ },
+ "도쿄 리벤저스": {
+  "qid": "Q63981675",
+  "search": "도쿄 리벤저스",
+  "desc": "Japanese manga series",
+  "names": [
+   "Tokyo Revengers",
+   "Tokyo 卍 Revengers",
+   "Toukyou Revengers",
+   "Tokyo Manji Revengers",
+   "Tōkyō Revengers",
+   "東京卍リベンジャーズ",
+   "도쿄 리벤저스"
+  ],
+  "wiki": {
+   "en": "Tokyo Revengers",
+   "ja": "東京卍リベンジャーズ",
+   "ko": "도쿄 리벤저스"
+  }
+ },
+ "Spider-Man": {
+  "qid": "Q79037",
+  "search": "Spider-Man",
+  "desc": "fictional character in Marvel Comics",
+  "names": [
+   "Spider-Man",
+   "Wallcrawler",
+   "Web-slinger",
+   "Spidey",
+   "The Human Spider",
+   "The Amazing Spider-Man",
+   "The Fantastic Spider-Man",
+   "Your Friendly Neighborhood Spider-Man",
+   "Spider Man",
+   "Spiderman",
+   "Peter Parker",
+   "Peter Benjamin Parker",
+   "スパイダーマン",
+   "ピーター・パーカー",
+   "すぱいだーまん",
+   "스파이더맨",
+   "스파이더 맨",
+   "거미인간",
+   "거미 인간",
+   "피터 파커"
+  ],
+  "wiki": {
+   "en": "Spider-Man",
+   "ja": "スパイダーマン",
+   "ko": "스파이더맨"
+  }
+ },
+ "Godzilla": {
+  "qid": "Q6567",
+  "search": "Godzilla",
+  "desc": "fictional giant monster",
+  "names": [
+   "Godzilla",
+   "Gojira",
+   "King of the monsters",
+   "Atomic Terror",
+   "ゴジラ",
+   "고지라"
+  ],
+  "wiki": {
+   "en": "Godzilla",
+   "ja": "ゴジラ (架空の怪獣)",
+   "ko": "고지라"
+  }
+ },
+ "The Hunger Games": {
+  "qid": "Q11885031",
+  "search": "The Hunger Games",
+  "desc": "American media franchise",
+  "names": [
+   "The Hunger Games",
+   "Hunger Games",
+   "THG",
+   "ハンガー・ゲーム",
+   "『ハンガー・ゲーム』シリーズ",
+   "헝거 게임"
+  ],
+  "wiki": {
+   "en": "The Hunger Games (franchise)",
+   "ko": "헝거 게임 (영화 시리즈)"
+  }
+ },
+ "Wicked": {
+  "qid": "Q616439",
+  "search": "Wicked",
+  "desc": "2003 musical based on the 1995 Gregory Maguire's novel",
+  "names": [
+   "Wicked",
+   "Wicked: The Untold Story of the Witches of Oz",
+   "ウィキッド",
+   "ウィケッド",
+   "위키드"
+  ],
+  "wiki": {
+   "en": "Wicked (musical)",
+   "ja": "ウィキッド",
+   "ko": "위키드 (뮤지컬)"
+  }
+ },
+ "Zootopia": {
+  "qid": "Q15270647",
+  "search": "Zootopia",
+  "desc": "2016 animated film directed by Byron Howard and Rich Moore",
+  "names": [
+   "ズートピア",
+   "주토피아"
+  ],
+  "wiki": {
+   "en": "Zootopia",
+   "ja": "ズートピア",
+   "ko": "주토피아"
+  }
+ },
+ "Stranger Things": {
+  "qid": null,
+  "search": "Stranger Things",
+  "note": "2026-12-08 잘못 찾은 항목(album by Marc Almond) → 별칭 끔"
+ },
+ "KPop Demon Hunters": {
+  "qid": "Q130268157",
+  "search": "KPop Demon Hunters",
+  "desc": "2025 animated film directed by Maggie Kang and Chris Appelhans",
+  "names": [
+   "KPop Demon Hunters",
+   "K-Pop Demon Hunters",
+   "KPDH",
+   "KDH",
+   "케이팝 데몬 헌터스",
+   "KPOPガールズ! デーモン・ハンターズ"
+  ],
+  "wiki": {
+   "en": "KPop Demon Hunters",
+   "ja": "KPOPガールズ! デーモン・ハンターズ",
+   "ko": "케이팝 데몬 헌터스"
+  }
+ },
+ "Harry Potter": {
+  "qid": "Q8337",
+  "search": "Harry Potter",
+  "desc": "1997–2007 fantasy book series by J. K. Rowling",
+  "names": [
+   "Harry Potter series",
+   "ハリー・ポッターシリーズ",
+   "ハリー・ポッター",
+   "ハリポタ",
+   "ハリーポッター",
+   "해리 포터"
+  ],
+  "wiki": {
+   "en": "Harry Potter",
+   "ja": "ハリー・ポッターシリーズ",
+   "ko": "해리 포터"
+  }
+ },
+ "Star Wars": {
+  "qid": "Q462",
+  "search": "Star Wars",
+  "desc": "epic space opera multimedia franchise created by George Lucas",
+  "names": [
+   "Star Wars",
+   "スター・ウォーズ",
+   "スター・ウォーズ・シリーズ",
+   "스타워즈"
+  ],
+  "wiki": {
+   "en": "Star Wars",
+   "ja": "スター・ウォーズシリーズ",
+   "ko": "스타워즈"
+  }
+ },
+ "Toy Story": {
+  "qid": "Q2316015",
+  "search": "Toy Story",
+  "desc": "Disney/Pixar media franchise about toys that come to life",
+  "names": [
+   "Toy Story",
+   "トイ・ストーリー",
+   "トイ・ストーリー シリーズ",
+   "토이 스토리 시리즈"
+  ],
+  "wiki": {
+   "en": "Toy Story (franchise)",
+   "ja": "トイ・ストーリーシリーズ",
+   "ko": "토이 스토리 (시리즈)"
+  }
+ },
+ "Chiikawa": {
+  "qid": "Q106093778",
+  "search": "Chiikawa",
+  "desc": "Japanese manga series",
+  "names": [
+   "Chiikawa",
+   "Nanka Chiisakute Kawaii Yatsu",
+   "ちいかわ なんか小さくてかわいいやつ",
+   "ちいかわ",
+   "먼가 작고 귀여운 녀석",
+   "먼작귀",
+   "치이카와"
+  ],
+  "wiki": {
+   "en": "Chiikawa",
+   "ja": "ちいかわ なんか小さくてかわいいやつ",
+   "ko": "먼가 작고 귀여운 녀석"
+  }
+ },
+ "Sanrio": {
+  "qid": "Q1136885",
+  "search": "Sanrio",
+  "desc": "Japanese company, brand",
+  "names": [
+   "Sanrio",
+   "Sanrio Co., Ltd.",
+   "Sanrio Co.",
+   "サンリオ",
+   "株式会社サンリオ",
+   "サンリオギフトゲート",
+   "山梨シルクセンター",
+   "サンリオ出版",
+   "산리오"
+  ],
+  "wiki": {
+   "en": "Sanrio",
+   "ja": "サンリオ",
+   "ko": "산리오"
+  }
+ },
+ "Labubu": {
+  "qid": "Q131324035",
+  "search": "Labubu",
+  "desc": "brand of collectible plush toys",
+  "names": [
+   "Labubu",
+   "ラブブ",
+   "라부부"
+  ],
+  "wiki": {
+   "en": "Labubu",
+   "ja": "ラブブ",
+   "ko": "라부부"
+  }
+ },
+ "Jellycat": {
+  "qid": "Q122329245",
+  "search": "Jellycat",
+  "desc": "British plush toy company",
+  "names": [
+   "Jellycat",
+   "Jellycat Limited",
+   "ジェリーキャット"
+  ],
+  "wiki": {
+   "en": "Jellycat",
+   "ja": "ジェリーキャット"
+  }
+ },
+ "LEGO": {
+  "qid": "Q170484",
+  "search": "LEGO",
+  "desc": "construction toy",
+  "names": [
+   "Lego",
+   "レゴ",
+   "レゴブロック",
+   "레고"
+  ],
+  "wiki": {
+   "en": "Lego",
+   "ja": "レゴ",
+   "ko": "레고"
+  }
+ },
+ "Elf on the Shelf": {
+  "qid": "Q7731795",
+  "search": "Elf on the Shelf",
+  "desc": "2005 picture book by Carol Aebersold and Chanda Bell",
+  "names": [
+   "The Elf on the Shelf",
+   "Elf on the Shelf",
+   "The Elf on the Shelf: A Christmas Tradition",
+   "エルフ・オン・ザ・シェルフ"
+  ],
+  "wiki": {
+   "en": "The Elf on the Shelf",
+   "ja": "エルフ・オン・ザ・シェルフ"
+  }
+ },
+ "aespa": {
+  "qid": "Q100877982",
+  "search": "aespa",
+  "desc": "South Korean musical group",
+  "names": [
+   "aespa",
+   "エスパ",
+   "에스파"
+  ],
+  "wiki": {
+   "en": "Aespa",
+   "ja": "Aespa",
+   "ko": "Aespa"
+  }
+ },
+ "BIGBANG": {
+  "qid": null,
+  "search": "BIGBANG",
+  "note": "2026-12-08 잘못 찾은 항목(hypothetical begin of the Universe through expansion out of an infinitely small and infinitely dense state) → 별칭 끔"
+ },
+ "MAMA": {
+  "qid": null,
+  "search": "MAMA",
+  "note": "2026-12-08 잘못 찾은 항목(female parent) → 별칭 끔"
+ },
+ "WWE": {
+  "qid": "Q35339",
+  "search": "WWE",
+  "desc": "American professional wrestling and entertainment company",
+  "names": [
+   "WWE",
+   "WWWF",
+   "ワールド・レスリング・エンターテインメント"
+  ],
+  "wiki": {
+   "en": "WWE",
+   "ja": "WWE",
+   "ko": "WWE"
+  }
+ },
+ "紅白歌合戦": {
+  "qid": "Q257913",
+  "search": "紅白歌合戦",
+  "desc": "Japanese television program by NHK",
+  "names": [
+   "Kōhaku Uta Gassen",
+   "Kouhaku Uta Gassen",
+   "Kōhaku",
+   "NHK紅白歌合戦",
+   "紅白",
+   "紅白歌合戦",
+   "NHK 홍백가합전",
+   "NHK홍백가합전",
+   "홍백가합전"
+  ],
+  "wiki": {
+   "en": "Kōhaku Uta Gassen",
+   "ja": "NHK紅白歌合戦",
+   "ko": "NHK 홍백가합전"
+  }
+ },
+ "Garena Free Fire": {
+  "qid": "Q51883198",
+  "search": "Garena Free Fire",
+  "desc": "2017 multiplayer online battle royale game",
+  "names": [
+   "45",
+   "ravibooy3861",
+   "가레나 프리 파이어"
+  ],
+  "wiki": {
+   "en": "Free Fire (video game)",
+   "ja": "Garena Free Fire",
+   "ko": "가레나 프리 파이어"
+  }
+ },
+ "Mobile Legends: Bang Bang": {
+  "qid": "Q29564198",
+  "search": "Mobile Legends: Bang Bang",
+  "desc": "2016 multiplayer online battle arena mobile game",
+  "names": [
+   "Mobile Legends: Bang Bang",
+   "Mobile Legends",
+   "MLBB",
+   "Mobile Legends Bang Bang",
+   "モバイル・レジェンド: Bang Bang",
+   "モバレ"
+  ],
+  "wiki": {
+   "en": "Mobile Legends: Bang Bang"
+  }
+ },
+ "Genshin Impact": {
+  "qid": "Q65059474",
+  "search": "Genshin Impact",
+  "desc": "2020 free-to-play action role-playing Chinese video game",
+  "names": [
+   "Yuanshen",
+   "Genshin",
+   "原神",
+   "げんしん",
+   "ユアンシェン",
+   "ゲンシン・インパクト",
+   "원신"
+  ],
+  "wiki": {
+   "en": "Genshin Impact",
+   "ja": "原神",
+   "ko": "원신"
+  }
+ },
+ "League of Legends": {
+  "qid": "Q223341",
+  "search": "League of Legends",
+  "desc": "2009 multiplayer online battle arena video game",
+  "names": [
+   "League of Legends",
+   "LoL",
+   "League",
+   "リーグ・オブ・レジェンド",
+   "리그 오브 레전드",
+   "리그오브레전드",
+   "LOL",
+   "롤"
+  ],
+  "wiki": {
+   "en": "League of Legends",
+   "ja": "League of Legends",
+   "ko": "리그 오브 레전드"
+  }
+ },
+ "Honkai: Star Rail": {
+  "qid": "Q108896777",
+  "search": "Honkai: Star Rail",
+  "desc": "2023 strategy-RPG video game developed by miHoYo",
+  "names": [
+   "Honkai: Star Rail",
+   "Star Rail",
+   "Honkai Star Rail",
+   "Honkai: SR",
+   "HSR",
+   "崩壊:スターレイル",
+   "スターレイル",
+   "スタレ",
+   "崩スタ",
+   "붕괴: 스타레일",
+   "붕스"
+  ],
+  "wiki": {
+   "en": "Honkai: Star Rail",
+   "ja": "崩壊:スターレイル",
+   "ko": "붕괴: 스타레일"
+  }
+ },
+ "Overwatch 2": {
+  "qid": "Q73163646",
+  "search": "Overwatch 2",
+  "desc": "2023 video game developed by Blizzard Entertainment",
+  "names": [
+   "オーバーウォッチ2",
+   "오버워치 2"
+  ],
+  "wiki": {
+   "en": "Overwatch (2023 video game)",
+   "ja": "オーバーウォッチ (2022)",
+   "ko": "오버워치 2"
+  }
+ },
+ "Wuthering Waves": {
+  "qid": "Q117750031",
+  "search": "Wuthering Waves",
+  "desc": "2024 action role-playing video game developed by Kuro Games",
+  "names": [
+   "Wuthering Waves",
+   "Míng Cháo",
+   "Sound Tide",
+   "鳴潮",
+   "명조: 워더링 웨이브",
+   "명조"
+  ],
+  "wiki": {
+   "en": "Wuthering Waves",
+   "ja": "鳴潮",
+   "ko": "명조: 워더링 웨이브"
+  }
+ },
+ "Zenless Zone Zero": {
+  "qid": "Q111983519",
+  "search": "Zenless Zone Zero",
+  "desc": "2024 action role-playing video game",
+  "names": [
+   "Zenless Zone Zero",
+   "zzzero",
+   "ZZZ",
+   "ゼンレスゾーンゼロ",
+   "ゼンゼロ",
+   "젠레스 존 제로",
+   "젠존제",
+   "젠제로",
+   "찢"
+  ],
+  "wiki": {
+   "en": "Zenless Zone Zero",
+   "ja": "ゼンレスゾーンゼロ",
+   "ko": "젠레스 존 제로"
+  }
+ },
+ "Red Dead Redemption 2": {
+  "qid": "Q27438121",
+  "search": "Red Dead Redemption 2",
+  "desc": "2018 western-themed action-adventure video game",
+  "names": [
+   "Red Dead Redemption 2",
+   "RDR2",
+   "RDR II",
+   "Red Dead Redemption II",
+   "レッド・デッド・リデンプションII",
+   "レッド・デッド・リデンプション2",
+   "레드 데드 리뎀션 2",
+   "레데리 2",
+   "레데리2"
+  ],
+  "wiki": {
+   "en": "Red Dead Redemption 2",
+   "ja": "レッド・デッド・リデンプション2",
+   "ko": "레드 데드 리뎀션 2"
+  }
+ },
+ "Undertale": {
+  "qid": "Q21039924",
+  "search": "Undertale",
+  "desc": "2015 role-playing video game",
+  "names": [
+   "Undertale",
+   "UT",
+   "UNDERTALE",
+   "アンダーテイル",
+   "アンダーテール",
+   "アンテ",
+   "언더테일"
+  ],
+  "wiki": {
+   "en": "Undertale",
+   "ja": "UNDERTALE",
+   "ko": "언더테일"
+  }
+ },
+ "BeamNG.drive": {
+  "qid": "Q16987803",
+  "search": "BeamNG.drive",
+  "desc": "vehicle simulation game",
+  "names": [
+   "BeamNG.drive",
+   "빔엔지 드라이브"
+  ],
+  "wiki": {
+   "en": "BeamNG.drive",
+   "ja": "BeamNG.drive",
+   "ko": "빔엔지.드라이브"
+  }
+ },
+ "Team Fortress 2": {
+  "qid": "Q382108",
+  "search": "Team Fortress 2",
+  "desc": "2007 team-based first-person shooter multiplayer video game",
+  "names": [
+   "Team Fortress 2",
+   "チームフォートレス2",
+   "팀 포트리스 2",
+   "팀포트리스 2",
+   "팀포트리스2",
+   "팀 포트리스2"
+  ],
+  "wiki": {
+   "en": "Team Fortress 2",
+   "ja": "Team Fortress 2",
+   "ko": "팀 포트리스 2"
+  }
+ },
+ "Dying Light": {
+  "qid": "Q13415292",
+  "search": "Dying Light",
+  "desc": "2015 survival horror video game",
+  "names": [
+   "Dying Light",
+   "ダイイングライト",
+   "다잉 라이트"
+  ],
+  "wiki": {
+   "en": "Dying Light",
+   "ja": "ダイイングライト",
+   "ko": "다잉 라이트"
+  }
+ },
+ "The Elder Scrolls Online": {
+  "qid": "Q1188904",
+  "search": "The Elder Scrolls Online",
+  "desc": "2014 massively multiplayer online role-playing game",
+  "names": [
+   "The Elder Scrolls Online",
+   "Elder Scrolls Online",
+   "ESO",
+   "TESO",
+   "The Elder Scrolls オンライン",
+   "엘더스크롤 온라인",
+   "엘더 스크롤 : 온라인"
+  ],
+  "wiki": {
+   "en": "The Elder Scrolls Online",
+   "ja": "The Elder Scrolls Online",
+   "ko": "엘더스크롤 온라인"
+  }
+ },
+ "Five Nights at Freddy's": {
+  "qid": "Q17618314",
+  "search": "Five Nights at Freddy's",
+  "desc": "2014 horror video game",
+  "names": [
+   "Five Nights at Freddy's",
+   "Five Nights at Freddys",
+   "FNaF",
+   "프레디의 피자가게"
+  ],
+  "wiki": {
+   "en": "Five Nights at Freddy's (video game)",
+   "ko": "프레디의 피자가게 (비디오 게임)"
+  }
+ },
+ "Fallout": {
+  "qid": "Q167835",
+  "search": "Fallout",
+  "desc": "series of post-apocalyptic role-playing video games",
+  "names": [
+   "Fallout series",
+   "Fallout シリーズ",
+   "폴아웃"
+  ],
+  "wiki": {
+   "en": "Fallout (video game series)",
+   "ja": "Fallout シリーズ",
+   "ko": "폴아웃 (시리즈)"
+  }
+ },
+ "Garfield": {
+  "qid": "Q72533",
+  "search": "Garfield",
+  "desc": "comic strip created by Jim Davis",
+  "names": [
+   "Garfield",
+   "ガーフィールド",
+   "가필드"
+  ],
+  "wiki": {
+   "en": "Garfield",
+   "ja": "ガーフィールド (漫画)",
+   "ko": "가필드"
+  }
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "generated": "2026-12-22T00:13:22+09:00",
+ "sources": {
+  "bilibili": {
+   "file": "bilibili_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:01+09:00",
+   "data_through": null,
+   "count": 1,
+   "age_h": 14.2,
+   "null_values": 0,
+   "outside": 0
+  },
+  "buzzlytics_instagram_weekly": {
+   "file": "buzzlytics_instagram_weekly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 20,
+   "age_h": 14.2,
+   "null_values": 3
+  },
+  "buzzlytics_tiktok_weekly": {
+   "file": "buzzlytics_tiktok_weekly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 20,
+   "age_h": 14.2,
+   "null_values": 3
+  },
+  "buzzlytics_youtube_weekly": {
+   "file": "buzzlytics_youtube_weekly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 20,
+   "age_h": 14.2,
+   "null_values": 3
+  },
+  "chartslist_youtube_shorts_br": {
+   "file": "chartslist_youtube_shorts_br_2026-12-22.json",
+   "date": "2026-12-22",
+   "read_at": "2026-12-22T00:12+09:00",
+   "data_through": "2026-12-21T18:15+09:00",
+   "count": 40,
+   "age_h": 0.0,
+   "null_values": 0
+  },
+  "chartslist_youtube_shorts_gb": {
+   "file": "chartslist_youtube_shorts_gb_2026-12-22.json",
+   "date": "2026-12-22",
+   "read_at": "2026-12-22T00:13+09:00",
+   "data_through": "2026-12-21T18:15+09:00",
+   "count": 40,
+   "age_h": 0.0,
+   "null_values": 0
+  },
+  "chartslist_youtube_shorts_global": {
+   "file": "chartslist_youtube_shorts_global_2026-12-22.json",
+   "date": "2026-12-22",
+   "read_at": "2026-12-22T00:13+09:00",
+   "data_through": "2026-12-21T18:15+09:00",
+   "count": 40,
+   "age_h": 0.0,
+   "null_values": 0
+  },
+  "chartslist_youtube_shorts_jp": {
+   "file": "chartslist_youtube_shorts_jp_2026-12-22.json",
+   "date": "2026-12-22",
+   "read_at": "2026-12-22T00:12+09:00",
+   "data_through": "2026-12-21T18:15+09:00",
+   "count": 40,
+   "age_h": 0.0,
+   "null_values": 0
+  },
+  "chartslist_youtube_shorts_kr": {
+   "file": "chartslist_youtube_shorts_kr_2026-12-22.json",
+   "date": "2026-12-22",
+   "read_at": "2026-12-22T00:12+09:00",
+   "data_through": "2026-12-21T18:15+09:00",
+   "count": 40,
+   "age_h": 0.0,
+   "null_values": 0
+  },
+  "chartslist_youtube_shorts_us": {
+   "file": "chartslist_youtube_shorts_us_2026-12-22.json",
+   "date": "2026-12-22",
+   "read_at": "2026-12-22T00:12+09:00",
+   "data_through": "2026-12-21T18:15+09:00",
+   "count": 40,
+   "age_h": 0.0,
+   "null_values": 0
+  },
+  "douyin": {
+   "file": "douyin_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T09:59+09:00",
+   "data_through": null,
+   "count": 14,
+   "age_h": 14.2,
+   "null_values": 8,
+   "site_updated_at": {
+    "overall": "2026-12-21T09:52+09:00",
+    "game": "2026-12-21T09:54+09:00",
+    "anime": "2026-12-21T09:54+09:00",
+    "story": "2026-12-21T09:54+09:00",
+    "creative": "2026-12-21T09:55+09:00",
+    "videos_all": "2026-12-21T09:51+09:00",
+    "hotspot": "2026-12-21T09:51+09:00"
+   }
+  },
+  "hypeauditor": {
+   "file": "hypeauditor_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:07+09:00",
+   "data_through": null,
+   "count": 19,
+   "age_h": 14.1,
+   "null_values": 0
+  },
+  "hypeauditor_tiktok": {
+   "file": "hypeauditor_tiktok_2026-12-08.json",
+   "date": "2026-12-08",
+   "read_at": null,
+   "data_through": null,
+   "count": 5,
+   "age_h": null,
+   "null_values": 0,
+   "read_at_note": "파일에 날짜만 있어 읽은 시각 모름"
+  },
+  "ig_reread": {
+   "file": "ig_reread_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T18:52+09:00",
+   "data_through": null,
+   "count": 0,
+   "age_h": 5.4,
+   "null_values": 23
+  },
+  "letsplayindex": {
+   "file": "letsplayindex_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:19+09:00",
+   "data_through": null,
+   "count": 0,
+   "age_h": 13.9,
+   "null_values": 0
+  },
+  "letsplayindex_games": {
+   "file": "letsplayindex_games_2026-12-14.json",
+   "date": "2026-12-14",
+   "read_at": "2026-12-14T23:55+09:00",
+   "data_through": null,
+   "count": 0,
+   "age_h": 168.3,
+   "null_values": 0
+  },
+  "music_charts": {
+   "file": "music_charts_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:17+09:00",
+   "data_through": null,
+   "count": 0,
+   "age_h": 13.9,
+   "null_values": 0
+  },
+  "music_trial": {
+   "file": "music_trial_2026-12-08.json",
+   "date": "2026-12-08",
+   "read_at": null,
+   "data_through": null,
+   "count": 0,
+   "age_h": null,
+   "null_values": 0,
+   "read_at_note": "파일에 날짜만 있어 읽은 시각 모름"
+  },
+  "spytrend": {
+   "file": "spytrend_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:02+09:00",
+   "data_through": "2026-12-09",
+   "count": 1,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "tt_refresh": {
+   "file": "tt_refresh_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T15:21+09:00",
+   "data_through": null,
+   "count": 104,
+   "age_h": 8.9,
+   "null_values": 0
+  },
+  "tt_reread": {
+   "file": "tt_reread_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T14:46+09:00",
+   "data_through": null,
+   "count": 0,
+   "age_h": 9.5,
+   "null_values": 12
+  },
+  "vosscore_instagram_daily": {
+   "file": "vosscore_instagram_daily_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 50,
+   "age_h": 14.2,
+   "null_values": 0,
+   "same_as": "vosscore_instagram_weekly"
+  },
+  "vosscore_instagram_monthly": {
+   "file": "vosscore_instagram_monthly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 50,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "vosscore_instagram_weekly": {
+   "file": "vosscore_instagram_weekly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 50,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "vosscore_tiktok_daily": {
+   "file": "vosscore_tiktok_daily_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 32,
+   "age_h": 14.2,
+   "null_values": 0,
+   "same_as": "vosscore_tiktok_weekly"
+  },
+  "vosscore_tiktok_monthly": {
+   "file": "vosscore_tiktok_monthly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 50,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "vosscore_tiktok_weekly": {
+   "file": "vosscore_tiktok_weekly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 50,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "vosscore_youtube_daily": {
+   "file": "vosscore_youtube_daily_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 48,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "vosscore_youtube_monthly": {
+   "file": "vosscore_youtube_monthly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 49,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "vosscore_youtube_weekly": {
+   "file": "vosscore_youtube_weekly_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:04+09:00",
+   "data_through": null,
+   "count": 50,
+   "age_h": 14.2,
+   "null_values": 0
+  },
+  "ytcharts": {
+   "file": "ytcharts_2026-12-21.json",
+   "date": "2026-12-21",
+   "read_at": "2026-12-21T10:06+09:00",
+   "data_through": null,
+   "count": 0,
+   "age_h": 14.1,
+   "null_values": 400
+  }
+ },
+ "days": {
+  "bilibili": {
+   "have": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "today": "pending"
+  },
+  "buzzlytics_instagram_weekly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "buzzlytics_tiktok_weekly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "buzzlytics_youtube_weekly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "chartslist_youtube_shorts_br": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "missed": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "today": "ok"
+  },
+  "chartslist_youtube_shorts_gb": {
+   "have": [
+    "2026-12-09",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "missed": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "today": "ok"
+  },
+  "chartslist_youtube_shorts_global": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "missed": [
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "today": "ok"
+  },
+  "chartslist_youtube_shorts_jp": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "missed": [
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "today": "ok"
+  },
+  "chartslist_youtube_shorts_kr": {
+   "have": [
+    "2026-12-09",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "missed": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "today": "ok"
+  },
+  "chartslist_youtube_shorts_us": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "missed": [
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "today": "ok"
+  },
+  "douyin": {
+   "have": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "today": "pending"
+  },
+  "hypeauditor": {
+   "have": [
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "not_due"
+  },
+  "hypeauditor_tiktok": {
+   "have": [],
+   "missed": [
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "today": "not_due"
+  },
+  "spytrend": {
+   "have": [
+    "2026-12-14",
+    "2026-12-17",
+    "2026-12-21"
+   ],
+   "missed": [
+    "2026-12-10"
+   ],
+   "today": "not_due"
+  },
+  "vosscore_instagram_daily": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_instagram_monthly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_instagram_weekly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_tiktok_daily": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_tiktok_monthly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_tiktok_weekly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_youtube_daily": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_youtube_monthly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  },
+  "vosscore_youtube_weekly": {
+   "have": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "missed": [],
+   "today": "pending"
+  }
+ },
+ "keyword": {
+  "last_at": "2026-12-21T09:57:08+09:00",
+  "lists": {
+   "tiktok:KR": 3,
+   "tiktok:US": 3,
+   "tiktok:JP": 3,
+   "tiktok:BR": 3,
+   "tiktok:GB": 3,
+   "instagram:GLOBAL": 10
+  },
+  "expected": [
+   "tiktok:KR",
+   "tiktok:US",
+   "tiktok:JP",
+   "tiktok:BR",
+   "tiktok:GB",
+   "instagram:GLOBAL"
+  ],
+  "missing": [],
+  "marked_missing": [],
+  "last_seen": {
+   "tiktok:KR": "2026-12-21",
+   "tiktok:US": "2026-12-21",
+   "tiktok:JP": "2026-12-21",
+   "tiktok:BR": "2026-12-21",
+   "tiktok:GB": "2026-12-21",
+   "instagram:GLOBAL": "2026-12-21"
+  },
+  "next_due": "2026-12-23"
+ },
+ "fetch_errors": {}
+}

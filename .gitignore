@@ -1,0 +1,21 @@
+# 비밀값 · 로그인 기록 · 큰 파일은 올리지 않아요
+.env
+.env.*
+!.env.example
+*_key.txt
+*key*.txt
+mac_secret.txt
+.session_key
+*cookie*
+gate.json
+*.db
+*.db-*
+*.sqlite
+*.enc
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+youtube_downloader/downloads/
+account_tracker/data/
+account_tracker/logs/

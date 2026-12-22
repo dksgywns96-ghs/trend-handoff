@@ -1,0 +1,12 @@
+gemini_key.txt
+anthropic_key.txt
+instagram_cookie.txt
+results/
+.venv/
+__pycache__/
+*.pyc
+groq_key.txt
+youtube_key.txt
+ext_requests/
+logs/
+mac_secret.txt

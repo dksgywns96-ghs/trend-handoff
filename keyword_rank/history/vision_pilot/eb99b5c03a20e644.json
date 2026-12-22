@@ -1,0 +1,38 @@
+{
+ "url": "https://www.tiktok.com/@juleko_o/video/7713323334825495841",
+ "platform": "TikTok",
+ "title": "夜雨中的粉红色树 #china #fyp",
+ "account": "juleko_o",
+ "secs": 6,
+ "model": "gemini-flash-latest",
+ "took_s": 69,
+ "tokens": {
+  "in": 865,
+  "out": 299
+ },
+ "at": "2026-12-14T15:44:39",
+ "title_only": {
+  "ko_title": "밤비 속의 분홍빛 나무",
+  "what": "중국에서 비 오는 밤에 분홍빛 나무를 찍은 분위기 위주의 영상으로 보임",
+  "why": "조회 63만 회에 좋아요 18만 개로 좋아요 비율이 약 28%로 매우 높고, 영국 틱톡 영상 1위",
+  "context": "배경음은 Flawed Mangoes의 노래 killswitch lullaby야",
+  "genre": "기타"
+ },
+ "vision": {
+  "what": "비 내리는 밤거리에서 가로등 불빛과 붉은빛으로 물든 나뭇잎 사이로 쏟아지는 빗줄기를 비추는 감성 영상입니다.\n카메라가 젖은 바닥에서부터 가로등과 나무를 향해 올려다보며 비 내리는 밤 풍경을 보여줍니다.",
+  "hook_3s": "카메라가 바닥에서 위로 틸트업되며 분홍빛 가로등 조명 아래 쏟아지는 빗줄기를 비추는 장면",
+  "genre": "기타",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "실제 비 내리는 밤거리 풍경을 스마트폰 등으로 직접 촬영하고 색감을 보정한 실사 영상입니다."
+  },
+  "characters_ip_memes": [],
+  "sound": {
+   "speech": "없음",
+   "music": "실제 쏟아지는 빗소리와 웅장하고 잔잔한 배경 앰비언스 효과음",
+   "mood": "몽환적"
+  },
+  "format": "풍경 영상",
+  "length_note": "약 5초 분량으로 바닥에서 가로등 나무로 시선이 올라간 뒤 빗줄기를 감상하는 단일 숏 구성"
+ }
+}

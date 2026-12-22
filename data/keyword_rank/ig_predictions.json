@@ -1,0 +1,712 @@
+{
+ "predictions": [
+  {
+   "at": "2026-12-07",
+   "items": [
+    {
+     "key": "theapothecarydiaries",
+     "title": "#theapothecarydiaries",
+     "score": 213,
+     "where": [
+      "US 3위",
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "elfontheshelf",
+     "title": "#elfontheshelf",
+     "score": 165,
+     "where": [
+      "US 6위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "wrapped",
+     "title": "#wrapped",
+     "score": 125,
+     "where": [
+      "US 3위",
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "lunchinmycity",
+     "title": "#lunchinmycity",
+     "score": 116,
+     "where": [
+      "US 2위"
+     ]
+    },
+    {
+     "key": "spotifytwin",
+     "title": "#spotifytwin",
+     "score": 83,
+     "where": [
+      "US 10위",
+      "GB 13위"
+     ]
+    },
+    {
+     "key": "liveiseasy",
+     "title": "#liveiseasy",
+     "score": 76,
+     "where": [
+      "US 4위"
+     ]
+    },
+    {
+     "key": "michaelcaine",
+     "title": "#michaelcaine",
+     "score": 62,
+     "where": [
+      "GB 9위"
+     ]
+    },
+    {
+     "key": "marvelrivals",
+     "title": "#marvelrivals",
+     "score": 54,
+     "where": [
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "vlogmas2026",
+     "title": "#vlogmas2026",
+     "score": 48,
+     "where": [
+      "GB 7위"
+     ]
+    },
+    {
+     "key": "elf",
+     "title": "#elf",
+     "score": 40,
+     "where": [
+      "GB 15위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-09",
+   "items": [
+    {
+     "key": "wrapped",
+     "title": "#wrapped",
+     "score": 160,
+     "where": [
+      "US 3위",
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "spotifytwin",
+     "title": "#spotifytwin",
+     "score": 121,
+     "where": [
+      "US 8위",
+      "GB 10위"
+     ]
+    },
+    {
+     "key": "theapothecarydiaries",
+     "title": "#theapothecarydiaries",
+     "score": 104,
+     "where": [
+      "US 4위",
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "elfontheshelf",
+     "title": "#elfontheshelf",
+     "score": 94,
+     "where": [
+      "US 7위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "lunchinmycity",
+     "title": "#lunchinmycity",
+     "score": 88,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "vlogmas2026",
+     "title": "#vlogmas2026",
+     "score": 75,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "iworeatie",
+     "title": "#iworeatie",
+     "score": 63,
+     "where": [
+      "GB 6위",
+      "US 6위"
+     ]
+    },
+    {
+     "key": "michaelcaine",
+     "title": "#michaelcaine",
+     "score": 62,
+     "where": [
+      "GB 9위"
+     ]
+    },
+    {
+     "key": "liveiseasy",
+     "title": "#liveiseasy",
+     "score": 53,
+     "where": [
+      "US 4위"
+     ]
+    },
+    {
+     "key": "elf",
+     "title": "#elf",
+     "score": 31,
+     "where": [
+      "GB 15위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-11",
+   "items": [
+    {
+     "key": "wrapped",
+     "title": "#wrapped",
+     "score": 163,
+     "where": [
+      "US 3위",
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "vlogmas",
+     "title": "#vlogmas",
+     "score": 134,
+     "where": [
+      "GB 2위",
+      "US 3위"
+     ]
+    },
+    {
+     "key": "spotifytwin",
+     "title": "#spotifytwin",
+     "score": 131,
+     "where": [
+      "US 6위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "iworeatie",
+     "title": "#iworeatie",
+     "score": 116,
+     "where": [
+      "GB 4위",
+      "US 5위"
+     ]
+    },
+    {
+     "key": "lunchinmycity",
+     "title": "#lunchinmycity",
+     "score": 86,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "vlogmas2026",
+     "title": "#vlogmas2026",
+     "score": 72,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "theapothecarydiaries",
+     "title": "#theapothecarydiaries",
+     "score": 51,
+     "where": [
+      "US 5위",
+      "GB 6위"
+     ]
+    },
+    {
+     "key": "elfontheshelf",
+     "title": "#elfontheshelf",
+     "score": 47,
+     "where": [
+      "US 7위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "tiktokshopholidayhaul",
+     "title": "#tiktokshopholidayhaul",
+     "score": 45,
+     "where": [
+      "US 7위"
+     ]
+    },
+    {
+     "key": "michaelcaine",
+     "title": "#michaelcaine",
+     "score": 42,
+     "where": [
+      "GB 9위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-13",
+   "items": [
+    {
+     "key": "iworeatie",
+     "title": "#iworeatie",
+     "score": 133,
+     "where": [
+      "GB 1위",
+      "US 5위"
+     ]
+    },
+    {
+     "key": "wrapped",
+     "title": "#wrapped",
+     "score": 109,
+     "where": [
+      "US 3위",
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "vlogmas",
+     "title": "#vlogmas",
+     "score": 105,
+     "where": [
+      "GB 2위",
+      "US 3위"
+     ]
+    },
+    {
+     "key": "spotifytwin",
+     "title": "#spotifytwin",
+     "score": 92,
+     "where": [
+      "US 6위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "lunchinmycity",
+     "title": "#lunchinmycity",
+     "score": 57,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "highhopes",
+     "title": "#highhopes",
+     "score": 53,
+     "where": [
+      "US 4위",
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "vlogmas2026",
+     "title": "#vlogmas2026",
+     "score": 48,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "tiktokshopholidayhaul",
+     "title": "#tiktokshopholidayhaul",
+     "score": 45,
+     "where": [
+      "US 7위"
+     ]
+    },
+    {
+     "key": "justgolive",
+     "title": "#justgolive",
+     "score": 30,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "shopwithconfidence",
+     "title": "#shopwithconfidence",
+     "score": 29,
+     "where": [
+      "US 2위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-15",
+   "items": [
+    {
+     "key": "iworeatie",
+     "title": "#iworeatie",
+     "score": 83,
+     "where": [
+      "GB 1위",
+      "US 5위"
+     ]
+    },
+    {
+     "key": "highhopes",
+     "title": "#highhopes",
+     "score": 77,
+     "where": [
+      "US 4위",
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "justgolive",
+     "title": "#justgolive",
+     "score": 60,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "shopwithconfidence",
+     "title": "#shopwithconfidence",
+     "score": 58,
+     "where": [
+      "US 2위"
+     ]
+    },
+    {
+     "key": "tysonfury",
+     "title": "#tysonfury",
+     "score": 56,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "wrapped",
+     "title": "#wrapped",
+     "score": 56,
+     "where": [
+      "US 3위",
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "punchthemonkey",
+     "title": "#punchthemonkey",
+     "score": 54,
+     "where": [
+      "US 3위"
+     ]
+    },
+    {
+     "key": "aj",
+     "title": "#aj",
+     "score": 52,
+     "where": [
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "fury",
+     "title": "#fury",
+     "score": 52,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "jackyliang",
+     "title": "#jackyliang",
+     "score": 52,
+     "where": [
+      "US 3위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-17",
+   "items": [
+    {
+     "key": "shopwithconfidence",
+     "title": "#shopwithconfidence",
+     "score": 88,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "justgolive",
+     "title": "#justgolive",
+     "score": 86,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "tysonfury",
+     "title": "#tysonfury",
+     "score": 84,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "punchthemonkey",
+     "title": "#punchthemonkey",
+     "score": 83,
+     "where": [
+      "US 2위"
+     ]
+    },
+    {
+     "key": "fury",
+     "title": "#fury",
+     "score": 79,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "aj",
+     "title": "#aj",
+     "score": 78,
+     "where": [
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "avengersdoomsday",
+     "title": "#avengersdoomsday",
+     "score": 77,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "highhopes",
+     "title": "#highhopes",
+     "score": 77,
+     "where": [
+      "US 4위",
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "punch",
+     "title": "#punch",
+     "score": 54,
+     "where": [
+      "US 3위"
+     ]
+    },
+    {
+     "key": "jackyliang",
+     "title": "#jackyliang",
+     "score": 52,
+     "where": [
+      "US 3위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-19",
+   "items": [
+    {
+     "key": "punch",
+     "title": "#punch",
+     "score": 105,
+     "where": [
+      "US 3위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "punchthemonkey",
+     "title": "#punchthemonkey",
+     "score": 86,
+     "where": [
+      "US 2위"
+     ]
+    },
+    {
+     "key": "avengersdoomsday",
+     "title": "#avengersdoomsday",
+     "score": 84,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "tysonfury",
+     "title": "#tysonfury",
+     "score": 84,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "aj",
+     "title": "#aj",
+     "score": 80,
+     "where": [
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "fury",
+     "title": "#fury",
+     "score": 79,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "silverpalace",
+     "title": "#silverpalace",
+     "score": 60,
+     "where": [
+      "US 1위",
+      "GB 1위"
+     ]
+    },
+    {
+     "key": "shopwithconfidence",
+     "title": "#shopwithconfidence",
+     "score": 59,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "justgolive",
+     "title": "#justgolive",
+     "score": 56,
+     "where": [
+      "US 1위"
+     ]
+    },
+    {
+     "key": "lobstersalad",
+     "title": "#lobstersalad",
+     "score": 52,
+     "where": [
+      "US 4위"
+     ]
+    }
+   ]
+  },
+  {
+   "at": "2026-12-21",
+   "items": [
+    {
+     "key": "silverpalace",
+     "title": "#silverpalace",
+     "score": 120,
+     "where": [
+      "US 1위",
+      "GB 1위"
+     ]
+    },
+    {
+     "key": "avengersdoomsday",
+     "title": "#avengersdoomsday",
+     "score": 86,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "punch",
+     "title": "#punch",
+     "score": 79,
+     "where": [
+      "US 3위",
+      "GB 8위"
+     ]
+    },
+    {
+     "key": "anthonyjoshua",
+     "title": "#anthonyjoshua",
+     "score": 58,
+     "where": [
+      "GB 1위"
+     ]
+    },
+    {
+     "key": "punchthemonkey",
+     "title": "#punchthemonkey",
+     "score": 58,
+     "where": [
+      "US 2위"
+     ]
+    },
+    {
+     "key": "tysonfury",
+     "title": "#tysonfury",
+     "score": 55,
+     "where": [
+      "GB 3위"
+     ]
+    },
+    {
+     "key": "doomsday",
+     "title": "#doomsday",
+     "score": 53,
+     "where": [
+      "GB 2위"
+     ]
+    },
+    {
+     "key": "aj",
+     "title": "#aj",
+     "score": 52,
+     "where": [
+      "GB 5위"
+     ]
+    },
+    {
+     "key": "fury",
+     "title": "#fury",
+     "score": 52,
+     "where": [
+      "GB 4위"
+     ]
+    },
+    {
+     "key": "livemonetization",
+     "title": "#livemonetization",
+     "score": 50,
+     "where": [
+      "US 3위"
+     ]
+    }
+   ]
+  }
+ ]
+}

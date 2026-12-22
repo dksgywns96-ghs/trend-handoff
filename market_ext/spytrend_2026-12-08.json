@@ -1,0 +1,487 @@
+{
+ "source": "spytrend",
+ "collected_at": "2026-12-08",
+ "note": "무료로 열린 항목만(흐림·잠김 제외). 나라·분야 바꾸기와 음원은 이메일 입력이 필요해 못 읽음. account 는 자료에 없어 null. | 12/8 로그인 뒤 다시 확인: 흐림은 풀렸지만 나라 · 분야 조회는 무료 1번뿐 → 매주 기본 목록(ALL 릴스 12 · US 해시태그 15×3)만 안정적으로 읽을 수 있음.",
+ "reels": {
+  "data_through": "2026-12-04T22:14:29Z",
+  "country": "ALL",
+  "niche": "ALL",
+  "items": [
+   {
+    "rank": 1,
+    "url": "https://www.instagram.com/reel/DgZrgM_ghjh/",
+    "account": null,
+    "title": "Malam yang panjang🤧",
+    "taken_at": "2026-12-01T09:41:05Z",
+    "views": 146222375,
+    "likes": 10301421,
+    "comments": 44823,
+    "engagement_rate": 0.0708,
+    "outlier_x": 231.8,
+    "followers": 807767,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 2,
+    "url": "https://www.instagram.com/reel/Dgbp6HYSWlz/",
+    "account": null,
+    "title": "Affair 💔😞...",
+    "taken_at": "2026-12-02T04:11:14Z",
+    "views": 99374355,
+    "likes": 5175117,
+    "comments": 42990,
+    "engagement_rate": 0.0525,
+    "outlier_x": 36.2,
+    "followers": 2317105,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 3,
+    "url": "https://www.instagram.com/reel/DgSuXNkITJ0/",
+    "account": null,
+    "title": "Anymore..",
+    "taken_at": "2026-11-28T16:52:12Z",
+    "views": 89338604,
+    "likes": 5916942,
+    "comments": 15471,
+    "engagement_rate": 0.0664,
+    "outlier_x": 1403.4,
+    "followers": 188811,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 4,
+    "url": "https://www.instagram.com/reel/DgaH8iJoCpg/",
+    "account": null,
+    "title": "Bza kulganimiza yoq bu ozi shunaqa kuldiradi😄",
+    "taken_at": "2026-12-01T13:50:07Z",
+    "views": 83522124,
+    "likes": 4023569,
+    "comments": 47930,
+    "engagement_rate": 0.0487,
+    "outlier_x": 702,
+    "followers": 34537,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 5,
+    "url": "https://www.instagram.com/reel/DgclIfJSSn_/",
+    "account": null,
+    "title": "一根呆毛最后的倔强 #抽象#barbershop",
+    "taken_at": "2026-12-02T12:46:04Z",
+    "views": 66420707,
+    "likes": 1589839,
+    "comments": 21378,
+    "engagement_rate": 0.0243,
+    "outlier_x": 283.3,
+    "followers": 398929,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 6,
+    "url": "https://www.instagram.com/reel/Dge1Et1q0V3/",
+    "account": null,
+    "title": "Ronaldinho couldn't take his eyes off this INSANE Teqball rally!",
+    "taken_at": "2026-12-03T09:41:10Z",
+    "views": 65109988,
+    "likes": 1930033,
+    "comments": 8927,
+    "engagement_rate": 0.0298,
+    "outlier_x": 303.7,
+    "followers": 5454340,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 7,
+    "url": "https://www.instagram.com/reel/DgfCj5ixUxM/",
+    "account": null,
+    "title": "MUMBAI, THE NIGHT IS ABOUT TO GET LOUDER!",
+    "taken_at": "2026-12-03T11:40:34Z",
+    "views": 63579345,
+    "likes": 285067,
+    "comments": 5,
+    "engagement_rate": 0.0045,
+    "outlier_x": 1582.3,
+    "followers": 42186,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   },
+   {
+    "rank": 8,
+    "url": "https://www.instagram.com/reel/DgaFh63IRza/",
+    "account": null,
+    "title": "Ye sahi hai guru 😂😂",
+    "taken_at": "2026-12-01T13:29:10Z",
+    "views": 62380494,
+    "likes": 2194731,
+    "comments": 7933,
+    "engagement_rate": 0.0353,
+    "outlier_x": 32.6,
+    "followers": 967031,
+    "country": "ALL",
+    "niche": "ALL",
+    "window": "7d"
+   }
+  ]
+ },
+ "hashtags": {
+  "data_through": "2026-12-01",
+  "country": "US",
+  "items": [
+   {
+    "country": "US",
+    "period": "hot",
+    "days": 7,
+    "rank": 1,
+    "name": "fyp",
+    "posts": 30169,
+    "users": 10685,
+    "trend_pct": 371.6
+   },
+   {
+    "country": "US",
+    "period": "hot",
+    "days": 7,
+    "rank": 2,
+    "name": "blackfriday",
+    "posts": 9599,
+    "users": 6737,
+    "trend_pct": 1242.5
+   },
+   {
+    "country": "US",
+    "period": "hot",
+    "days": 7,
+    "rank": 3,
+    "name": "viral",
+    "posts": 19394,
+    "users": 6373,
+    "trend_pct": 337.3
+   },
+   {
+    "country": "US",
+    "period": "hot",
+    "days": 7,
+    "rank": 4,
+    "name": "thanksgiving",
+    "posts": 6966,
+    "users": 5633,
+    "trend_pct": 813
+   },
+   {
+    "country": "US",
+    "period": "hot",
+    "days": 7,
+    "rank": 5,
+    "name": "reels",
+    "posts": 14869,
+    "users": 4859,
+    "trend_pct": 314.5
+   },
+   {
+    "country": "US",
+    "period": "popular",
+    "days": 14,
+    "rank": 1,
+    "name": "fyp",
+    "posts": 36566,
+    "users": 11678,
+    "trend_pct": -56.5
+   },
+   {
+    "country": "US",
+    "period": "popular",
+    "days": 14,
+    "rank": 2,
+    "name": "blackfriday",
+    "posts": 10314,
+    "users": 7152,
+    "trend_pct": 194.7
+   },
+   {
+    "country": "US",
+    "period": "popular",
+    "days": 14,
+    "rank": 3,
+    "name": "viral",
+    "posts": 23829,
+    "users": 7119,
+    "trend_pct": -55.8
+   },
+   {
+    "country": "US",
+    "period": "popular",
+    "days": 14,
+    "rank": 4,
+    "name": "thanksgiving",
+    "posts": 7729,
+    "users": 6132,
+    "trend_pct": 176.6
+   },
+   {
+    "country": "US",
+    "period": "popular",
+    "days": 14,
+    "rank": 5,
+    "name": "reels",
+    "posts": 18456,
+    "users": 5398,
+    "trend_pct": -56.9
+   },
+   {
+    "country": "US",
+    "period": "top",
+    "days": 28,
+    "rank": 1,
+    "name": "fyp",
+    "posts": 120623,
+    "users": 21350,
+    "trend_pct": -52.6
+   },
+   {
+    "country": "US",
+    "period": "top",
+    "days": 28,
+    "rank": 2,
+    "name": "viral",
+    "posts": 77790,
+    "users": 13388,
+    "trend_pct": -49.6
+   },
+   {
+    "country": "US",
+    "period": "top",
+    "days": 28,
+    "rank": 3,
+    "name": "explore",
+    "posts": 48626,
+    "users": 10064,
+    "trend_pct": -56
+   },
+   {
+    "country": "US",
+    "period": "top",
+    "days": 28,
+    "rank": 4,
+    "name": "reels",
+    "posts": 61239,
+    "users": 9649,
+    "trend_pct": -49.8
+   },
+   {
+    "country": "US",
+    "period": "top",
+    "days": 28,
+    "rank": 5,
+    "name": "explorepage",
+    "posts": 45682,
+    "users": 9543,
+    "trend_pct": -54.7
+   }
+  ]
+ },
+ "sounds": {
+  "items": [],
+  "blocked": "이메일 필요(무료 기본 화면 없음)"
+ },
+ "blocked": [
+  "나라(KR·US·JP·BR·GB)·분야(Games·Humor·AI art·Music, film & art) 릴스: lookup 이 이메일 요구(403)",
+  "해시태그 US 외 나라: 같은 이메일 요구",
+  "음원: 기본 화면 없음 + 이메일 요구"
+ ],
+ "reels_kr": {
+  "country": "KR",
+  "niche": "ALL",
+  "window": "7d",
+  "data_through": "2026-12-07T06:46:14Z",
+  "note": "로그인 무료 조회 1번으로 받음. 나라와 분야는 함께 못 고름(나라를 고르면 분야가 ALL 로 돌아감). 9위 아래는 화면 숫자(반올림) · 10~12위는 링크 없음. 우리 분야(Roblox · 애니) 0개.",
+  "items": [
+   {
+    "rank": 1,
+    "card_title": "Egg blanket toast that you must eat when you go to Seoul!!!",
+    "views": 17644508,
+    "likes": 96636,
+    "comments": 52,
+    "outlier": 70.2,
+    "followers": 735130,
+    "url": "https://www.instagram.com/reel/DgYzBDYT2HI/",
+    "field": false
+   },
+   {
+    "rank": 2,
+    "card_title": "up in this mix",
+    "views": 15836344,
+    "likes": 150296,
+    "comments": 1180,
+    "outlier": 5.2,
+    "followers": 10760676,
+    "url": "https://www.instagram.com/reel/DgbpqsnK9Q0/",
+    "field": false
+   },
+   {
+    "rank": 3,
+    "card_title": "universal healthcare yay!!!",
+    "views": 13990441,
+    "likes": 820809,
+    "comments": 2004,
+    "outlier": 58.9,
+    "followers": 389242,
+    "url": "https://www.instagram.com/reel/Dgde6_9vPEc/",
+    "field": false
+   },
+   {
+    "rank": 4,
+    "card_title": "흔들면서 먹으면 0kcal",
+    "views": 10544584,
+    "likes": 332397,
+    "comments": 2011,
+    "outlier": 187.4,
+    "followers": 75346,
+    "url": "https://www.instagram.com/reel/DgbY2yEz1y2/",
+    "field": false
+   },
+   {
+    "rank": 5,
+    "card_title": "Here are 3 Christmas games to play in a smaller space.",
+    "views": 9927600,
+    "likes": 15763,
+    "comments": 223,
+    "outlier": 47.5,
+    "followers": 1110612,
+    "url": "https://www.instagram.com/reel/DgiMCTlRVjm/",
+    "field": false
+   },
+   {
+    "rank": 6,
+    "card_title": "we animals",
+    "views": 9639561,
+    "likes": 275731,
+    "comments": 3225,
+    "outlier": 3.2,
+    "followers": 10760676,
+    "url": "https://www.instagram.com/reel/DgZt_2eKkXL/",
+    "field": false
+   },
+   {
+    "rank": 7,
+    "card_title": "holy ragebait 💀",
+    "views": 8315674,
+    "likes": 757072,
+    "comments": 1352,
+    "outlier": 84,
+    "followers": 209093,
+    "url": "https://www.instagram.com/reel/DghFcmqzFHh/",
+    "field": false
+   },
+   {
+    "rank": 8,
+    "card_title": "저 태어나서 처음으로 화장해봤어요💄",
+    "views": 8152318,
+    "likes": 202422,
+    "comments": 332,
+    "outlier": 365.9,
+    "followers": 30281,
+    "url": "https://www.instagram.com/reel/DgZwnoFzXV5/",
+    "field": false
+   },
+   {
+    "rank": 9,
+    "card_title": "Best 107th bday ever🥹😭🥳 The first thing my mom and grandma wanted to do…",
+    "views": 7400000,
+    "likes": 871900,
+    "comments": 4800,
+    "outlier": 41,
+    "followers": 260900,
+    "url": "https://www.instagram.com/reel/Dgf7PwMSOMo/",
+    "field": false
+   },
+   {
+    "rank": 10,
+    "card_title": "지금부터 우리의 도시가 시작돼🩶",
+    "views": 7300000,
+    "likes": 67500,
+    "comments": 419,
+    "outlier": 2,
+    "followers": 10800000,
+    "url": null,
+    "field": false
+   },
+   {
+    "rank": 11,
+    "card_title": "아예 담궈버리네 ㅋㅋㅋㅋ 고양이세수!!",
+    "views": 7200000,
+    "likes": 349100,
+    "comments": 1100,
+    "outlier": 36,
+    "followers": 425800,
+    "url": null,
+    "field": false
+   },
+   {
+    "rank": 12,
+    "card_title": "Endless cake glitch!!",
+    "views": 7100000,
+    "likes": 56300,
+    "comments": 429,
+    "outlier": 64,
+    "followers": 4400000,
+    "url": null,
+    "field": false
+   }
+  ]
+ },
+ "library_search": {
+  "where": "https://spytrend.com/content/search (Video Search · Library 탭 · 무료 계정)",
+  "searches_used": 2,
+  "terms": {
+   "roblox": {
+    "shown": 20,
+    "within_7d": 0,
+    "note": "첫 검색은 AI Search 무료 1회가 자동으로 같이 돌았음"
+   },
+   "로블록스": {
+    "shown": 38,
+    "within_7d": 1
+   }
+  },
+  "shows": [
+   "views",
+   "likes",
+   "comments",
+   "days since posted",
+   "×N vs expected reach",
+   "duration"
+  ],
+  "missing": [
+   "title",
+   "account",
+   "instagram link"
+  ],
+  "paid": [
+   "Live 탭",
+   "프로필 링크로 찾기",
+   "Analyze video(영상 분석)"
+  ],
+  "limit_note": "화면에 \"daily limit\" 문구만 있고 남은 횟수 표시는 없음. 날짜 · 나라 필터는 고를 수 있으나 결과에 제목 · 계정 · 링크가 없어 기획 참고로는 약함."
+ },
+ "login_check_2026-12-08": {
+  "signed_in": true,
+  "blur": "풀림(릴스 12 · 해시태그 15 · 음원 15 모두 열림 · locked 0)",
+  "free_lookups": "계정당 무료 조회가 사실상 1번(세 기능이 같이 씀). 릴스 KR 1번 쓴 뒤 해시태그 KR 조회는 402 paywall.",
+  "country_x_niche": "한 번에 나라 또는 분야 하나만. 둘을 함께 고를 수 없음.",
+  "sounds_featured": "기본 목록 404 · 나라 조회는 무료 횟수를 다 써서 못 봄"
+ }
+}

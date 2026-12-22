@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>새 주소로 옮겼어요</title>
+<style>
+:root{--bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--sub:#5f5f66;--line:#e3e3e8;--accent:#0071e3}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#a1a1a6;--line:#2c2c2e;--accent:#2997ff}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif}
+.note{width:100%;max-width:440px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 24px;text-align:center}
+h1{margin:0 0 12px;font-size:20px}
+p{margin:0 0 8px;color:var(--sub);font-size:15px}
+.btn{display:inline-block;margin-top:16px;padding:11px 22px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.small{margin-top:14px;font-size:13px;color:var(--sub)}
+.small a{color:var(--sub)}
+</style>
+</head>
+<body>
+<main class="note">
+  <h1>대시보드가 새 주소로 옮겼어요</h1>
+  <p>이제 ghscontents.pages.dev 에서 봐요. 비밀번호는 같아요.</p>
+  <p>YouTube 순위는 YouTube 탭, TikTok 해시태그 · 음원 · 영상은 TikTok 탭, 수집 상태는 홈 탭 맨 위에 있어요.</p>
+  <a class="btn" id="go" href="https://ghscontents.pages.dev/">새 주소로 가기</a>
+  <div class="small"><span id="cd">5초 뒤 새 주소로 이동해요</span> · <a href="#" id="stay">여기 남기</a></div>
+</main>
+<script>
+(function () {
+  var to = "https://ghscontents.pages.dev/", h = location.hash;
+  if (/^#sn=[A-Za-z0-9_\-%.]{1,200}$/.test(h)) to += h;
+  document.getElementById("go").href = to;
+  var n = 5, cd = document.getElementById("cd"), t = setInterval(function () {
+    n--; if (n <= 0) { clearInterval(t); location.href = to; return; }
+    cd.textContent = n + "초 뒤 새 주소로 이동해요";
+  }, 1000);
+  document.getElementById("stay").addEventListener("click", function (e) { e.preventDefault(); clearInterval(t); cd.textContent = "자동 이동을 멈췄어요"; });
+})();
+</script>
+</body>
+</html>

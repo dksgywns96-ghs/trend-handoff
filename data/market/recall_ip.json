@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "updated": "2026-12-22T00:13",
+ "source": "letsplayindex",
+ "date": "2026-12-21",
+ "kind": "ip",
+ "total": 30,
+ "found_in_sample": 12,
+ "recall_pct": 40.0,
+ "not_in_ip_dict": [
+  {
+   "name": "Pro Evolution Soccer 2013",
+   "videos_7d": 21,
+   "views_7d": 19957127
+  },
+  {
+   "name": "Half-Life 2",
+   "videos_7d": 5,
+   "views_7d": 19062771
+  },
+  {
+   "name": "K.I.A",
+   "videos_7d": 38,
+   "views_7d": 7716811
+  },
+  {
+   "name": "Silver Palace",
+   "videos_7d": 70,
+   "views_7d": 3604814
+  },
+  {
+   "name": "Geometry Dash",
+   "videos_7d": 11,
+   "views_7d": 3469965
+  },
+  {
+   "name": "Super Mario Maker 2",
+   "videos_7d": 48,
+   "views_7d": 3418995
+  },
+  {
+   "name": "Counter-Strike 2",
+   "videos_7d": 181,
+   "views_7d": 2715983
+  },
+  {
+   "name": "From The Top",
+   "videos_7d": 2,
+   "views_7d": 2588422
+  },
+  {
+   "name": "Garry's Mod",
+   "videos_7d": 28,
+   "views_7d": 2445848
+  },
+  {
+   "name": "DOOMSDAY",
+   "videos_7d": 51,
+   "views_7d": 1911333
+  },
+  {
+   "name": "Dragon Ball",
+   "videos_7d": 14,
+   "views_7d": 1544981
+  }
+ ],
+ "in_dict_but_zero_in_sample": [
+  {
+   "name": "BeamNG.drive",
+   "videos_7d": 102,
+   "views_7d": 7673669,
+   "ip": "BeamNG.drive"
+  },
+  {
+   "name": "Red Dead Redemption 2",
+   "videos_7d": 46,
+   "views_7d": 3072225,
+   "ip": "Red Dead Redemption 2"
+  },
+  {
+   "name": "Overwatch 2",
+   "videos_7d": 79,
+   "views_7d": 2843783,
+   "ip": "Overwatch 2"
+  },
+  {
+   "name": "The Elder Scrolls Online",
+   "videos_7d": 89,
+   "views_7d": 2801142,
+   "ip": "The Elder Scrolls Online"
+  },
+  {
+   "name": "Valorant",
+   "videos_7d": 253,
+   "views_7d": 2039985,
+   "ip": "VALORANT"
+  },
+  {
+   "name": "eFootball 2024",
+   "videos_7d": 56,
+   "views_7d": 1737201,
+   "ip": "eFootball"
+  },
+  {
+   "name": "Undertale",
+   "videos_7d": 30,
+   "views_7d": 1527121,
+   "ip": "Undertale"
+  }
+ ],
+ "note": "외부 7일 상위 게임 중 우리 IP 사전에 없는 것 · 사전엔 있지만 우리 YouTube 표본에 0건인 것"
+}

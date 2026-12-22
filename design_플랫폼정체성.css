@@ -1,0 +1,136 @@
+/* 플랫폼 정체성 층 (시안 · 2026-12-08 · 디자인 세션 · 아직 적용 전)
+   설명서: 같은 폴더의 design_플랫폼정체성.md
+   쓰는 법: design_공통스타일.css 를 먼저 붙이고, 이 파일을 그 바로 아래에 붙여요.
+            플랫폼 페이지의 <body> 에 data-plat="youtube" | "tiktok" | "instagram" | "china" 를 달면
+            그 안에서만 강조색 · 칩 · 주 버튼 · 머리 띠 · 썸네일 비율 · 차트 색이 바뀌어요.
+   여기에는 CSS 변수만 있어요. 바탕 · 글꼴 · 순위표 모양 · 오름/내림 색 · NEW 배지는 공통 그대로예요.
+   글자 대비는 모두 WCAG AA 4.5:1 이상(카드 바탕 · 강조 연한 바탕 · 주 버튼 위 글자 기준)으로 맞췄어요. */
+
+/* ───────── ▶ YouTube : 흑백 바탕 + 빨강은 '진행 막대' 같은 작은 표시에만 ───────── */
+[data-plat="youtube"]{
+  /* 공통 변수 덮기 → .chip.on · .btn.primary · a · .row.sel 이 자동으로 바뀜 */
+  --accent:#0f0f0f;            /* 글자 · 주 버튼 바탕(검정 = 구독 버튼 느낌) · 대비 19.2 */
+  --accent-bg:#e5e5e5;         /* 고른 칩 · 고른 줄 바탕 · 검정 글자 대비 15.2 */
+  --on-accent:#ffffff;
+  /* 정체성 변수 */
+  --p-mark:#ff0033;            /* 빨강: 글자에 쓰지 않음. 머리 띠 진행선 · 아이콘 칸 · 라이브 점만(오름/내림 빨강과 헷갈리지 않게 숫자 옆 금지) */
+  --p-band-bg:var(--card); --p-band-ink:var(--ink); --p-band-sub:var(--sub);
+  --p-band-edge:linear-gradient(90deg,var(--p-mark) 0 38%,var(--line2) 38% 100%); /* 영상 시청 진행 막대 모양 */
+  --p-icon-bg:var(--p-mark); --p-icon-ink:#ffffff; --p-icon-radius:9px;  /* 둥근 사각 안 ▶ (우리 표시 · 공식 로고 아님 · 그림 대비 4.0) */
+  --p-tab-on-bg:#0f0f0f; --p-tab-on-ink:#ffffff;   /* 공통 메뉴 켜진 탭(제안) */
+  --p-chart:#0f0f0f;           /* 차트 한 줄: 먹색(빨강은 '내림'과 겹쳐서 쓰지 않음) */
+  --p-chart-area:rgba(15,15,15,.08);
+  --p-thumb-ratio:16/9; --p-thumb-w:160px; --p-thumb-h:90px; --p-thumb-radius:12px;  /* 가로 영상 · 쇼츠는 공통 .thumb.lg.v(72×128) */
+  --p-grid-min:260px; --p-grid-gap:16px;
+  --p-mini-w:64px; --p-mini-h:36px;   /* 짧은 순위표(.board.mini) 썸네일 16:9 */
+  --p-count-bg:rgba(0,0,0,.72); --p-count-ink:#ffffff; --p-count-radius:4px; /* 오른쪽 아래 길이 표시(4:03) */
+  --p-count-l:auto; --p-count-r:6px; --p-count-b:6px; --p-count-pad:1px 5px; --p-count-shadow:none;
+  --p-avatar-radius:50%; --p-ring:transparent;
+  --p-num-unit:"조회수";       /* 숫자 이름(설명용) */
+}
+
+/* ───────── ♪ TikTok : 늘 검은 머리 띠 + 분홍(행동) · 청록(흐름) 두 색 ───────── */
+[data-plat="tiktok"]{
+  --accent:#d10f45;            /* 분홍빨강(원래 #fe2c55 는 흰 바탕 3.7 이라 진하게) · 흰 바탕 5.4 · 연한 바탕 4.7 */
+  --accent-bg:#ffe8ee;
+  --on-accent:#ffffff;
+  --p-mark:#fe2c55; --p-mark2:#25f4ee;   /* 두 색 띠(글자에는 쓰지 않음) */
+  --p-band-bg:#000000; --p-band-ink:#ffffff; --p-band-sub:rgba(255,255,255,.72);  /* 밝은 모드에서도 머리 띠만 검정 */
+  --p-band-edge:linear-gradient(90deg,var(--p-mark2) 0 50%,var(--p-mark) 50% 100%);
+  --p-icon-bg:#000000; --p-icon-ink:#ffffff; --p-icon-radius:50%;
+  --p-icon-shadow:-2px -2px 0 var(--p-mark2), 2px 2px 0 var(--p-mark);   /* 아이콘 칸 테두리 두 색 어긋남 */
+  --p-tab-on-bg:#000000; --p-tab-on-ink:#ffffff;
+  --p-chart:#00858a;           /* 청록(진하게) · 흰 바탕 4.5 · 분홍은 버튼 · 칩에만 */
+  --p-chart-area:rgba(0,133,138,.12);
+  --p-thumb-ratio:3/4; --p-thumb-w:72px; --p-thumb-h:128px; --p-thumb-radius:8px;  /* 줄 = 세로 9:16 · 카드 모음 = 3:4(탐색 화면) */
+  --p-grid-min:170px; --p-grid-gap:10px;
+  --p-mini-w:36px; --p-mini-h:48px;   /* 짧은 순위표 썸네일 3:4(세로 표지) */
+  --p-count-bg:linear-gradient(transparent,rgba(0,0,0,.6)); --p-count-ink:#ffffff; --p-count-radius:0;  /* 왼쪽 아래 ▷ 재생 수 */
+  --p-count-l:0; --p-count-r:0; --p-count-b:0; --p-count-pad:16px 7px 5px; --p-count-shadow:none;
+  --p-avatar-radius:50%; --p-ring:transparent;
+  --p-num-unit:"재생";
+}
+
+/* ───────── ◎ Instagram : 따뜻한 노을 그라데이션 + 촘촘한 3:4 타일 ───────── */
+[data-plat="instagram"]{
+  --accent:#b8246f;            /* 자홍 · 흰 바탕 6.0 · 연한 바탕 5.2 (인스타 버튼 파랑은 우리 공통 파랑과 겹쳐서 쓰지 않음) */
+  --accent-bg:#fdeaf3;
+  --on-accent:#ffffff;
+  --p-mark:#d62976;
+  --p-grad:linear-gradient(45deg,#f9a03f 0%,#e8466f 45%,#c22f8a 70%,#7b3fe4 100%); /* 우리 그라데이션(로고 아님 · 띠 · 고리에만) */
+  --p-band-bg:var(--card); --p-band-ink:var(--ink); --p-band-sub:var(--sub);
+  --p-band-edge:var(--p-grad);
+  --p-icon-bg:linear-gradient(45deg,#e0306c,#7b3fe4); --p-icon-ink:#ffffff; --p-icon-radius:12px; /* 흰 ◎(그림 · 3:1 기준) 대비: 양 끝 4.4 · 5.7 */
+  --p-tab-on-bg:var(--ink); --p-tab-on-ink:var(--bg);   /* 메뉴는 공통 그대로 + 아래 2px 그라데이션(제안) */
+  --p-tab-on-edge:var(--p-grad);
+  --p-chart:#7c3aed;           /* 보라 · 흰 바탕 5.7 */
+  --p-chart-area:rgba(124,58,237,.12);
+  --p-thumb-ratio:3/4; --p-thumb-w:96px; --p-thumb-h:128px; --p-thumb-radius:4px;  /* 탐색 화면 3:4 · 거의 각진 모서리 */
+  --p-grid-min:150px; --p-grid-gap:3px;   /* 타일 사이 아주 좁게(인스타 격자) */
+  --p-mini-w:36px; --p-mini-h:48px;   /* 짧은 순위표 썸네일 3:4 */
+  --p-count-bg:transparent; --p-count-ink:#ffffff; --p-count-radius:0;   /* 왼쪽 아래 ▶ 릴스 재생 · ♥ 좋아요 (글자 그림자) */
+  --p-count-l:0; --p-count-r:auto; --p-count-b:0; --p-count-pad:4px 7px; --p-count-shadow:0 0 3px rgba(0,0,0,.85),0 1px 2px rgba(0,0,0,.6);
+  --p-avatar-radius:50%; --p-ring:var(--p-grad);   /* ③ 계정 동그라미에 그라데이션 고리(스토리 고리 느낌) */
+  --p-num-unit:"좋아요+댓글";
+}
+
+/* ───────── ◆ 빌리·도우인(중국) : 빌리빌리 하늘색이 탭 기본색 · 띠 왼쪽 반은 빌리빌리(분홍→하늘) · 오른쪽 반은 도우인(먹색) ─────────
+   (2026-12-08 추가 · 도우인 색 = TikTok 색(검정 · #fe2c55 · #25f4ee)이라 기본색으로 쓰면 ♪ 탭과 겹침 → 도우인은 작은 표시에만) */
+[data-plat="china"]{
+  --accent:#00709f;            /* 빌리빌리 하늘색 #00aeec 를 진하게 · 흰 바탕 5.5 · 연한 바탕 4.9 · 공통 파랑 #2563eb 와 색 거리 ΔE 57 */
+  --accent-bg:#e1f4fb;
+  --on-accent:#ffffff;
+  --p-mark:#ff6699; --p-mark2:#00aeec;   /* 빌리빌리 분홍 · 하늘(글자에는 쓰지 않음 · 띠 · 점만) */
+  --p-src-bl:#e0457d;          /* 출처 점: 빌리빌리(분홍 · 흰 바탕 3.9 · 고른 칩 바탕 3.5 · 그림 기준 3:1 넘음) */
+  --p-src-dy:#161823;          /* 출처 점: 도우인(먹색 · 17.7) + 점 둘레 청록/빨강 어긋남(아래 --p-src-dy-shadow) */
+  --p-src-dy-shadow:-1px -1px 0 #25f4ee, 1px 1px 0 #fe2c55;
+  --p-band-bg:var(--card); --p-band-ink:var(--ink); --p-band-sub:var(--sub);
+  --p-band-edge:linear-gradient(90deg,var(--p-mark) 0%,var(--p-mark2) 50%,var(--p-src-dy) 50% 100%);  /* 왼쪽 반 빌리빌리 · 오른쪽 반 도우인 */
+  --p-icon-bg:var(--accent); --p-icon-ink:var(--on-accent); --p-icon-radius:10px;  /* 하늘색 둥근 사각 + ◆ (우리 기호 · 공식 로고 아님) */
+  --p-tab-on-bg:var(--accent); --p-tab-on-ink:var(--on-accent);
+  --p-chart:#00709f;           /* 하늘(진하게) · 흰 바탕 5.5 · 빨강 · 분홍은 차트에 안 씀 */
+  --p-chart-area:rgba(0,112,159,.12);
+  --p-thumb-ratio:16/9; --p-thumb-w:160px; --p-thumb-h:90px; --p-thumb-radius:6px;  /* 빌리빌리 표지 16:9 · 모서리 6px / 도우인 세로는 공통 .thumb.lg.v(72×128) */
+  --p-grid-min:220px; --p-grid-gap:12px;
+  --p-mini-w:64px; --p-mini-h:36px;
+  --p-count-bg:linear-gradient(transparent,rgba(0,0,0,.6)); --p-count-ink:#ffffff; --p-count-radius:0;  /* 표지 왼쪽 아래 ▷ 재생 수(빌리빌리 표지 모양) */
+  --p-count-l:0; --p-count-r:0; --p-count-b:0; --p-count-pad:16px 7px 5px; --p-count-shadow:none;
+  --p-avatar-radius:50%; --p-ring:transparent;
+  --p-num-unit:"재생 · 热度";
+}
+
+/* ───────── 어두운 모드(기기 설정 따라 자동 · 공통과 같은 방식) ───────── */
+@media (prefers-color-scheme:dark){
+  [data-plat="youtube"]{
+    --accent:#f1f1f1;          /* 카드 바탕 대비 15.1 */
+    --accent-bg:#3a3a3e;       /* 위 글자 대비 10.0 */
+    --on-accent:#0f0f0f;
+    --p-mark:#ff3355;
+    --p-tab-on-bg:#f1f1f1; --p-tab-on-ink:#0f0f0f;
+    --p-chart:#f1f1f1; --p-chart-area:rgba(241,241,241,.10);
+  }
+  [data-plat="tiktok"]{
+    --accent:#ff5c7f;          /* 카드 바탕 5.7 · 연한 바탕 5.2 */
+    --accent-bg:#3d1822;
+    --on-accent:#0b0b0c;       /* 분홍 버튼 위 검은 글자 6.6 */
+    --p-band-bg:#000000;       /* 공통 어두운 바탕(#141416)보다 더 까맣게 → 띠가 구분됨 */
+    --p-tab-on-bg:#ffffff; --p-tab-on-ink:#000000;
+    --p-chart:#25f4ee;         /* 원래 청록 · 카드 바탕 12.4 */
+    --p-chart-area:rgba(37,244,238,.12);
+  }
+  [data-plat="instagram"]{
+    --accent:#ff6fae;          /* 카드 바탕 6.6 · 연한 바탕 5.9 */
+    --accent-bg:#3d1a2c;
+    --on-accent:#0b0b0c;
+    --p-chart:#b794ff;         /* 카드 바탕 7.0 */
+    --p-chart-area:rgba(183,148,255,.14);
+  }
+  [data-plat="china"]{
+    --accent:#5ccbf5;          /* 카드 바탕 9.2 · 연한 바탕 7.6 · 공통 어두운 파랑 #6ea0ff 와 ΔE 39 */
+    --accent-bg:#0f2f3c;
+    --on-accent:#0b0b0c;       /* 하늘 버튼 위 검은 글자 10.6 */
+    --p-src-bl:#ff6699;        /* 카드 바탕 6.2 */
+    --p-src-dy:#f2f2f3;        /* 공통 --tt 와 같은 방식(어두운 바탕에서 먹색은 안 보임) */
+    --p-chart:#5ccbf5; --p-chart-area:rgba(92,203,245,.12);
+  }
+}

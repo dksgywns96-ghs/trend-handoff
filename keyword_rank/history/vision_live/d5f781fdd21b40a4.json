@@ -1,0 +1,24 @@
+{
+ "url": "https://www.youtube.com/watch?v=w4WHK5tYjB0",
+ "platform": "YouTube",
+ "entry": {
+  "ko_title": "🔴 지금 라이브 중; 이 마을/세상에서",
+  "what": "로블록스 캐릭터 애니메이션을 통해 평생 쓸 수 있는 '허락(Yes)' 횟수가 정해진 세계관에서 형제들이 숫자를 다 써버려 자신에게 12번만 남았다는 이야기를 들려주는 영상.",
+  "why": "독특한 제약이 걸린 가상 규칙을 다룬 로블록스 스토리텔링 영상으로 다음 전개에 대한 호기심을 유발해 주목을 받음.",
+  "context": "로블록스(Roblox) 캐릭터 모델과 텍스트 음성 변환(TTS)을 활용해 제작된 상황극(POV) 쇼츠 애니메이션.",
+  "genre": "게임",
+  "hook_3s": "화면 속 숫자가 1000에서 12로 급격히 줄어들며 '내가 태어났을 때 형제들이 이미 988개를 써버렸다'고 말함.",
+  "ai_made": {
+   "is_ai": false,
+   "evidence": "로블록스 3D 그래픽 엔진 모델링과 애니메이션 툴을 사용해 제작됨."
+  },
+  "basis": "video+comments",
+  "top_comments": [
+   "이게 뭐야",
+   "Huss huss = 밴 💥",
+   "어이없네"
+  ],
+  "model": "gemini-flash-latest",
+  "vision_at": "2026-12-21T19:01:47"
+ }
+}
