@@ -19,3 +19,4 @@ __pycache__/
 youtube_downloader/downloads/
 account_tracker/data/
 account_tracker/logs/
+.claude/settings.local.json

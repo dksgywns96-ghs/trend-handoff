@@ -583,6 +583,13 @@ def main():
     except Exception as e:
         add("warn", "㉚ 학습 칸 멈춤", f"점검 실행 실패({type(e).__name__})")
 
+    # ㉜ 음악 영상 있는 곡 비율(12/22 · 사용자 지시 '음악은 무조건 영상으로' · music_video.py · 읽기만)
+    try:
+        import music_video as _mv
+        _mv.check(add, ideas, now)
+    except Exception as e:
+        add("warn", "㉜ 음악 영상", f"점검 실행 실패({type(e).__name__})")
+
     # ㉛ 다운로더 받기 실패(12/19 · 다운로더 📈 제안 · youtube_downloader/jobs.jsonl · 최근 24시간 · 읽기만)
     try:
         import dl_jobs as _dl

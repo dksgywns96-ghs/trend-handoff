@@ -2,6 +2,7 @@
 """🎵 곡마다 '이 노래로 쓰인 대표 영상' 3개(vids) 붙이기 · 비용 0 · 새 호출 0.
 
 ⛔ yt-dlp `ytsearch`(= YouTube /results · robots 금지 경로)는 쓰지 않아요(총괄 바로잡기 12/8).
+(이 파일 vids.py 만 해당 · 새 곡의 YouTube 영상 찾기는 따로 yt_video.py 가 하고, 12/22부터 모든 유튜브 요청이 ops_check/yt_gate.py 문지기를 거쳐요.)
 이미 모은 자료에서만 찾아요(맥 안 · 읽기만):
  1) 계정 추적 `account_tracker/data/tracker.db` — tt_videos(music_title · music_artist · 조회수는 tt_video_daily 최댓값)
     · videos(YouTube 제목 · 태그에 곡 이름 + 가수 · 조회수는 video_daily 최댓값)
@@ -162,7 +163,8 @@ def find(item, pool, charts):
         thumb = v.get("thumb") or (embed_thumb(v.get("thumb_file")) if v["platform"] == "tiktok" and not v.get("thumb_local") else None)
         out.append({"url": v["url"], "title": (v.get("title") or "")[:120], "views": int(v["views"] or 0), "platform": v["platform"],
                     "thumb_local": v.get("thumb_local"), "thumb": thumb, "official": bool(v.get("official")) or bool(OFFICIAL.search(v["title"])),
-                    "src": v["src"]})
+                    "src": v["src"],
+                    "video_id": (re.search(r"[?&]v=([\w-]{11})", v["url"]) or [None, None])[1] if v["platform"] == "youtube" else None})
     return out[:3]
 
 
