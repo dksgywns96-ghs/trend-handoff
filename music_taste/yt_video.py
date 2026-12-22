@@ -3,7 +3,10 @@
 out/recs.json 의 vids 맨 앞에 넣어요. (12/15 사용자 요청 · 총괄 지시)
 
 - 길: yt-dlp 의 ytsearch(flat · 영상 정보 안 받음) · YouTube API 안 씀 · 비용 0.
-- 예의: 요청 사이 5~8초 · 10곡마다 30초 쉼 · 연달아 3번 실패하면 5분 쉬고(2번까지) 멈춤. 영상은 받지 않아요.
+- **모든 유튜브 요청은 `ops_check/yt_gate.py` 문지기를 거쳐요**(12/22 총괄 규칙): 한 번에 하나 · 요청 사이 6~12초 · 예산 10분 20번/1시간 120번 ·
+  봇 확인/429 가 나오면 문지기가 쉬는 동안 새 요청을 안 보내고 이 프로그램도 그 자리에서 멈춰요(캐시는 저장 · 다음에 이어서).
+  한 번 실행에 검색은 최대 MAX_SEARCH 곡까지(나머지는 다음 회차). 쿠키 · 접속 방식 바꾸기 같은 우회는 안 해요.
+- 키워드가 이미 찾은 영상(공용 캐시)과 아는 영상 주소로 올린 날만 읽는 길은 검색이 아니라서 먼저 써요. 영상은 받지 않아요.
 - 이어하기: cache/yt_video.json (곡 id → 결과). 이미 한 곡은 건너뜀 · '못 찾음'은 7일 뒤 다시 · 곡마다 저장.
 - recs.json 은 곡마다가 아니라 끝에(그리고 20곡마다) 한꺼번에 바꿔 씀(atomic). recommend.py 가 정기 실행 끝에 이 캐시를 다시 적용해요.
 """
@@ -20,12 +23,20 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "ops_check"))
+import yt_gate  # noqa: E402  유튜브 요청 문지기(총괄 12/21)
 RECS = HERE / "out" / "recs.json"
 CACHE = HERE / "cache" / "yt_video.json"
 LOCK = HERE.parent / "market_ext" / ".ytsearch.lock"  # 키워드 · 음악이 yt-dlp 검색을 한 번에 하나만(12/15 총괄 규칙 · 2시간 넘은 잠금은 무시)
 LOG = HERE / "logs" / "yt_video.log"
 YTDLP = "/opt/homebrew/bin/yt-dlp"
 RETRY_NONE_DAYS = 7
+MAX_SEARCH = 40   # 한 번 실행에서 검색할 곡 수(곡당 최대 2번 요청 · 문지기 예산 안)
+GATE_WHO = "음악 팀"
+
+
+class GateStop(Exception):
+    """문지기가 쉬는 중이거나 이번 요청이 봇 확인에 걸림 → 여기서 멈춤(다음에 이어서)."""
 MAX_VIDS = 3
 
 BAD = re.compile(r"\b(cover|covered|remix|live|slowed|sped ?up|speed ?up|reaction|karaoke|instrumental|nightcore|8d|tutorial|"
@@ -125,11 +136,16 @@ def pick(item, cands):
 def search(q):
     """yt-dlp ytsearch5 → 후보 목록. 실패하면 None."""
     try:
-        r = subprocess.run([YTDLP, "--flat-playlist", "--dump-json", "--no-warnings", "--skip-download",
-                            "--socket-timeout", "20", f"ytsearch5:{q}"],
-                           capture_output=True, text=True, timeout=90)
+        r = yt_gate.run([YTDLP, "--flat-playlist", "--dump-json", "--no-warnings", "--skip-download",
+                         "--socket-timeout", "20", f"ytsearch5:{q}"],
+                        url="https://www.youtube.com/results?search_query=" + q.replace(" ", "+"),
+                        who=GATE_WHO, kind="info", timeout=90, max_wait=600)
+    except (yt_gate.Cooldown, yt_gate.Busy) as e:
+        raise GateStop(str(e)) from e
     except Exception:  # noqa: BLE001
         return None
+    if r.gate_blocked:
+        raise GateStop("유튜브가 접속을 의심해 문지기가 쉬기 시작했어요")
     out = []
     for ln in r.stdout.splitlines():
         try:
@@ -144,11 +160,15 @@ def search(q):
 def get_published(vid):
     """영상 하나의 올린 날(YYYY-MM-DD) · yt-dlp 정보만(영상 안 받음). 실패하면 None."""
     try:
-        r = subprocess.run([YTDLP, "--skip-download", "--no-warnings", "--socket-timeout", "20",
-                            "--print", "%(upload_date)s", f"https://www.youtube.com/watch?v={vid}"],
-                           capture_output=True, text=True, timeout=60)
+        r = yt_gate.run([YTDLP, "--skip-download", "--no-warnings", "--socket-timeout", "20",
+                         "--print", "%(upload_date)s", f"https://www.youtube.com/watch?v={vid}"],
+                        url=f"https://www.youtube.com/watch?v={vid}", who=GATE_WHO, kind="info", timeout=60, max_wait=600)
+    except (yt_gate.Cooldown, yt_gate.Busy) as e:
+        raise GateStop(str(e)) from e
     except Exception:  # noqa: BLE001
         return None
+    if r.gate_blocked:
+        raise GateStop("유튜브가 접속을 의심해 문지기가 쉬기 시작했어요")
     d = (r.stdout or "").strip().splitlines()[-1:] or [""]
     return f"{d[0][:4]}-{d[0][4:6]}-{d[0][6:8]}" if re.fullmatch(r"\d{8}", d[0]) else None
 
@@ -159,14 +179,15 @@ def fill_published(cache):
     log(f"올린 날 읽기: {len(todo)}곡")
     fails = got = 0
     for i, k in enumerate(todo):
-        if i and i % 10 == 0:
-            time.sleep(30)
-            try:
-                LOCK.touch()
-            except OSError:
-                pass
-        time.sleep(random.uniform(5, 8))
-        d = get_published(cache[k]["video_id"])
+        try:
+            LOCK.touch()
+        except OSError:
+            pass
+        try:
+            d = get_published(cache[k]["video_id"])
+        except GateStop as e:
+            log(f"올린 날 읽기 멈춤: {e}")
+            break
         if d:
             cache[k]["published"] = d
             got += 1
@@ -281,7 +302,7 @@ def _main():
     if limit:
         todo = todo[:limit]
     log(f"영상 찾기 시작: 할 곡 {len(todo)} · 이미 {sum(1 for h in cache.values() if h.get('video_id'))}곡 있음")
-    fails = rests = done = shared = 0
+    fails = done = shared = searched = 0
     kc = keyword_cands()
     for i, it in enumerate(todo):
         got0 = pick({**it, "info": it.get("info") or info_by.get(it["id"])}, kc.get(it["id"]) or [])
@@ -291,19 +312,26 @@ def _main():
             jsave(CACHE, cache)
             shared += 1
             continue
-        if i and i % 10 == 0:
-            time.sleep(30)  # 10곡마다 쉼
-            try:
-                LOCK.touch()
-            except OSError:
-                pass
+        if searched >= MAX_SEARCH:
+            log(f"이번엔 검색 {MAX_SEARCH}곡까지만 했어요 · 남은 곡은 다음 회차에")
+            break
+        try:
+            LOCK.touch()
+        except OSError:
+            pass
         item = dict(it)
         item["info"] = it.get("info") or info_by.get(it["id"])
-        cands, tried_q = None, 0
+        cands, tried_q, gate_stop = None, 0, False
+        searched += 1
         for q in (f"{first_artist(it.get('artist'))} {strip_brackets(it['title'])}".strip(),
                   f"{first_artist(it.get('artist'))} {strip_brackets(it['title'])} official".strip()):
-            time.sleep(random.uniform(5, 8))
-            res = search(q)
+            try:
+                res = search(q)
+            except GateStop as e:
+                log(f"검색 멈춤: {e}")
+                gate_stop = True
+                res = None
+                break
             tried_q += 1
             if res is None:
                 fails += 1
@@ -314,15 +342,12 @@ def _main():
             got = pick(item, res)
             if got:
                 break
+        if gate_stop:
+            break
         if cands is None:  # 검색 자체가 실패
             if fails >= 3:
-                rests += 1
-                if rests > 2:
-                    log("연달아 실패가 계속돼 여기서 멈춰요(캐시는 저장됨 · 나중에 다시 돌리면 이어서)")
-                    break
-                log("연달아 3번 실패 → 5분 쉬어요")
-                time.sleep(300)
-                fails = 0
+                log("연달아 3번 실패 → 여기서 멈춰요(캐시는 저장됨 · 나중에 다시 돌리면 이어서)")
+                break
             continue
         got = pick(item, cands)
         if got:
